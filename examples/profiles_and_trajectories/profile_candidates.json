@@ -1,0 +1,546 @@
+{
+  "new_york_timestamp": "2026-11-22T19:54:22.973-05:00",
+  "eligible_types": 1324,
+  "profile_candidate_lists": [
+    {
+      "slot": "T01",
+      "group": [
+        "High",
+        "White",
+        "Under 18 years"
+      ],
+      "candidates": [
+        "NYC_1016",
+        "NYC_0944",
+        "NYC_2024",
+        "NYC_2054",
+        "NYC_0971",
+        "NYC_1013",
+        "NYC_0959",
+        "NYC_2042",
+        "NYC_0953",
+        "NYC_0986"
+      ]
+    },
+    {
+      "slot": "T02",
+      "group": [
+        "High",
+        "White",
+        "18 to 60 years"
+      ],
+      "candidates": [
+        "NYC_1370",
+        "NYC_0280",
+        "NYC_0307",
+        "NYC_1364",
+        "NYC_0313",
+        "NYC_1373",
+        "NYC_0298",
+        "NYC_0304",
+        "NYC_0274",
+        "NYC_0322"
+      ]
+    },
+    {
+      "slot": "T03",
+      "group": [
+        "High",
+        "White",
+        "Over 60 years"
+      ],
+      "candidates": [
+        "NYC_1714",
+        "NYC_0664",
+        "NYC_0622",
+        "NYC_1672",
+        "NYC_1717",
+        "NYC_0658",
+        "NYC_1687",
+        "NYC_1690",
+        "NYC_0631",
+        "NYC_1699"
+      ]
+    },
+    {
+      "slot": "T04",
+      "group": [
+        "High",
+        "Black",
+        "Under 18 years"
+      ],
+      "candidates": [
+        "NYC_0747",
+        "NYC_0717",
+        "NYC_1815",
+        "NYC_1833",
+        "NYC_0735",
+        "NYC_1785",
+        "NYC_1779",
+        "NYC_1776",
+        "NYC_1830",
+        "NYC_1788"
+      ]
+    },
+    {
+      "slot": "T05",
+      "group": [
+        "High",
+        "Black",
+        "18 to 60 years"
+      ],
+      "candidates": [
+        "NYC_0073",
+        "NYC_1130",
+        "NYC_0046",
+        "NYC_0055",
+        "NYC_0109",
+        "NYC_1133",
+        "NYC_1142",
+        "NYC_1160",
+        "NYC_0070",
+        "NYC_1112"
+      ]
+    },
+    {
+      "slot": "T06",
+      "group": [
+        "High",
+        "Black",
+        "Over 60 years"
+      ],
+      "candidates": [
+        "NYC_1502",
+        "NYC_0424",
+        "NYC_1448",
+        "NYC_0397",
+        "NYC_0379",
+        "NYC_0430",
+        "NYC_0394",
+        "NYC_1457",
+        "NYC_1433",
+        "NYC_1475"
+      ]
+    },
+    {
+      "slot": "T07",
+      "group": [
+        "High",
+        "Other",
+        "Under 18 years"
+      ],
+      "candidates": [
+        "NYC_0891",
+        "NYC_1905",
+        "NYC_1968",
+        "NYC_0828",
+        "NYC_0897",
+        "NYC_0864",
+        "NYC_1896",
+        "NYC_1947",
+        "NYC_0918",
+        "NYC_0882"
+      ]
+    },
+    {
+      "slot": "T08",
+      "group": [
+        "High",
+        "Other",
+        "18 to 60 years"
+      ],
+      "candidates": [
+        "NYC_0169",
+        "NYC_0172",
+        "NYC_0193",
+        "NYC_0136",
+        "NYC_1232",
+        "NYC_0160",
+        "NYC_1223",
+        "NYC_1220",
+        "NYC_0226",
+        "NYC_1241"
+      ]
+    },
+    {
+      "slot": "T09",
+      "group": [
+        "High",
+        "Other",
+        "Over 60 years"
+      ],
+      "candidates": [
+        "NYC_0541",
+        "NYC_1564",
+        "NYC_0514",
+        "NYC_1627",
+        "NYC_1597",
+        "NYC_1591",
+        "NYC_1555",
+        "NYC_1600",
+        "NYC_0511",
+        "NYC_0547"
+      ]
+    },
+    {
+      "slot": "T10",
+      "group": [
+        "Medium",
+        "White",
+        "Under 18 years"
+      ],
+      "candidates": [
+        "NYC_0985",
+        "NYC_1009",
+        "NYC_0991",
+        "NYC_2035",
+        "NYC_2089",
+        "NYC_0982",
+        "NYC_2020",
+        "NYC_0973",
+        "NYC_1018",
+        "NYC_2011"
+      ]
+    },
+    {
+      "slot": "T11",
+      "group": [
+        "Medium",
+        "White",
+        "18 to 60 years"
+      ],
+      "candidates": [
+        "NYC_0345",
+        "NYC_0300",
+        "NYC_0282",
+        "NYC_0309",
+        "NYC_0312",
+        "NYC_1375",
+        "NYC_1333",
+        "NYC_0318",
+        "NYC_0291",
+        "NYC_1360"
+      ]
+    },
+    {
+      "slot": "T12",
+      "group": [
+        "Medium",
+        "White",
+        "Over 60 years"
+      ],
+      "candidates": [
+        "NYC_1719",
+        "NYC_0660",
+        "NYC_1689",
+        "NYC_1716",
+        "NYC_0675",
+        "NYC_0663",
+        "NYC_1725",
+        "NYC_1692",
+        "NYC_1746",
+        "NYC_1728"
+      ]
+    },
+    {
+      "slot": "T13",
+      "group": [
+        "Medium",
+        "Black",
+        "Under 18 years"
+      ],
+      "candidates": [
+        "NYC_1808",
+        "NYC_0812",
+        "NYC_1826",
+        "NYC_1853",
+        "NYC_0758",
+        "NYC_0752",
+        "NYC_1781",
+        "NYC_0713",
+        "NYC_1850",
+        "NYC_0767"
+      ]
+    },
+    {
+      "slot": "T14",
+      "group": [
+        "Medium",
+        "Black",
+        "18 to 60 years"
+      ],
+      "candidates": [
+        "NYC_1072",
+        "NYC_0084",
+        "NYC_0093",
+        "NYC_1105",
+        "NYC_1135",
+        "NYC_0048",
+        "NYC_0111",
+        "NYC_1141",
+        "NYC_1153",
+        "NYC_0015"
+      ]
+    },
+    {
+      "slot": "T15",
+      "group": [
+        "Medium",
+        "Black",
+        "Over 60 years"
+      ],
+      "candidates": [
+        "NYC_1423",
+        "NYC_1480",
+        "NYC_0399",
+        "NYC_0426",
+        "NYC_0435",
+        "NYC_1450",
+        "NYC_0354",
+        "NYC_1477",
+        "NYC_1486",
+        "NYC_0417"
+      ]
+    },
+    {
+      "slot": "T16",
+      "group": [
+        "Medium",
+        "Other",
+        "Under 18 years"
+      ],
+      "candidates": [
+        "NYC_0896",
+        "NYC_1985",
+        "NYC_0881",
+        "NYC_1907",
+        "NYC_0902",
+        "NYC_0830",
+        "NYC_1949",
+        "NYC_1943",
+        "NYC_1967",
+        "NYC_1880"
+      ]
+    },
+    {
+      "slot": "T17",
+      "group": [
+        "Medium",
+        "Other",
+        "18 to 60 years"
+      ],
+      "candidates": [
+        "NYC_0138",
+        "NYC_0201",
+        "NYC_0198",
+        "NYC_1252",
+        "NYC_0228",
+        "NYC_0219",
+        "NYC_0183",
+        "NYC_0210",
+        "NYC_1234",
+        "NYC_1240"
+      ]
+    },
+    {
+      "slot": "T18",
+      "group": [
+        "Medium",
+        "Other",
+        "Over 60 years"
+      ],
+      "candidates": [
+        "NYC_0549",
+        "NYC_0531",
+        "NYC_0561",
+        "NYC_1584",
+        "NYC_0570",
+        "NYC_1575",
+        "NYC_1536",
+        "NYC_1617",
+        "NYC_0543",
+        "NYC_0534"
+      ]
+    },
+    {
+      "slot": "T19",
+      "group": [
+        "Low",
+        "White",
+        "Under 18 years"
+      ],
+      "candidates": [
+        "NYC_0978",
+        "NYC_0987",
+        "NYC_2022",
+        "NYC_0948",
+        "NYC_2019",
+        "NYC_2028",
+        "NYC_1041",
+        "NYC_0969",
+        "NYC_1026",
+        "NYC_2010"
+      ]
+    },
+    {
+      "slot": "T20",
+      "group": [
+        "Low",
+        "White",
+        "18 to 60 years"
+      ],
+      "candidates": [
+        "NYC_0335",
+        "NYC_1305",
+        "NYC_0317",
+        "NYC_1311",
+        "NYC_0344",
+        "NYC_1368",
+        "NYC_1383",
+        "NYC_1371",
+        "NYC_0308",
+        "NYC_0326"
+      ]
+    },
+    {
+      "slot": "T21",
+      "group": [
+        "Low",
+        "White",
+        "Over 60 years"
+      ],
+      "candidates": [
+        "NYC_0674",
+        "NYC_0665",
+        "NYC_1688",
+        "NYC_1727",
+        "NYC_1739",
+        "NYC_1742",
+        "NYC_1733",
+        "NYC_1736",
+        "NYC_1655",
+        "NYC_0620"
+      ]
+    },
+    {
+      "slot": "T22",
+      "group": [
+        "Low",
+        "Black",
+        "Under 18 years"
+      ],
+      "candidates": [
+        "NYC_0739",
+        "NYC_1831",
+        "NYC_0781",
+        "NYC_0784",
+        "NYC_1840",
+        "NYC_0811",
+        "NYC_0778",
+        "NYC_0727",
+        "NYC_1777",
+        "NYC_1825"
+      ]
+    },
+    {
+      "slot": "T23",
+      "group": [
+        "Low",
+        "Black",
+        "18 to 60 years"
+      ],
+      "candidates": [
+        "NYC_1137",
+        "NYC_1071",
+        "NYC_0020",
+        "NYC_1149",
+        "NYC_1077",
+        "NYC_0014",
+        "NYC_1140",
+        "NYC_0092",
+        "NYC_1116",
+        "NYC_1107"
+      ]
+    },
+    {
+      "slot": "T24",
+      "group": [
+        "Low",
+        "Black",
+        "Over 60 years"
+      ],
+      "candidates": [
+        "NYC_0407",
+        "NYC_0404",
+        "NYC_0425",
+        "NYC_0416",
+        "NYC_1422",
+        "NYC_1494",
+        "NYC_1464",
+        "NYC_0443",
+        "NYC_1455",
+        "NYC_0383"
+      ]
+    },
+    {
+      "slot": "T25",
+      "group": [
+        "Low",
+        "Other",
+        "Under 18 years"
+      ],
+      "candidates": [
+        "NYC_0907",
+        "NYC_0892",
+        "NYC_1885",
+        "NYC_1909",
+        "NYC_0865",
+        "NYC_0880",
+        "NYC_1918",
+        "NYC_1963",
+        "NYC_1972",
+        "NYC_1960"
+      ]
+    },
+    {
+      "slot": "T26",
+      "group": [
+        "Low",
+        "Other",
+        "18 to 60 years"
+      ],
+      "candidates": [
+        "NYC_1188",
+        "NYC_0143",
+        "NYC_0218",
+        "NYC_1278",
+        "NYC_0227",
+        "NYC_0209",
+        "NYC_0137",
+        "NYC_1260",
+        "NYC_1257",
+        "NYC_1194"
+      ]
+    },
+    {
+      "slot": "T27",
+      "group": [
+        "Low",
+        "Other",
+        "Over 60 years"
+      ],
+      "candidates": [
+        "NYC_0569",
+        "NYC_0551",
+        "NYC_1607",
+        "NYC_0524",
+        "NYC_0557",
+        "NYC_1544",
+        "NYC_0575",
+        "NYC_0548",
+        "NYC_0518",
+        "NYC_1538"
+      ]
+    }
+  ]
+}

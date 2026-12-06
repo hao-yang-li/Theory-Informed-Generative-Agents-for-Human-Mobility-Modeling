@@ -1,0 +1,947 @@
+[
+  {
+    "slot": "T01",
+    "type_id": "NYC_0944",
+    "sex": "Female",
+    "age_group": "Under 18 years",
+    "race": "White",
+    "industry": "Arts entertainment and recreation and accommodation and food services",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "High",
+    "nyc_residents": 44,
+    "manhattan_residents": 25,
+    "category_shares": {
+      "Retail & Trade": 0.15942028985507248,
+      "Others": 0.10144927536231883,
+      "Education": 0.2608695652173913,
+      "Health Care": 0.057971014492753624,
+      "Arts & Recreation": 0.21739130434782608,
+      "Food & Accommodation": 0.20289855072463767
+    },
+    "affinity": {
+      "income": {
+        "High": 1.15,
+        "Medium": 1.0,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "177564",
+    "simulation_seed": 1008
+  },
+  {
+    "slot": "T02",
+    "type_id": "NYC_0280",
+    "sex": "Female",
+    "age_group": "18 to 60 years",
+    "race": "White",
+    "industry": "Information",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "High",
+    "nyc_residents": 176,
+    "manhattan_residents": 109,
+    "category_shares": {
+      "Retail & Trade": 0.17647058823529413,
+      "Others": 0.2058823529411765,
+      "Education": 0.08823529411764706,
+      "Health Care": 0.10294117647058824,
+      "Arts & Recreation": 0.19117647058823534,
+      "Food & Accommodation": 0.23529411764705888
+    },
+    "affinity": {
+      "income": {
+        "High": 1.15,
+        "Medium": 1.05,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 1.03,
+        "Black": 1.0,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": true,
+    "agent_id": "184384",
+    "simulation_seed": 1002
+  },
+  {
+    "slot": "T03",
+    "type_id": "NYC_1690",
+    "sex": "Male",
+    "age_group": "Over 60 years",
+    "race": "White",
+    "industry": "Manufacturing",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "High",
+    "nyc_residents": 48,
+    "manhattan_residents": 32,
+    "category_shares": {
+      "Retail & Trade": 0.20338983050847456,
+      "Others": 0.1694915254237288,
+      "Education": 0.03389830508474576,
+      "Health Care": 0.23728813559322032,
+      "Arts & Recreation": 0.1694915254237288,
+      "Food & Accommodation": 0.1864406779661017
+    },
+    "affinity": {
+      "income": {
+        "High": 1.15,
+        "Medium": 1.05,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "174854",
+    "simulation_seed": 1005
+  },
+  {
+    "slot": "T04",
+    "type_id": "NYC_1785",
+    "sex": "Male",
+    "age_group": "Under 18 years",
+    "race": "Black",
+    "industry": "Educational services and health care and social assistance",
+    "home_cbg_edu": "Medium",
+    "home_cbg_income_level": "High",
+    "nyc_residents": 26,
+    "manhattan_residents": 2,
+    "category_shares": {
+      "Retail & Trade": 0.14705882352941177,
+      "Others": 0.08823529411764706,
+      "Education": 0.2647058823529412,
+      "Health Care": 0.07352941176470588,
+      "Arts & Recreation": 0.23529411764705885,
+      "Food & Accommodation": 0.1911764705882353
+    },
+    "affinity": {
+      "income": {
+        "High": 1.15,
+        "Medium": 1.1,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.1,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "205077",
+    "simulation_seed": 1003
+  },
+  {
+    "slot": "T05",
+    "type_id": "NYC_0109",
+    "sex": "Female",
+    "age_group": "18 to 60 years",
+    "race": "Black",
+    "industry": "Wholesale trade",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "High",
+    "nyc_residents": 5,
+    "manhattan_residents": 2,
+    "category_shares": {
+      "Retail & Trade": 0.24999999999999997,
+      "Others": 0.14705882352941174,
+      "Education": 0.08823529411764705,
+      "Health Care": 0.1323529411764706,
+      "Arts & Recreation": 0.16176470588235295,
+      "Food & Accommodation": 0.2205882352941176
+    },
+    "affinity": {
+      "income": {
+        "High": 1.15,
+        "Medium": 1.0,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.1,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "171613",
+    "simulation_seed": 1010
+  },
+  {
+    "slot": "T06",
+    "type_id": "NYC_1475",
+    "sex": "Male",
+    "age_group": "Over 60 years",
+    "race": "Black",
+    "industry": "Professional scientific and management and administrative and waste management services",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "High",
+    "nyc_residents": 22,
+    "manhattan_residents": 5,
+    "category_shares": {
+      "Retail & Trade": 0.1746031746031746,
+      "Others": 0.19047619047619044,
+      "Education": 0.07936507936507936,
+      "Health Care": 0.23809523809523808,
+      "Arts & Recreation": 0.14285714285714285,
+      "Food & Accommodation": 0.1746031746031746
+    },
+    "affinity": {
+      "income": {
+        "High": 1.2,
+        "Medium": 1.05,
+        "Low": 0.85
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.2,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "208693",
+    "simulation_seed": 1003
+  },
+  {
+    "slot": "T07",
+    "type_id": "NYC_0891",
+    "sex": "Female",
+    "age_group": "Under 18 years",
+    "race": "Other",
+    "industry": "Professional scientific and management and administrative and waste management services",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "High",
+    "nyc_residents": 31,
+    "manhattan_residents": 17,
+    "category_shares": {
+      "Retail & Trade": 0.15714285714285717,
+      "Others": 0.11428571428571431,
+      "Education": 0.27142857142857146,
+      "Health Care": 0.07142857142857144,
+      "Arts & Recreation": 0.2,
+      "Food & Accommodation": 0.18571428571428575
+    },
+    "affinity": {
+      "income": {
+        "High": 1.2,
+        "Medium": 1.0,
+        "Low": 0.85
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.05
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "164379",
+    "simulation_seed": 1003
+  },
+  {
+    "slot": "T08",
+    "type_id": "NYC_0193",
+    "sex": "Female",
+    "age_group": "18 to 60 years",
+    "race": "Other",
+    "industry": "Professional scientific and management and administrative and waste management services",
+    "home_cbg_edu": "Low",
+    "home_cbg_income_level": "High",
+    "nyc_residents": 6,
+    "manhattan_residents": 1,
+    "category_shares": {
+      "Retail & Trade": 0.20967741935483875,
+      "Others": 0.19354838709677422,
+      "Education": 0.08064516129032259,
+      "Health Care": 0.12903225806451615,
+      "Arts & Recreation": 0.16129032258064518,
+      "Food & Accommodation": 0.22580645161290325
+    },
+    "affinity": {
+      "income": {
+        "High": 1.2,
+        "Medium": 1.05,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.1
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "158207",
+    "simulation_seed": 1006
+  },
+  {
+    "slot": "T09",
+    "type_id": "NYC_1600",
+    "sex": "Male",
+    "age_group": "Over 60 years",
+    "race": "Other",
+    "industry": "Public administration",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "High",
+    "nyc_residents": 9,
+    "manhattan_residents": 4,
+    "category_shares": {
+      "Retail & Trade": 0.1846153846153846,
+      "Others": 0.2,
+      "Education": 0.06153846153846154,
+      "Health Care": 0.23076923076923078,
+      "Arts & Recreation": 0.16923076923076924,
+      "Food & Accommodation": 0.15384615384615385
+    },
+    "affinity": {
+      "income": {
+        "High": 1.2,
+        "Medium": 1.05,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "179746",
+    "simulation_seed": 1008
+  },
+  {
+    "slot": "T10",
+    "type_id": "NYC_2020",
+    "sex": "Male",
+    "age_group": "Under 18 years",
+    "race": "White",
+    "industry": "Finance and insurance and real estate and rental and leasing",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Medium",
+    "nyc_residents": 100,
+    "manhattan_residents": 14,
+    "category_shares": {
+      "Retail & Trade": 0.16901408450704222,
+      "Others": 0.11267605633802817,
+      "Education": 0.2676056338028169,
+      "Health Care": 0.042253521126760556,
+      "Arts & Recreation": 0.22535211267605634,
+      "Food & Accommodation": 0.18309859154929578
+    },
+    "affinity": {
+      "income": {
+        "High": 1.1,
+        "Medium": 1.1,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "159784",
+    "simulation_seed": 1010
+  },
+  {
+    "slot": "T11",
+    "type_id": "NYC_1360",
+    "sex": "Male",
+    "age_group": "18 to 60 years",
+    "race": "White",
+    "industry": "Professional scientific and management and administrative and waste management services",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Medium",
+    "nyc_residents": 277,
+    "manhattan_residents": 70,
+    "category_shares": {
+      "Retail & Trade": 0.18749999999999997,
+      "Others": 0.21874999999999997,
+      "Education": 0.09374999999999999,
+      "Health Care": 0.09374999999999999,
+      "Arts & Recreation": 0.18749999999999997,
+      "Food & Accommodation": 0.21874999999999997
+    },
+    "affinity": {
+      "income": {
+        "High": 1.15,
+        "Medium": 1.1,
+        "Low": 0.95
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "194320",
+    "simulation_seed": 1008
+  },
+  {
+    "slot": "T12",
+    "type_id": "NYC_0663",
+    "sex": "Female",
+    "age_group": "Over 60 years",
+    "race": "White",
+    "industry": "Professional scientific and management and administrative and waste management services",
+    "home_cbg_edu": "Low",
+    "home_cbg_income_level": "Medium",
+    "nyc_residents": 4,
+    "manhattan_residents": 1,
+    "category_shares": {
+      "Retail & Trade": 0.23076923076923078,
+      "Others": 0.1846153846153846,
+      "Education": 0.04615384615384615,
+      "Health Care": 0.24615384615384617,
+      "Arts & Recreation": 0.13846153846153847,
+      "Food & Accommodation": 0.15384615384615385
+    },
+    "affinity": {
+      "income": {
+        "High": 1.1,
+        "Medium": 1.1,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "213413",
+    "simulation_seed": 1002
+  },
+  {
+    "slot": "T13",
+    "type_id": "NYC_1781",
+    "sex": "Male",
+    "age_group": "Under 18 years",
+    "race": "Black",
+    "industry": "Educational services and health care and social assistance",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Medium",
+    "nyc_residents": 32,
+    "manhattan_residents": 8,
+    "category_shares": {
+      "Retail & Trade": 0.13043478260869568,
+      "Others": 0.10144927536231885,
+      "Education": 0.2753623188405797,
+      "Health Care": 0.08695652173913043,
+      "Arts & Recreation": 0.2173913043478261,
+      "Food & Accommodation": 0.1884057971014493
+    },
+    "affinity": {
+      "income": {
+        "High": 1.0,
+        "Medium": 1.1,
+        "Low": 0.95
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.1,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "194815",
+    "simulation_seed": 1010
+  },
+  {
+    "slot": "T14",
+    "type_id": "NYC_0048",
+    "sex": "Female",
+    "age_group": "18 to 60 years",
+    "race": "Black",
+    "industry": "Information",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Medium",
+    "nyc_residents": 13,
+    "manhattan_residents": 1,
+    "category_shares": {
+      "Retail & Trade": 0.1764705882352941,
+      "Others": 0.20588235294117643,
+      "Education": 0.10294117647058822,
+      "Health Care": 0.1323529411764706,
+      "Arts & Recreation": 0.16176470588235295,
+      "Food & Accommodation": 0.2205882352941176
+    },
+    "affinity": {
+      "income": {
+        "High": 1.1,
+        "Medium": 1.15,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 0.95,
+        "Black": 1.15,
+        "Other": 1.05
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "202946",
+    "simulation_seed": 1010
+  },
+  {
+    "slot": "T15",
+    "type_id": "NYC_0417",
+    "sex": "Female",
+    "age_group": "Over 60 years",
+    "race": "Black",
+    "industry": "Other services except public administration",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Medium",
+    "nyc_residents": 7,
+    "manhattan_residents": 1,
+    "category_shares": {
+      "Retail & Trade": 0.203125,
+      "Others": 0.21874999999999997,
+      "Education": 0.0625,
+      "Health Care": 0.25,
+      "Arts & Recreation": 0.140625,
+      "Food & Accommodation": 0.125
+    },
+    "affinity": {
+      "income": {
+        "High": 1.0,
+        "Medium": 1.15,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 0.95,
+        "Black": 1.2,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "201933",
+    "simulation_seed": 1008
+  },
+  {
+    "slot": "T16",
+    "type_id": "NYC_1949",
+    "sex": "Male",
+    "age_group": "Under 18 years",
+    "race": "Other",
+    "industry": "Professional scientific and management and administrative and waste management services",
+    "home_cbg_edu": "Medium",
+    "home_cbg_income_level": "Medium",
+    "nyc_residents": 18,
+    "manhattan_residents": 1,
+    "category_shares": {
+      "Retail & Trade": 0.14492753623188406,
+      "Others": 0.15942028985507248,
+      "Education": 0.2608695652173913,
+      "Health Care": 0.043478260869565216,
+      "Arts & Recreation": 0.21739130434782608,
+      "Food & Accommodation": 0.17391304347826086
+    },
+    "affinity": {
+      "income": {
+        "High": 1.05,
+        "Medium": 1.15,
+        "Low": 0.95
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.05
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "202335",
+    "simulation_seed": 1003
+  },
+  {
+    "slot": "T17",
+    "type_id": "NYC_0201",
+    "sex": "Female",
+    "age_group": "18 to 60 years",
+    "race": "Other",
+    "industry": "Public administration",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Medium",
+    "nyc_residents": 18,
+    "manhattan_residents": 6,
+    "category_shares": {
+      "Retail & Trade": 0.18749999999999997,
+      "Others": 0.15625,
+      "Education": 0.125,
+      "Health Care": 0.125,
+      "Arts & Recreation": 0.18749999999999997,
+      "Food & Accommodation": 0.21874999999999997
+    },
+    "affinity": {
+      "income": {
+        "High": 1.1,
+        "Medium": 1.15,
+        "Low": 0.95
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.05
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "161999",
+    "simulation_seed": 1003
+  },
+  {
+    "slot": "T18",
+    "type_id": "NYC_0534",
+    "sex": "Female",
+    "age_group": "Over 60 years",
+    "race": "Other",
+    "industry": "Other services except public administration",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Medium",
+    "nyc_residents": 5,
+    "manhattan_residents": 1,
+    "category_shares": {
+      "Retail & Trade": 0.20634920634920637,
+      "Others": 0.2380952380952381,
+      "Education": 0.0634920634920635,
+      "Health Care": 0.2222222222222222,
+      "Arts & Recreation": 0.14285714285714288,
+      "Food & Accommodation": 0.126984126984127
+    },
+    "affinity": {
+      "income": {
+        "High": 1.05,
+        "Medium": 1.15,
+        "Low": 0.9
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 0.97,
+        "Other": 1.1
+      }
+    },
+    "affinity_example": true,
+    "agent_id": "215295",
+    "simulation_seed": 1006
+  },
+  {
+    "slot": "T19",
+    "type_id": "NYC_0969",
+    "sex": "Female",
+    "age_group": "Under 18 years",
+    "race": "White",
+    "industry": "Educational services and health care and social assistance",
+    "home_cbg_edu": "Medium",
+    "home_cbg_income_level": "Low",
+    "nyc_residents": 103,
+    "manhattan_residents": 14,
+    "category_shares": {
+      "Retail & Trade": 0.15492957746478872,
+      "Others": 0.08450704225352111,
+      "Education": 0.2676056338028169,
+      "Health Care": 0.1267605633802817,
+      "Arts & Recreation": 0.19718309859154926,
+      "Food & Accommodation": 0.16901408450704222
+    },
+    "affinity": {
+      "income": {
+        "High": 0.95,
+        "Medium": 1.05,
+        "Low": 1.05
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "159357",
+    "simulation_seed": 1006
+  },
+  {
+    "slot": "T20",
+    "type_id": "NYC_1305",
+    "sex": "Male",
+    "age_group": "18 to 60 years",
+    "race": "White",
+    "industry": "Construction",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Low",
+    "nyc_residents": 28,
+    "manhattan_residents": 5,
+    "category_shares": {
+      "Retail & Trade": 0.24590163934426232,
+      "Others": 0.19672131147540983,
+      "Education": 0.04918032786885246,
+      "Health Care": 0.11475409836065574,
+      "Arts & Recreation": 0.1639344262295082,
+      "Food & Accommodation": 0.22950819672131148
+    },
+    "affinity": {
+      "income": {
+        "High": 0.95,
+        "Medium": 1.05,
+        "Low": 1.05
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "206217",
+    "simulation_seed": 1002
+  },
+  {
+    "slot": "T21",
+    "type_id": "NYC_1742",
+    "sex": "Male",
+    "age_group": "Over 60 years",
+    "race": "White",
+    "industry": "Transportation and warehousing and utilities",
+    "home_cbg_edu": "Medium",
+    "home_cbg_income_level": "Low",
+    "nyc_residents": 40,
+    "manhattan_residents": 6,
+    "category_shares": {
+      "Retail & Trade": 0.2631578947368421,
+      "Others": 0.15789473684210525,
+      "Education": 0.03508771929824561,
+      "Health Care": 0.24561403508771928,
+      "Arts & Recreation": 0.12280701754385964,
+      "Food & Accommodation": 0.17543859649122806
+    },
+    "affinity": {
+      "income": {
+        "High": 0.9,
+        "Medium": 1.1,
+        "Low": 1.05
+      },
+      "race": {
+        "White": 1.05,
+        "Black": 0.95,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "186553",
+    "simulation_seed": 1008
+  },
+  {
+    "slot": "T22",
+    "type_id": "NYC_0784",
+    "sex": "Female",
+    "age_group": "Under 18 years",
+    "race": "Black",
+    "industry": "Public administration",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Low",
+    "nyc_residents": 10,
+    "manhattan_residents": 2,
+    "category_shares": {
+      "Retail & Trade": 0.15068493150684933,
+      "Others": 0.136986301369863,
+      "Education": 0.2602739726027397,
+      "Health Care": 0.0821917808219178,
+      "Arts & Recreation": 0.1917808219178082,
+      "Food & Accommodation": 0.17808219178082194
+    },
+    "affinity": {
+      "income": {
+        "High": 0.9,
+        "Medium": 1.1,
+        "Low": 1.15
+      },
+      "race": {
+        "White": 0.95,
+        "Black": 1.15,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "198698",
+    "simulation_seed": 1010
+  },
+  {
+    "slot": "T23",
+    "type_id": "NYC_0020",
+    "sex": "Female",
+    "age_group": "18 to 60 years",
+    "race": "Black",
+    "industry": "Construction",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Low",
+    "nyc_residents": 2,
+    "manhattan_residents": 1,
+    "category_shares": {
+      "Retail & Trade": 0.25,
+      "Others": 0.15,
+      "Education": 0.09999999999999999,
+      "Health Care": 0.16666666666666666,
+      "Arts & Recreation": 0.13333333333333333,
+      "Food & Accommodation": 0.19999999999999998
+    },
+    "affinity": {
+      "income": {
+        "High": 1.05,
+        "Medium": 1.15,
+        "Low": 1.1
+      },
+      "race": {
+        "White": 0.95,
+        "Black": 1.15,
+        "Other": 1.05
+      }
+    },
+    "affinity_example": true,
+    "agent_id": "214553",
+    "simulation_seed": 1003
+  },
+  {
+    "slot": "T24",
+    "type_id": "NYC_0383",
+    "sex": "Female",
+    "age_group": "Over 60 years",
+    "race": "Black",
+    "industry": "Educational services and health care and social assistance",
+    "home_cbg_edu": "Low",
+    "home_cbg_income_level": "Low",
+    "nyc_residents": 91,
+    "manhattan_residents": 11,
+    "category_shares": {
+      "Retail & Trade": 0.20338983050847456,
+      "Others": 0.1864406779661017,
+      "Education": 0.11864406779661016,
+      "Health Care": 0.28813559322033894,
+      "Arts & Recreation": 0.0847457627118644,
+      "Food & Accommodation": 0.11864406779661016
+    },
+    "affinity": {
+      "income": {
+        "High": 0.85,
+        "Medium": 1.05,
+        "Low": 1.1
+      },
+      "race": {
+        "White": 0.9,
+        "Black": 1.2,
+        "Other": 1.0
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "205009",
+    "simulation_seed": 1009
+  },
+  {
+    "slot": "T25",
+    "type_id": "NYC_1963",
+    "sex": "Male",
+    "age_group": "Under 18 years",
+    "race": "Other",
+    "industry": "Retail trade",
+    "home_cbg_edu": "Low",
+    "home_cbg_income_level": "Low",
+    "nyc_residents": 58,
+    "manhattan_residents": 2,
+    "category_shares": {
+      "Retail & Trade": 0.2173913043478261,
+      "Others": 0.10144927536231885,
+      "Education": 0.26086956521739135,
+      "Health Care": 0.043478260869565216,
+      "Arts & Recreation": 0.2028985507246377,
+      "Food & Accommodation": 0.17391304347826086
+    },
+    "affinity": {
+      "income": {
+        "High": 0.85,
+        "Medium": 1.1,
+        "Low": 1.15
+      },
+      "race": {
+        "White": 0.95,
+        "Black": 1.0,
+        "Other": 1.1
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "159203",
+    "simulation_seed": 1001
+  },
+  {
+    "slot": "T26",
+    "type_id": "NYC_0218",
+    "sex": "Female",
+    "age_group": "18 to 60 years",
+    "race": "Other",
+    "industry": "Transportation and warehousing and utilities",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Low",
+    "nyc_residents": 4,
+    "manhattan_residents": 2,
+    "category_shares": {
+      "Retail & Trade": 0.2833333333333333,
+      "Others": 0.16666666666666666,
+      "Education": 0.09999999999999999,
+      "Health Care": 0.15,
+      "Arts & Recreation": 0.11666666666666665,
+      "Food & Accommodation": 0.18333333333333335
+    },
+    "affinity": {
+      "income": {
+        "High": 0.9,
+        "Medium": 1.1,
+        "Low": 1.1
+      },
+      "race": {
+        "White": 1.0,
+        "Black": 1.0,
+        "Other": 1.1
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "207738",
+    "simulation_seed": 1008
+  },
+  {
+    "slot": "T27",
+    "type_id": "NYC_0551",
+    "sex": "Female",
+    "age_group": "Over 60 years",
+    "race": "Other",
+    "industry": "Public administration",
+    "home_cbg_edu": "High",
+    "home_cbg_income_level": "Low",
+    "nyc_residents": 3,
+    "manhattan_residents": 3,
+    "category_shares": {
+      "Retail & Trade": 0.2105263157894737,
+      "Others": 0.19298245614035092,
+      "Education": 0.07017543859649124,
+      "Health Care": 0.26315789473684215,
+      "Arts & Recreation": 0.14035087719298248,
+      "Food & Accommodation": 0.12280701754385966
+    },
+    "affinity": {
+      "income": {
+        "High": 0.95,
+        "Medium": 1.1,
+        "Low": 1.1
+      },
+      "race": {
+        "White": 0.95,
+        "Black": 0.95,
+        "Other": 1.15
+      }
+    },
+    "affinity_example": false,
+    "agent_id": "157823",
+    "simulation_seed": 1003
+  }
+]

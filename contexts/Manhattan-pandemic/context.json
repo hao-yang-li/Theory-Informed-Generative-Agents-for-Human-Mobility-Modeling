@@ -1,0 +1,7 @@
+{
+  "name": "Manhattan-pandemic",
+  "cbg_prefix": "36061",
+  "destination_scope": "origin",
+  "event_mode": "whole_week",
+  "event_steps_0_based": null
+}

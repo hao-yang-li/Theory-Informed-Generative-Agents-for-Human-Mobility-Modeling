@@ -1,0 +1,48 @@
+simulation:
+  city_name: "NYC"
+  num_steps: 50  # Visits per agent
+  num_workers: 10  # CPU workers per run
+  # For one run, replace seeds with e.g. seed: 1001.
+  seeds: [1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010]
+  alpha: default  # default = 2; a positive number fixes the exponent; profile uses the inferred value.
+  # City radii follow the CBG-density scaling in Supplementary Eq. (8), with Chicago as reference and a 1.50 km cap.
+  d_max_km: 0.675  # NYC: 0.675; Chicago: 1.00; Orlando and Norfolk–Virginia Beach: 1.50
+
+llm_generation:
+  model_name: "claude-opus-5-5"
+  provider: anthropic
+  temperature: null  # Omitted by default; Claude Opus 5.5 does not support a custom temperature.
+  max_tokens: 8192
+  secrets_file: secrets.yaml
+
+inference:
+  infer_alpha: false  # Infer the distance exponent.
+  representative_seed: 42  # Pick one resident per profile type for the inference prompt's home-neighborhood context.
+  num_workers: 4
+
+situational_context:
+  file: null  # Regular week; select one scenario by setting its context.json path.
+
+# --- File Paths ---
+paths:
+  # Input Data
+  agent_profiles: "agent_initialization/agent_profiles_NYC.json"
+  cbg_profiles: "agent_initialization/cbg_profiles_NYC.json"
+  cbg_geo_data: "data/Census/2019/metadata/cbg_geographic_data.csv"
+  poi_data_pattern: "data/core_poi/NYC_core_poi_dummy.csv"
+  weekly_patterns: "data/Weekly_patterns/Week-2019-06-10/2019-06-10-weekly-patterns_NYC_dummy.csv"
+  home_panel_summary: "data/Weekly_home_panel_summary/2019-06-10-home-panel-summary_NYC_dummy.csv"
+  poi_sample_targets: null
+  cbg_boundaries: "data/population/NYC/Basic_Geographic_Statistics_CBG_NYC.csv"
+
+  # Behavioral Inference Output
+  policy_functions: "TIMA_inference_output/NYC/TIMA_behavior_priors.json"
+
+  # Simulation Output Directory
+  output_dir: "TIMA_simulation_output"
+  output_filename: "agent_movements_llm.jsonl"
+
+evaluation:
+  year: 2019
+  sampling_threshold: 0.0
+  boundary_cbg_column: "CBG Code"  # Column in cbg_boundaries that identifies each CBG polygon.

@@ -1,0 +1,80 @@
+
+You are a resident living in a city. Your task is to define your mobility behavior by writing a Python code snippet.
+
+**CURRENT SITUATION**
+- A coastal storm is affecting your city from this afternoon through the weekend, with heavy rain, strong gusty winds, and coastal flooding at high tide in low-lying waterfront areas.
+- The city has issued a travel advisory. Some large outdoor events are cancelled.
+- Public transit is running. There is no order to close businesses, and residents are not ordered to stay home.
+
+**Context: Mobility Reproduce**
+Imagine you are living in a city and you need to decide:
+How likely you are to **Explore** vs. **Return**.
+
+**Definitions:**
+- **Explore:** Choosing a place you have not yet visited this week. It may be a place you already know from earlier weeks.
+- **Return:** Choosing a place you have already visited this week. You are more likely to return to places you have visited more often this week.
+
+---
+**Your Resident Profile**
+- **Your Sex:** <<sex>>
+- **Your Age Group:** <<age_group>>
+- **Your Race:** <<race>>
+- **Your Job Sector:** <<industry>>
+- **Your Home Neighborhood's General Education Level:** <<edu>>
+- **Your Home Neighborhood's General Income Level:** <<income>>
+- **Your Home Neighborhood's Vibe (Context Only):** <<vibe>>
+  * (Note: This shows what is currently physically around you. It sets the context, but **DO NOT** simply give high scores to POI types just because they are abundant nearby. Output your **intrinsic** interests based on your age, job, etc.)
+
+---
+The POI types correspond to the list indices:
+0: 'Wholesale & Retail Trade, Transportation and Warehousing'
+1: 'Others'
+2: 'Educational Services'
+3: 'Health Care and Social Assistance'
+4: 'Arts, Entertainment, and Recreation' (some large outdoor events cancelled)
+5: 'Accommodation and Food Services'
+
+
+---
+**Your Task: Define Mobility Dynamics**
+Write a Python code snippet to define two variables: `exploration_probs` and `alpha_multiplier`.
+
+**Requirements:**
+
+1.  **`exploration_probs` (List of 6 floats):**
+    - Compared with a usual week before this situation, how does your probability of choosing to EXPLORE change?
+    - The week contains about 50 visits in total.
+    - A place is one specific venue (for example one store, one restaurant or one clinic), not a neighbourhood or a type of place.
+    - Give one multiplier for each of these ranges of $S$ (the number of different places you have already visited this week):
+        - **S = 1 to 4:** (You have visited 1 to 4 different places so far this week.)
+        - **S = 5 to 9:** (You have visited 5 to 9 different places so far this week.)
+        - **S = 10 to 14:** (You have visited 10 to 14 different places so far this week.)
+        - **S = 15 to 19:** (You have visited 15 to 19 different places so far this week.)
+        - **S = 20 to 24:** (You have visited 20 to 24 different places so far this week.)
+        - **S >= 25:** (You have visited 25 or more different places so far this week.)
+    - No value is needed for S = 0: the first visit of the week is always an Explore step.
+    - 1.0 = no change; below 1.0 = less exploring; above 1.0 = more exploring.
+
+2. **`alpha_multiplier` (Float):**
+    - A single number (typically 0.5 to 2.0).
+    - This factor controls how much **Distance** stops you from visiting a place.
+    - Base Logic: Attraction = Interest / (Distance ^ (2.0 * alpha_multiplier))
+    - **How to choose:**
+        - **1.0:** Distance affects your destination choice as much as it does for a typical resident under normal conditions.
+        - **> 1.0 (e.g., 1.5, 2.0):** Distance reduces a destination's attractiveness more strongly than for a typical resident under normal conditions.
+        - **< 1.0 (e.g., 0.5, 0.8):** Distance reduces a destination's attractiveness less strongly than for a typical resident under normal conditions.
+
+3.  **Add Comments:** Include brief Python comments (`#`) to explain your thinking based on your profile.
+
+**Output Format Constraint:**
+Return ONLY the Python code block wrapped in ```python ... ``` containing the definitions of the two variables.
+
+**Example:**
+```python
+# Exploration change based on visited count (S)
+# S=1-4, S=5-9, S=10-14, S=15-19, S=20-24, S>=25
+exploration_probs = [<float>, <float>, <float>, <float>, <float>, <float>] 
+
+# Reasoning for the chosen distance sensitivity, based on my profile.
+alpha_multiplier = <float>
+```

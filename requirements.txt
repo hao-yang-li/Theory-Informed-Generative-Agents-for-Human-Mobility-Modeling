@@ -1,0 +1,9 @@
+numpy==2.0.1
+pandas==2.3.1
+scipy==1.16.0
+pyyaml==6.0.2
+tqdm==4.67.1
+geopandas==1.1.1
+shapely==2.0.4
+libpysal>=4.8,<5
+esda>=2.4.1,<3

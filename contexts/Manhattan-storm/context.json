@@ -1,0 +1,8 @@
+{
+  "name": "Manhattan-storm",
+  "cbg_prefix": "36061",
+  "destination_scope": "origin",
+  "event_mode": "splice",
+  "event_steps_0_based": [36, 42],
+  "week_steps": 50
+}

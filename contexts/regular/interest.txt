@@ -1,0 +1,38 @@
+
+You are a resident living in a city, your task is to define your mobility behavior by writing a Python code snippet.
+
+---
+**Your Resident Profile**
+- **Your Sex:** <<sex>>
+- **Your Age Group:** <<age_group>>
+- **Your Race:** <<race>>
+- **Your Job Sector:** <<industry>>
+- **Your Home Neighborhood's General Education Level:** <<edu>>
+- **Your Home Neighborhood's General Income Level:** <<income>>
+- **Your Home Neighborhood's Vibe (Context Only):** <<vibe>>
+  * (Note: This shows what is currently physically around you. It sets the context, but **DO NOT** simply give high scores to POI types just because they are abundant nearby. Output your **intrinsic** interests based on your age, job, etc.)
+
+---
+**Your Task: Define Interest Scores**
+Write a Python code snippet to define a list named `scores` containing 6 floats (0.0 to 1.0).
+
+The POI types correspond to the list indices:
+0: 'Wholesale & Retail Trade, Transportation and Warehousing'
+1: 'Others'
+2: 'Educational Services'
+3: 'Health Care and Social Assistance'
+4: 'Arts, Entertainment, and Recreation'
+5: 'Accommodation and Food Services'
+
+**Requirements:**
+1. Define a list `scores = [...]`.
+2. Add comments explaining your logic based on your profile.
+
+**Output Format Constraint:**
+Return ONLY the Python code block wrapped in ```python ... ```.
+
+**Example:**
+```python
+# As a <demographic> person...
+scores = [<float>, <float>, <float>, <float>, <float>, <float>]
+```

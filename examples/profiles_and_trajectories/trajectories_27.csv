@@ -1,0 +1,1351 @@
+example,type_id,agent_id,seed,step,action,category_index,category_name,location,destination_income,destination_race,home_distance_km,previous_step_distance_km,same_home_cbg
+T01,NYC_0944,177564,1008,1,explore,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,,False
+T01,NYC_0944,177564,1008,2,explore,5,Accommodation and Food Services,L2,High,White,0.19093420984528287,0.012494770825989253,False
+T01,NYC_0944,177564,1008,3,return,5,Accommodation and Food Services,L2,High,White,0.19093420984528287,0.0,False
+T01,NYC_0944,177564,1008,4,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,0.012494770825989253,False
+T01,NYC_0944,177564,1008,5,return,5,Accommodation and Food Services,L2,High,White,0.19093420984528287,0.012494770825989253,False
+T01,NYC_0944,177564,1008,6,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,0.012494770825989253,False
+T01,NYC_0944,177564,1008,7,explore,5,Accommodation and Food Services,L3,Medium,White,0.8868038204263957,0.7237032361887299,False
+T01,NYC_0944,177564,1008,8,explore,5,Accommodation and Food Services,L4,High,White,0.4042435867426945,0.6804433319997976,False
+T01,NYC_0944,177564,1008,9,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,0.2550760395628154,False
+T01,NYC_0944,177564,1008,10,explore,4,"Arts, Entertainment, and Recreation",L5,High,White,1.3203092730903336,1.4113814160843658,False
+T01,NYC_0944,177564,1008,11,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,1.4113814160843658,False
+T01,NYC_0944,177564,1008,12,explore,1,Others,L6,High,White,0.2044030213696728,0.18180596440624874,False
+T01,NYC_0944,177564,1008,13,explore,5,Accommodation and Food Services,L7,High,White,3.116865911335712,3.0978023144132543,False
+T01,NYC_0944,177564,1008,14,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,2.958166453798883,False
+T01,NYC_0944,177564,1008,15,explore,4,"Arts, Entertainment, and Recreation",L8,High,White,0.135182709240475,0.04447003824874953,False
+T01,NYC_0944,177564,1008,16,explore,1,Others,L9,High,White,0.724604519683989,0.5913146068445497,False
+T01,NYC_0944,177564,1008,17,return,1,Others,L9,High,White,0.724604519683989,0.0,False
+T01,NYC_0944,177564,1008,18,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,High,White,1.472266571360039,0.8996690476079394,False
+T01,NYC_0944,177564,1008,19,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,High,White,1.4781189961598702,0.008565683737684066,False
+T01,NYC_0944,177564,1008,20,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,1.3328480070578053,False
+T01,NYC_0944,177564,1008,21,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,0.0,False
+T01,NYC_0944,177564,1008,22,return,5,Accommodation and Food Services,L2,High,White,0.19093420984528287,0.012494770825989253,False
+T01,NYC_0944,177564,1008,23,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,0.012494770825989253,False
+T01,NYC_0944,177564,1008,24,explore,5,Accommodation and Food Services,L12,High,White,0.31942217612187485,0.14094307783276405,False
+T01,NYC_0944,177564,1008,25,return,5,Accommodation and Food Services,L2,High,White,0.19093420984528287,0.12897141742211368,False
+T01,NYC_0944,177564,1008,26,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,High,White,1.4781189961598702,1.3247748896408644,False
+T01,NYC_0944,177564,1008,27,return,4,"Arts, Entertainment, and Recreation",L8,High,White,0.135182709240475,1.3724839154905368,False
+T01,NYC_0944,177564,1008,28,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L13,High,White,0.32056656512971843,0.4498859293050268,False
+T01,NYC_0944,177564,1008,29,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,High,White,0.4276463197666364,0.10873586114592074,False
+T01,NYC_0944,177564,1008,30,return,5,Accommodation and Food Services,L2,High,White,0.19093420984528287,0.6053565611555217,False
+T01,NYC_0944,177564,1008,31,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,0.012494770825989253,False
+T01,NYC_0944,177564,1008,32,return,5,Accommodation and Food Services,L3,Medium,White,0.8868038204263957,0.7237032361887299,False
+T01,NYC_0944,177564,1008,33,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,0.7237032361887299,False
+T01,NYC_0944,177564,1008,34,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,0.0,False
+T01,NYC_0944,177564,1008,35,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,0.0,False
+T01,NYC_0944,177564,1008,36,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,0.0,False
+T01,NYC_0944,177564,1008,37,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,High,White,1.472266571360039,1.3265487226179395,False
+T01,NYC_0944,177564,1008,38,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,1.3265487226179395,False
+T01,NYC_0944,177564,1008,39,return,5,Accommodation and Food Services,L3,Medium,White,0.8868038204263957,0.7237032361887299,False
+T01,NYC_0944,177564,1008,40,return,4,"Arts, Entertainment, and Recreation",L8,High,White,0.135182709240475,0.7664553164859526,False
+T01,NYC_0944,177564,1008,41,explore,2,Educational Services,L15,High,White,0.8849283697728579,0.838870198246728,False
+T01,NYC_0944,177564,1008,42,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,High,White,1.4781189961598702,0.8240538238012818,False
+T01,NYC_0944,177564,1008,43,return,5,Accommodation and Food Services,L2,High,White,0.19093420984528287,1.3247748896408644,False
+T01,NYC_0944,177564,1008,44,explore,5,Accommodation and Food Services,L16,High,White,0.24920343578239673,0.06919694730745007,False
+T01,NYC_0944,177564,1008,45,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L17,High,White,0.24284700251483474,0.0067176117932256285,False
+T01,NYC_0944,177564,1008,46,explore,3,Health Care and Social Assistance,L18,High,White,0.38037324700626596,0.5778741288198932,False
+T01,NYC_0944,177564,1008,47,return,5,Accommodation and Food Services,L1,High,White,0.1786845740946355,0.5021468498641738,False
+T01,NYC_0944,177564,1008,48,return,5,Accommodation and Food Services,L2,High,White,0.19093420984528287,0.012494770825989253,False
+T01,NYC_0944,177564,1008,49,return,5,Accommodation and Food Services,L2,High,White,0.19093420984528287,0.0,False
+T01,NYC_0944,177564,1008,50,explore,3,Health Care and Social Assistance,L19,High,White,0.25055453239986547,0.08036997509257553,False
+T02,NYC_0280,184384,1002,1,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,White,0.009151848149476104,,True
+T02,NYC_0280,184384,1002,2,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,White,0.009151848149476104,0.0,True
+T02,NYC_0280,184384,1002,3,explore,4,"Arts, Entertainment, and Recreation",L2,High,White,0.44828648975785557,0.44773019547313225,False
+T02,NYC_0280,184384,1002,4,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,White,0.009151848149476104,0.44773019547313225,True
+T02,NYC_0280,184384,1002,5,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,0.30900660323833534,0.31248466884297976,False
+T02,NYC_0280,184384,1002,6,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Medium,White,0.4071624251565157,0.18082372915744904,False
+T02,NYC_0280,184384,1002,7,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,0.30900660323833534,0.18082372915744904,False
+T02,NYC_0280,184384,1002,8,return,4,"Arts, Entertainment, and Recreation",L2,High,White,0.44828648975785557,0.21596892694324585,False
+T02,NYC_0280,184384,1002,9,explore,5,Accommodation and Food Services,L5,High,White,0.8755425339978347,0.7680629054365148,False
+T02,NYC_0280,184384,1002,10,explore,3,Health Care and Social Assistance,L6,High,White,0.888855237749587,0.01351881092186192,False
+T02,NYC_0280,184384,1002,11,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,White,0.009151848149476104,0.8805583094942546,True
+T02,NYC_0280,184384,1002,12,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Medium,White,0.4071624251565157,0.4138245580426304,False
+T02,NYC_0280,184384,1002,13,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,White,0.009151848149476104,0.4138245580426304,True
+T02,NYC_0280,184384,1002,14,return,5,Accommodation and Food Services,L5,High,White,0.8755425339978347,0.8672354186427854,False
+T02,NYC_0280,184384,1002,15,explore,1,Others,L7,High,Other,0.3960993782059887,1.239712401308355,False
+T02,NYC_0280,184384,1002,16,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Medium,White,0.4071624251565157,0.2787821133206763,False
+T02,NYC_0280,184384,1002,17,explore,3,Health Care and Social Assistance,L8,Medium,White,0.42968011103505777,0.12392853300474428,False
+T02,NYC_0280,184384,1002,18,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Medium,White,0.4071624251565157,0.12392853300474428,False
+T02,NYC_0280,184384,1002,19,explore,1,Others,L9,High,White,1.9468713183498148,2.008157947845615,False
+T02,NYC_0280,184384,1002,20,explore,5,Accommodation and Food Services,L10,High,White,1.9419802250499398,0.02060722261029569,False
+T02,NYC_0280,184384,1002,21,explore,1,Others,L11,High,White,1.9285008826009384,0.11655641356399285,False
+T02,NYC_0280,184384,1002,22,explore,5,Accommodation and Food Services,L12,High,White,1.9093937437278379,0.040859754597845827,False
+T02,NYC_0280,184384,1002,23,return,1,Others,L11,High,White,1.9285008826009384,0.040859754597845827,False
+T02,NYC_0280,184384,1002,24,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Medium,White,0.4071624251565157,1.9705371300032546,False
+T02,NYC_0280,184384,1002,25,return,5,Accommodation and Food Services,L5,High,White,0.8755425339978347,1.0930286418467323,False
+T02,NYC_0280,184384,1002,26,explore,5,Accommodation and Food Services,L13,High,White,0.9084595785817257,0.09431946796130998,False
+T02,NYC_0280,184384,1002,27,explore,5,Accommodation and Food Services,L14,High,White,0.9065478390713365,0.006084639611512264,False
+T02,NYC_0280,184384,1002,28,return,5,Accommodation and Food Services,L5,High,White,0.8755425339978347,0.08825712488698545,False
+T02,NYC_0280,184384,1002,29,return,3,Health Care and Social Assistance,L6,High,White,0.888855237749587,0.01351881092186192,False
+T02,NYC_0280,184384,1002,30,explore,4,"Arts, Entertainment, and Recreation",L15,High,White,0.48074415695552536,0.4174267632862275,False
+T02,NYC_0280,184384,1002,31,return,1,Others,L9,High,White,1.9468713183498148,1.4777587778781733,False
+T02,NYC_0280,184384,1002,32,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L16,High,White,2.3419840177205598,0.5180731673971298,False
+T02,NYC_0280,184384,1002,33,return,4,"Arts, Entertainment, and Recreation",L2,High,White,0.44828648975785557,2.09203175158211,False
+T02,NYC_0280,184384,1002,34,return,5,Accommodation and Food Services,L10,High,White,1.9419802250499398,1.642919550354718,False
+T02,NYC_0280,184384,1002,35,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,0.30900660323833534,1.851915687231625,False
+T02,NYC_0280,184384,1002,36,explore,1,Others,L17,Low,Black,1.4114358266911293,1.2123253146076602,False
+T02,NYC_0280,184384,1002,37,return,5,Accommodation and Food Services,L5,High,White,0.8755425339978347,0.959782275484382,False
+T02,NYC_0280,184384,1002,38,return,5,Accommodation and Food Services,L5,High,White,0.8755425339978347,0.0,False
+T02,NYC_0280,184384,1002,39,explore,5,Accommodation and Food Services,L18,High,White,0.5326601268287607,0.3465501842192968,False
+T02,NYC_0280,184384,1002,40,explore,5,Accommodation and Food Services,L19,High,White,0.5278536606364559,0.02092563750554179,False
+T02,NYC_0280,184384,1002,41,return,1,Others,L7,High,Other,0.3960993782059887,0.8934425202794638,False
+T02,NYC_0280,184384,1002,42,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Medium,White,0.4071624251565157,0.2787821133206763,False
+T02,NYC_0280,184384,1002,43,explore,5,Accommodation and Food Services,L20,Medium,White,0.41002178523484123,0.003902034031877606,False
+T02,NYC_0280,184384,1002,44,return,4,"Arts, Entertainment, and Recreation",L2,High,White,0.44828648975785557,0.3692174031532509,False
+T02,NYC_0280,184384,1002,45,explore,5,Accommodation and Food Services,L21,High,White,0.5181752223145129,0.07093375951723067,False
+T02,NYC_0280,184384,1002,46,explore,5,Accommodation and Food Services,L22,High,White,0.7964300258512387,0.2818783566085264,False
+T02,NYC_0280,184384,1002,47,return,4,"Arts, Entertainment, and Recreation",L2,High,White,0.44828648975785557,0.3527676670827826,False
+T02,NYC_0280,184384,1002,48,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Medium,White,0.4071624251565157,0.36575505367357786,False
+T02,NYC_0280,184384,1002,49,explore,5,Accommodation and Food Services,L23,High,White,0.3575700580350243,0.5349913516886551,False
+T02,NYC_0280,184384,1002,50,explore,3,Health Care and Social Assistance,L24,High,White,0.3661497585404419,0.008594967356589779,False
+T03,NYC_1690,174854,1005,1,explore,1,Others,L1,High,White,0.22250929022161267,,False
+T03,NYC_1690,174854,1005,2,return,1,Others,L1,High,White,0.22250929022161267,0.0,False
+T03,NYC_1690,174854,1005,3,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,0.8177001167954318,False
+T03,NYC_1690,174854,1005,4,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,0.0,False
+T03,NYC_1690,174854,1005,5,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,0.0,False
+T03,NYC_1690,174854,1005,6,explore,5,Accommodation and Food Services,L3,High,White,0.3827141673634875,0.3965995170703098,False
+T03,NYC_1690,174854,1005,7,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,High,White,0.3799625973902725,0.002755381102328501,False
+T03,NYC_1690,174854,1005,8,explore,3,Health Care and Social Assistance,L5,High,White,0.324600511084377,0.08048313151071083,False
+T03,NYC_1690,174854,1005,9,explore,3,Health Care and Social Assistance,L6,High,White,0.32345313160709127,0.0012936167914205778,False
+T03,NYC_1690,174854,1005,10,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,0.46480578615970103,False
+T03,NYC_1690,174854,1005,11,explore,3,Health Care and Social Assistance,L7,High,White,1.2454811911030468,1.7008701282948755,False
+T03,NYC_1690,174854,1005,12,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,1.7008701282948755,False
+T03,NYC_1690,174854,1005,13,return,1,Others,L1,High,White,0.22250929022161267,0.8177001167954318,False
+T03,NYC_1690,174854,1005,14,explore,1,Others,L8,High,White,0.8767998009238971,1.0104546524079092,False
+T03,NYC_1690,174854,1005,15,return,3,Health Care and Social Assistance,L7,High,White,1.2454811911030468,1.0543446213650514,False
+T03,NYC_1690,174854,1005,16,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,Medium,White,2.217370166940735,1.781515289090897,False
+T03,NYC_1690,174854,1005,17,explore,1,Others,L10,Medium,Other,2.536720138916703,0.4634570452832285,False
+T03,NYC_1690,174854,1005,18,explore,5,Accommodation and Food Services,L11,Medium,Other,2.533253809018745,0.003467374292645688,False
+T03,NYC_1690,174854,1005,19,explore,5,Accommodation and Food Services,L12,Medium,Other,2.550868024088163,0.01873057296389514,False
+T03,NYC_1690,174854,1005,20,explore,5,Accommodation and Food Services,L13,Medium,Other,2.570825332152044,0.020006307715548535,False
+T03,NYC_1690,174854,1005,21,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,2.423895760788944,False
+T03,NYC_1690,174854,1005,22,return,5,Accommodation and Food Services,L3,High,White,0.3827141673634875,0.3965995170703098,False
+T03,NYC_1690,174854,1005,23,explore,3,Health Care and Social Assistance,L14,High,White,0.2733508195562475,0.13201475597196505,False
+T03,NYC_1690,174854,1005,24,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,0.49057575084004307,False
+T03,NYC_1690,174854,1005,25,return,1,Others,L8,High,White,0.8767998009238971,0.9208119073542607,False
+T03,NYC_1690,174854,1005,26,return,1,Others,L8,High,White,0.8767998009238971,0.0,False
+T03,NYC_1690,174854,1005,27,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,0.9208119073542607,False
+T03,NYC_1690,174854,1005,28,return,5,Accommodation and Food Services,L3,High,White,0.3827141673634875,0.3965995170703098,False
+T03,NYC_1690,174854,1005,29,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,0.3965995170703098,False
+T03,NYC_1690,174854,1005,30,return,3,Health Care and Social Assistance,L7,High,White,1.2454811911030468,1.7008701282948755,False
+T03,NYC_1690,174854,1005,31,return,3,Health Care and Social Assistance,L7,High,White,1.2454811911030468,0.0,False
+T03,NYC_1690,174854,1005,32,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L15,High,White,1.4775439616009924,0.49457220090893395,False
+T03,NYC_1690,174854,1005,33,explore,1,Others,L16,High,White,1.485033060807696,0.01100706083232512,False
+T03,NYC_1690,174854,1005,34,explore,5,Accommodation and Food Services,L17,High,White,1.3253840047556902,0.16010900566420966,False
+T03,NYC_1690,174854,1005,35,return,5,Accommodation and Food Services,L3,High,White,0.3827141673634875,1.2619781608303748,False
+T03,NYC_1690,174854,1005,36,explore,5,Accommodation and Food Services,L18,High,White,0.39645362785959704,0.029628340612312093,False
+T03,NYC_1690,174854,1005,37,return,3,Health Care and Social Assistance,L6,High,White,0.32345313160709127,0.08139764432321332,False
+T03,NYC_1690,174854,1005,38,return,5,Accommodation and Food Services,L3,High,White,0.3827141673634875,0.08365016334062463,False
+T03,NYC_1690,174854,1005,39,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,0.3965995170703098,False
+T03,NYC_1690,174854,1005,40,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,0.0,False
+T03,NYC_1690,174854,1005,41,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,0.0,False
+T03,NYC_1690,174854,1005,42,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L19,High,White,1.0766263953184356,1.3645806335555881,False
+T03,NYC_1690,174854,1005,43,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,0.601322920502607,1.3645806335555881,False
+T03,NYC_1690,174854,1005,44,return,5,Accommodation and Food Services,L11,Medium,Other,2.533253809018745,2.3885343662266774,False
+T03,NYC_1690,174854,1005,45,explore,4,"Arts, Entertainment, and Recreation",L20,Medium,Other,2.387075455412584,0.19105679368720055,False
+T03,NYC_1690,174854,1005,46,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L21,High,White,2.335387514886898,0.0549382592976887,False
+T03,NYC_1690,174854,1005,47,explore,5,Accommodation and Food Services,L22,High,White,2.3296494785729194,0.04354951647616582,False
+T03,NYC_1690,174854,1005,48,return,1,Others,L1,High,White,0.22250929022161267,2.480719537857438,False
+T03,NYC_1690,174854,1005,49,return,3,Health Care and Social Assistance,L6,High,White,0.32345313160709127,0.5226551484295071,False
+T03,NYC_1690,174854,1005,50,return,1,Others,L8,High,White,0.8767998009238971,0.5976652209266088,False
+T04,NYC_1785,205077,1003,1,explore,1,Others,L1,Low,Black,0.19940808329108303,,False
+T04,NYC_1785,205077,1003,2,explore,2,Educational Services,L2,Low,Black,0.2033048431053818,0.1383859365651275,False
+T04,NYC_1785,205077,1003,3,explore,5,Accommodation and Food Services,L3,High,Black,1.0124885704658295,0.8097651713294838,False
+T04,NYC_1785,205077,1003,4,explore,1,Others,L4,High,Black,1.0708219632577602,0.06184093584951964,False
+T04,NYC_1785,205077,1003,5,explore,2,Educational Services,L5,High,Black,1.0752824892818054,0.07233444821600432,False
+T04,NYC_1785,205077,1003,6,explore,5,Accommodation and Food Services,L6,Medium,Black,1.4159980551949836,0.34086840914212435,False
+T04,NYC_1785,205077,1003,7,explore,4,"Arts, Entertainment, and Recreation",L7,High,White,3.9362406376788956,2.8696870530263823,False
+T04,NYC_1785,205077,1003,8,return,2,Educational Services,L2,Low,Black,0.2033048431053818,3.7657845862660917,False
+T04,NYC_1785,205077,1003,9,explore,2,Educational Services,L8,Medium,Black,0.11403314123105984,0.09194993134538143,False
+T04,NYC_1785,205077,1003,10,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,Medium,White,0.21622111309809164,0.21382250493030944,False
+T04,NYC_1785,205077,1003,11,explore,2,Educational Services,L10,Medium,Other,0.4156812056949571,0.19946075436648178,False
+T04,NYC_1785,205077,1003,12,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,Medium,White,0.21622111309809164,0.19946075436648178,False
+T04,NYC_1785,205077,1003,13,explore,5,Accommodation and Food Services,L11,Medium,Black,0.1609051536177147,0.05957976311482495,False
+T04,NYC_1785,205077,1003,14,return,5,Accommodation and Food Services,L11,Medium,Black,0.1609051536177147,0.0,False
+T04,NYC_1785,205077,1003,15,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,Low,Black,0.2139449785693985,0.14365228768264424,False
+T04,NYC_1785,205077,1003,16,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L13,Low,Black,0.28003724251386414,0.06667838508215736,False
+T04,NYC_1785,205077,1003,17,return,2,Educational Services,L2,Low,Black,0.2033048431053818,0.09659997816058721,False
+T04,NYC_1785,205077,1003,18,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,Low,Black,0.20489772249981933,0.004431426267395181,False
+T04,NYC_1785,205077,1003,19,return,5,Accommodation and Food Services,L6,Medium,Black,1.4159980551949836,1.2111068667688918,False
+T04,NYC_1785,205077,1003,20,return,5,Accommodation and Food Services,L3,High,Black,1.0124885704658295,0.41931675269210283,False
+T04,NYC_1785,205077,1003,21,return,1,Others,L1,Low,Black,0.19940808329108303,0.8599385176217715,False
+T04,NYC_1785,205077,1003,22,return,5,Accommodation and Food Services,L3,High,Black,1.0124885704658295,0.8599385176217715,False
+T04,NYC_1785,205077,1003,23,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L15,High,White,0.7880495024147919,0.406230365751915,False
+T04,NYC_1785,205077,1003,24,return,5,Accommodation and Food Services,L6,Medium,Black,1.4159980551949836,0.8019261090731218,False
+T04,NYC_1785,205077,1003,25,return,5,Accommodation and Food Services,L3,High,Black,1.0124885704658295,0.41931675269210283,False
+T04,NYC_1785,205077,1003,26,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,Low,Black,0.2139449785693985,0.8047631262204115,False
+T04,NYC_1785,205077,1003,27,return,2,Educational Services,L2,Low,Black,0.2033048431053818,0.05969956490921555,False
+T04,NYC_1785,205077,1003,28,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L16,Medium,Black,1.1209355392634153,1.323357258647321,False
+T04,NYC_1785,205077,1003,29,explore,1,Others,L17,Low,Black,1.334613550962766,0.2662144983770743,False
+T04,NYC_1785,205077,1003,30,return,1,Others,L4,High,Black,1.0708219632577602,2.3954590515068297,False
+T04,NYC_1785,205077,1003,31,return,1,Others,L4,High,Black,1.0708219632577602,0.0,False
+T04,NYC_1785,205077,1003,32,return,2,Educational Services,L2,Low,Black,0.2033048431053818,0.8678051378062712,False
+T04,NYC_1785,205077,1003,33,return,2,Educational Services,L2,Low,Black,0.2033048431053818,0.0,False
+T04,NYC_1785,205077,1003,34,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,Low,Black,0.2139449785693985,0.05969956490921555,False
+T04,NYC_1785,205077,1003,35,return,5,Accommodation and Food Services,L6,Medium,Black,1.4159980551949836,1.2140260472160105,False
+T04,NYC_1785,205077,1003,36,return,2,Educational Services,L10,Medium,Other,0.4156812056949571,1.3081706610575112,False
+T04,NYC_1785,205077,1003,37,return,2,Educational Services,L5,High,Black,1.0752824892818054,0.9838555212542487,False
+T04,NYC_1785,205077,1003,38,return,5,Accommodation and Food Services,L6,Medium,Black,1.4159980551949836,0.34086840914212435,False
+T04,NYC_1785,205077,1003,39,return,4,"Arts, Entertainment, and Recreation",L7,High,White,3.9362406376788956,2.8696870530263823,False
+T04,NYC_1785,205077,1003,40,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L18,Medium,White,1.5967634631193923,2.34699708470477,False
+T04,NYC_1785,205077,1003,41,return,1,Others,L4,High,Black,1.0708219632577602,0.7755016205294576,False
+T04,NYC_1785,205077,1003,42,return,2,Educational Services,L2,Low,Black,0.2033048431053818,0.8678051378062712,False
+T04,NYC_1785,205077,1003,43,return,2,Educational Services,L5,High,Black,1.0752824892818054,0.8720247019784206,False
+T04,NYC_1785,205077,1003,44,explore,5,Accommodation and Food Services,L19,Low,Black,1.082730968653823,0.18582627948808342,False
+T04,NYC_1785,205077,1003,45,explore,5,Accommodation and Food Services,L20,High,White,4.827386256676437,3.781872100085171,False
+T04,NYC_1785,205077,1003,46,return,5,Accommodation and Food Services,L6,Medium,Black,1.4159980551949836,3.575578474233464,False
+T04,NYC_1785,205077,1003,47,return,5,Accommodation and Food Services,L11,Medium,Black,0.1609051536177147,1.3426621741456644,False
+T04,NYC_1785,205077,1003,48,return,4,"Arts, Entertainment, and Recreation",L7,High,White,3.9362406376788956,3.7924729253604763,False
+T04,NYC_1785,205077,1003,49,return,5,Accommodation and Food Services,L6,Medium,Black,1.4159980551949836,2.8696870530263823,False
+T04,NYC_1785,205077,1003,50,return,2,Educational Services,L2,Low,Black,0.2033048431053818,1.212783928156817,False
+T05,NYC_0109,171613,1010,1,explore,5,Accommodation and Food Services,L1,High,White,1.2405085630648593,,False
+T05,NYC_0109,171613,1010,2,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,1.2350553888154479,0.006744409719298719,False
+T05,NYC_0109,171613,1010,3,explore,1,Others,L3,High,White,1.2295755786465816,0.007300695609415745,False
+T05,NYC_0109,171613,1010,4,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,High,White,1.224302805911162,0.011433376025386131,False
+T05,NYC_0109,171613,1010,5,explore,5,Accommodation and Food Services,L5,Low,White,0.7887967161509338,1.1436177186153196,False
+T05,NYC_0109,171613,1010,6,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,Low,White,0.8293666858775521,0.05207181937580573,False
+T05,NYC_0109,171613,1010,7,return,1,Others,L3,High,White,1.2295755786465816,1.1189406190885975,False
+T05,NYC_0109,171613,1010,8,explore,5,Accommodation and Food Services,L7,High,White,0.6493681728326298,0.6025310001751564,False
+T05,NYC_0109,171613,1010,9,explore,5,Accommodation and Food Services,L8,High,White,0.2710056545064585,0.4762400374201248,False
+T05,NYC_0109,171613,1010,10,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,1.2350553888154479,1.008545409191238,False
+T05,NYC_0109,171613,1010,11,return,5,Accommodation and Food Services,L1,High,White,1.2405085630648593,0.006744409719298719,False
+T05,NYC_0109,171613,1010,12,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,High,White,1.224302805911162,0.024946242734804978,False
+T05,NYC_0109,171613,1010,13,explore,5,Accommodation and Food Services,L9,High,White,0.9800929501844995,0.3480724003934619,False
+T05,NYC_0109,171613,1010,14,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,High,White,0.7862804068674579,0.2895058370398636,False
+T05,NYC_0109,171613,1010,15,explore,5,Accommodation and Food Services,L11,High,White,0.7938770703263075,0.022978877871709484,False
+T05,NYC_0109,171613,1010,16,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,High,White,0.7862804068674579,0.022978877871709484,False
+T05,NYC_0109,171613,1010,17,explore,4,"Arts, Entertainment, and Recreation",L12,Medium,Other,3.384047965364213,2.8537861420346857,False
+T05,NYC_0109,171613,1010,18,explore,3,Health Care and Social Assistance,L13,Low,Other,3.2441814751181637,0.2635890530118794,False
+T05,NYC_0109,171613,1010,19,return,3,Health Care and Social Assistance,L13,Low,Other,3.2441814751181637,0.0,False
+T05,NYC_0109,171613,1010,20,explore,5,Accommodation and Food Services,L14,Low,Other,2.9764361245482696,0.3121183795099281,False
+T05,NYC_0109,171613,1010,21,return,5,Accommodation and Food Services,L1,High,White,1.2405085630648593,2.7951866419380593,False
+T05,NYC_0109,171613,1010,22,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,Low,White,0.8293666858775521,1.1214529520164433,False
+T05,NYC_0109,171613,1010,23,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,High,White,0.7862804068674579,1.1414322479996681,False
+T05,NYC_0109,171613,1010,24,explore,3,Health Care and Social Assistance,L15,High,White,0.8002220729809273,0.26083372246321995,False
+T05,NYC_0109,171613,1010,25,return,5,Accommodation and Food Services,L11,High,White,0.7938770703263075,0.28334385911490717,False
+T05,NYC_0109,171613,1010,26,explore,5,Accommodation and Food Services,L16,High,White,0.8133104191623993,0.024102536291699565,False
+T05,NYC_0109,171613,1010,27,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L17,High,White,1.4957738555205105,1.0557751174273116,False
+T05,NYC_0109,171613,1010,28,return,4,"Arts, Entertainment, and Recreation",L12,Medium,Other,3.384047965364213,1.8902749287474865,False
+T05,NYC_0109,171613,1010,29,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,1.2350553888154479,3.185916509148485,False
+T05,NYC_0109,171613,1010,30,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L17,High,White,1.4957738555205105,1.5426259443618517,False
+T05,NYC_0109,171613,1010,31,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,High,White,0.7862804068674579,1.0296736427256274,False
+T05,NYC_0109,171613,1010,32,return,5,Accommodation and Food Services,L14,Low,Other,2.9764361245482696,2.44434535151682,False
+T05,NYC_0109,171613,1010,33,return,3,Health Care and Social Assistance,L15,High,White,0.8002220729809273,2.259093459448232,False
+T05,NYC_0109,171613,1010,34,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L18,High,White,0.7996905705322407,0.271575958665037,False
+T05,NYC_0109,171613,1010,35,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,Low,White,0.8293666858775521,1.144162851959102,False
+T05,NYC_0109,171613,1010,36,return,5,Accommodation and Food Services,L1,High,White,1.2405085630648593,1.1214529520164433,False
+T05,NYC_0109,171613,1010,37,return,3,Health Care and Social Assistance,L13,Low,Other,3.2441814751181637,2.976703500075265,False
+T05,NYC_0109,171613,1010,38,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,High,White,0.7862804068674579,2.675022125638308,False
+T05,NYC_0109,171613,1010,39,return,5,Accommodation and Food Services,L1,High,White,1.2405085630648593,0.6587391503563761,False
+T05,NYC_0109,171613,1010,40,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L19,High,White,1.2497046514287002,0.02566452950478748,False
+T05,NYC_0109,171613,1010,41,explore,1,Others,L20,High,White,0.884815015206773,0.39062654140910485,False
+T05,NYC_0109,171613,1010,42,return,5,Accommodation and Food Services,L1,High,White,1.2405085630648593,0.3750106074799721,False
+T05,NYC_0109,171613,1010,43,return,5,Accommodation and Food Services,L9,High,White,0.9800929501844995,0.37261942654284835,False
+T05,NYC_0109,171613,1010,44,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,White,1.2350553888154479,0.36588557031482744,False
+T05,NYC_0109,171613,1010,45,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,High,White,0.7862804068674579,0.6519986094699266,False
+T05,NYC_0109,171613,1010,46,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,Low,White,0.8293666858775521,1.1414322479996681,False
+T05,NYC_0109,171613,1010,47,return,5,Accommodation and Food Services,L16,High,White,0.8133104191623993,1.1335998956340267,False
+T05,NYC_0109,171613,1010,48,return,3,Health Care and Social Assistance,L13,Low,Other,3.2441814751181637,2.6860478965464756,False
+T05,NYC_0109,171613,1010,49,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,High,White,0.7862804068674579,2.675022125638308,False
+T05,NYC_0109,171613,1010,50,return,5,Accommodation and Food Services,L1,High,White,1.2405085630648593,0.6587391503563761,False
+T06,NYC_1475,208693,1003,1,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.019759321719504504,,True
+T06,NYC_1475,208693,1003,2,explore,3,Health Care and Social Assistance,L2,High,White,2.5190378844363646,2.525386997355519,False
+T06,NYC_1475,208693,1003,3,explore,1,Others,L3,High,White,2.5267419448762163,0.0165243673282654,False
+T06,NYC_1475,208693,1003,4,return,1,Others,L3,High,White,2.5267419448762163,0.0,False
+T06,NYC_1475,208693,1003,5,return,1,Others,L3,High,White,2.5267419448762163,0.0,False
+T06,NYC_1475,208693,1003,6,explore,5,Accommodation and Food Services,L4,High,White,2.515661844408767,0.06155716494016712,False
+T06,NYC_1475,208693,1003,7,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.019759321719504504,2.5214511673286664,True
+T06,NYC_1475,208693,1003,8,return,5,Accommodation and Food Services,L4,High,White,2.515661844408767,2.5214511673286664,False
+T06,NYC_1475,208693,1003,9,explore,2,Educational Services,L5,High,White,2.5362398321014505,0.05743915797951626,False
+T06,NYC_1475,208693,1003,10,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,High,White,2.8267408864913497,0.2924880385606672,False
+T06,NYC_1475,208693,1003,11,return,1,Others,L3,High,White,2.5267419448762163,0.33761895702250827,False
+T06,NYC_1475,208693,1003,12,return,3,Health Care and Social Assistance,L2,High,White,2.5190378844363646,0.0165243673282654,False
+T06,NYC_1475,208693,1003,13,return,2,Educational Services,L5,High,White,2.5362398321014505,0.13014497478609072,False
+T06,NYC_1475,208693,1003,14,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L7,Medium,White,1.4545996373841206,1.4781063872057183,False
+T06,NYC_1475,208693,1003,15,return,5,Accommodation and Food Services,L4,High,White,2.515661844408767,1.487457748779344,False
+T06,NYC_1475,208693,1003,16,return,1,Others,L3,High,White,2.5267419448762163,0.06155716494016712,False
+T06,NYC_1475,208693,1003,17,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,High,White,2.8267408864913497,0.33761895702250827,False
+T06,NYC_1475,208693,1003,18,return,5,Accommodation and Food Services,L4,High,White,2.515661844408767,0.3239782444843715,False
+T06,NYC_1475,208693,1003,19,explore,3,Health Care and Social Assistance,L8,High,White,2.5527794905354493,0.10483027055646857,False
+T06,NYC_1475,208693,1003,20,return,1,Others,L3,High,White,2.5267419448762163,0.04545800314021774,False
+T06,NYC_1475,208693,1003,21,explore,5,Accommodation and Food Services,L9,High,White,2.6039131432774827,0.17289809499357914,False
+T06,NYC_1475,208693,1003,22,return,2,Educational Services,L5,High,White,2.5362398321014505,0.07798329020666538,False
+T06,NYC_1475,208693,1003,23,return,5,Accommodation and Food Services,L4,High,White,2.515661844408767,0.05743915797951626,False
+T06,NYC_1475,208693,1003,24,return,5,Accommodation and Food Services,L9,High,White,2.6039131432774827,0.12815577789586036,False
+T06,NYC_1475,208693,1003,25,explore,5,Accommodation and Food Services,L10,High,White,2.61824845357674,0.014505059273860674,False
+T06,NYC_1475,208693,1003,26,return,1,Others,L3,High,White,2.5267419448762163,0.1820008851984107,False
+T06,NYC_1475,208693,1003,27,return,5,Accommodation and Food Services,L9,High,White,2.6039131432774827,0.17289809499357914,False
+T06,NYC_1475,208693,1003,28,return,5,Accommodation and Food Services,L4,High,White,2.515661844408767,0.12815577789586036,False
+T06,NYC_1475,208693,1003,29,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,High,White,2.8267408864913497,0.3239782444843715,False
+T06,NYC_1475,208693,1003,30,return,5,Accommodation and Food Services,L4,High,White,2.515661844408767,0.3239782444843715,False
+T06,NYC_1475,208693,1003,31,explore,4,"Arts, Entertainment, and Recreation",L11,High,White,2.50190321326367,0.01614317486523584,False
+T06,NYC_1475,208693,1003,32,return,1,Others,L3,High,White,2.5267419448762163,0.05755907996421551,False
+T06,NYC_1475,208693,1003,33,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,High,Black,2.799988855916577,0.6151721892438318,False
+T06,NYC_1475,208693,1003,34,return,1,Others,L3,High,White,2.5267419448762163,0.6151721892438318,False
+T06,NYC_1475,208693,1003,35,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.019759321719504504,2.532982454336696,True
+T06,NYC_1475,208693,1003,36,explore,3,Health Care and Social Assistance,L13,High,White,2.1826428769534223,2.1728742854653933,False
+T06,NYC_1475,208693,1003,37,return,3,Health Care and Social Assistance,L2,High,White,2.5190378844363646,1.9510375272807652,False
+T06,NYC_1475,208693,1003,38,return,1,Others,L3,High,White,2.5267419448762163,0.0165243673282654,False
+T06,NYC_1475,208693,1003,39,return,3,Health Care and Social Assistance,L13,High,White,2.1826428769534223,1.9430458173047982,False
+T06,NYC_1475,208693,1003,40,return,1,Others,L3,High,White,2.5267419448762163,1.9430458173047982,False
+T06,NYC_1475,208693,1003,41,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,High,White,2.9265898927333667,0.4541634088608488,False
+T06,NYC_1475,208693,1003,42,return,2,Educational Services,L5,High,White,2.5362398321014505,0.40117258078747187,False
+T06,NYC_1475,208693,1003,43,return,1,Others,L3,High,White,2.5267419448762163,0.11492922755138044,False
+T06,NYC_1475,208693,1003,44,return,5,Accommodation and Food Services,L4,High,White,2.515661844408767,0.06155716494016712,False
+T06,NYC_1475,208693,1003,45,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L15,Low,White,3.82248161563322,1.3071857925200956,False
+T06,NYC_1475,208693,1003,46,return,3,Health Care and Social Assistance,L13,High,White,2.1826428769534223,2.8369491874016846,False
+T06,NYC_1475,208693,1003,47,return,3,Health Care and Social Assistance,L2,High,White,2.5190378844363646,1.9510375272807652,False
+T06,NYC_1475,208693,1003,48,return,3,Health Care and Social Assistance,L2,High,White,2.5190378844363646,0.0,False
+T06,NYC_1475,208693,1003,49,return,5,Accommodation and Food Services,L4,High,White,2.515661844408767,0.07512044404611708,False
+T06,NYC_1475,208693,1003,50,return,5,Accommodation and Food Services,L4,High,White,2.515661844408767,0.0,False
+T07,NYC_0891,164379,1003,1,explore,1,Others,L1,High,White,0.055906724099817735,,True
+T07,NYC_0891,164379,1003,2,return,1,Others,L1,High,White,0.055906724099817735,0.0,True
+T07,NYC_0891,164379,1003,3,explore,5,Accommodation and Food Services,L2,High,White,0.28096961972585566,0.23030200812072477,False
+T07,NYC_0891,164379,1003,4,explore,5,Accommodation and Food Services,L3,High,White,0.2904858291329052,0.01077377775856299,False
+T07,NYC_0891,164379,1003,5,explore,4,"Arts, Entertainment, and Recreation",L4,High,White,0.7264914848054644,0.7204815200590894,False
+T07,NYC_0891,164379,1003,6,return,5,Accommodation and Food Services,L2,High,White,0.28096961972585566,0.7139177169945471,False
+T07,NYC_0891,164379,1003,7,explore,1,Others,L5,Medium,White,0.26320031795812737,0.20099584493702216,False
+T07,NYC_0891,164379,1003,8,explore,2,Educational Services,L6,Medium,White,0.3602145839489475,0.19017392051339388,False
+T07,NYC_0891,164379,1003,9,return,4,"Arts, Entertainment, and Recreation",L4,High,White,0.7264914848054644,0.36682345024421936,False
+T07,NYC_0891,164379,1003,10,return,5,Accommodation and Food Services,L2,High,White,0.28096961972585566,0.7139177169945471,False
+T07,NYC_0891,164379,1003,11,explore,2,Educational Services,L7,Medium,Other,0.590322412734667,0.3643393596983112,False
+T07,NYC_0891,164379,1003,12,return,5,Accommodation and Food Services,L3,High,White,0.2904858291329052,0.35420862302137107,False
+T07,NYC_0891,164379,1003,13,explore,5,Accommodation and Food Services,L8,High,White,0.2830781159974713,0.008143041504377816,False
+T07,NYC_0891,164379,1003,14,explore,5,Accommodation and Food Services,L9,High,White,0.30342426768823977,0.020347405858184807,False
+T07,NYC_0891,164379,1003,15,explore,5,Accommodation and Food Services,L10,High,White,0.3455989250115456,0.05454758574983516,False
+T07,NYC_0891,164379,1003,16,explore,1,Others,L11,Medium,White,1.5278351410396913,1.8704838600489209,False
+T07,NYC_0891,164379,1003,17,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,High,White,1.361826759074641,0.2729367213025082,False
+T07,NYC_0891,164379,1003,18,return,4,"Arts, Entertainment, and Recreation",L4,High,White,0.7264914848054644,1.605519458501221,False
+T07,NYC_0891,164379,1003,19,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L13,Medium,White,1.7437453206282478,1.2842361689214434,False
+T07,NYC_0891,164379,1003,20,return,5,Accommodation and Food Services,L3,High,White,0.2904858291329052,1.520097194207686,False
+T07,NYC_0891,164379,1003,21,return,5,Accommodation and Food Services,L10,High,White,0.3455989250115456,0.0665683859016552,False
+T07,NYC_0891,164379,1003,22,return,2,Educational Services,L6,Medium,White,0.3602145839489475,0.4621319732875322,False
+T07,NYC_0891,164379,1003,23,return,1,Others,L1,High,White,0.055906724099817735,0.32836689347853415,True
+T07,NYC_0891,164379,1003,24,return,1,Others,L5,Medium,White,0.26320031795812737,0.21183753979435208,False
+T07,NYC_0891,164379,1003,25,return,1,Others,L5,Medium,White,0.26320031795812737,0.0,False
+T07,NYC_0891,164379,1003,26,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,Low,White,0.7105209265697101,0.45010073729398536,False
+T07,NYC_0891,164379,1003,27,return,1,Others,L5,Medium,White,0.26320031795812737,0.45010073729398536,False
+T07,NYC_0891,164379,1003,28,explore,5,Accommodation and Food Services,L15,Medium,White,0.2754731164580182,0.03354030292903486,False
+T07,NYC_0891,164379,1003,29,return,2,Educational Services,L6,Medium,White,0.3602145839489475,0.1567351025465487,False
+T07,NYC_0891,164379,1003,30,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,High,White,1.361826759074641,1.4557807854698717,False
+T07,NYC_0891,164379,1003,31,explore,4,"Arts, Entertainment, and Recreation",L16,High,White,1.7228982030136455,0.8020903500260286,False
+T07,NYC_0891,164379,1003,32,explore,3,Health Care and Social Assistance,L17,High,White,1.737456385870929,0.033223123196994615,False
+T07,NYC_0891,164379,1003,33,return,2,Educational Services,L7,Medium,Other,0.590322412734667,2.322607887779449,False
+T07,NYC_0891,164379,1003,34,return,2,Educational Services,L7,Medium,Other,0.590322412734667,0.0,False
+T07,NYC_0891,164379,1003,35,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,High,White,1.361826759074641,1.9289915469335497,False
+T07,NYC_0891,164379,1003,36,return,5,Accommodation and Food Services,L9,High,White,0.30342426768823977,1.6636829095105965,False
+T07,NYC_0891,164379,1003,37,return,5,Accommodation and Food Services,L3,High,White,0.2904858291329052,0.013345785479671813,False
+T07,NYC_0891,164379,1003,38,return,5,Accommodation and Food Services,L10,High,White,0.3455989250115456,0.0665683859016552,False
+T07,NYC_0891,164379,1003,39,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,High,White,1.361826759074641,1.7074213975077372,False
+T07,NYC_0891,164379,1003,40,return,5,Accommodation and Food Services,L3,High,White,0.2904858291329052,1.6504887241913355,False
+T07,NYC_0891,164379,1003,41,explore,3,Health Care and Social Assistance,L18,High,White,0.21006326965479521,0.0849155079793913,False
+T07,NYC_0891,164379,1003,42,return,5,Accommodation and Food Services,L3,High,White,0.2904858291329052,0.0849155079793913,False
+T07,NYC_0891,164379,1003,43,return,5,Accommodation and Food Services,L15,Medium,White,0.2754731164580182,0.24339280155591636,False
+T07,NYC_0891,164379,1003,44,return,1,Others,L1,High,White,0.055906724099817735,0.22728347753297873,True
+T07,NYC_0891,164379,1003,45,return,2,Educational Services,L7,Medium,Other,0.590322412734667,0.5558864420927966,False
+T07,NYC_0891,164379,1003,46,explore,5,Accommodation and Food Services,L19,High,White,1.5060548194016592,1.0279307388731478,False
+T07,NYC_0891,164379,1003,47,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L20,High,White,2.0780653520049586,3.396931773530421,False
+T07,NYC_0891,164379,1003,48,return,2,Educational Services,L7,Medium,Other,0.590322412734667,2.662690916712881,False
+T07,NYC_0891,164379,1003,49,return,5,Accommodation and Food Services,L3,High,White,0.2904858291329052,0.35420862302137107,False
+T07,NYC_0891,164379,1003,50,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,High,White,1.361826759074641,1.6504887241913355,False
+T08,NYC_0193,158207,1006,1,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Low,Other,0.177204563423382,,False
+T08,NYC_0193,158207,1006,2,explore,5,Accommodation and Food Services,L2,Low,Other,0.17214497222501512,0.010080267841564683,False
+T08,NYC_0193,158207,1006,3,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,1.6735170846085818,1.663851630911544,False
+T08,NYC_0193,158207,1006,4,explore,5,Accommodation and Food Services,L4,High,White,1.6842545453895672,0.036168701892077736,False
+T08,NYC_0193,158207,1006,5,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Low,Other,0.177204563423382,1.679714123845179,False
+T08,NYC_0193,158207,1006,6,return,5,Accommodation and Food Services,L2,Low,Other,0.17214497222501512,0.010080267841564683,False
+T08,NYC_0193,158207,1006,7,return,5,Accommodation and Food Services,L2,Low,Other,0.17214497222501512,0.0,False
+T08,NYC_0193,158207,1006,8,explore,5,Accommodation and Food Services,L5,Low,Other,0.17850735557158665,0.01282603724881258,False
+T08,NYC_0193,158207,1006,9,explore,5,Accommodation and Food Services,L6,Low,Other,0.19871791091317173,0.0309847647861808,False
+T08,NYC_0193,158207,1006,10,return,5,Accommodation and Food Services,L6,Low,Other,0.19871791091317173,0.0,False
+T08,NYC_0193,158207,1006,11,explore,5,Accommodation and Food Services,L7,Low,Other,0.19771362405139573,0.0021438454852627867,False
+T08,NYC_0193,158207,1006,12,explore,5,Accommodation and Food Services,L8,Medium,Other,0.3863061790538859,0.33024894288844847,False
+T08,NYC_0193,158207,1006,13,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Low,Other,0.177204563423382,0.3131959705436622,False
+T08,NYC_0193,158207,1006,14,explore,5,Accommodation and Food Services,L9,Low,Other,0.2269597461453199,0.04980781257357206,False
+T08,NYC_0193,158207,1006,15,explore,5,Accommodation and Food Services,L10,Low,Other,0.2643482022556427,0.3225049003692769,False
+T08,NYC_0193,158207,1006,16,return,5,Accommodation and Food Services,L7,Low,Other,0.19771362405139573,0.29081782556648517,False
+T08,NYC_0193,158207,1006,17,explore,5,Accommodation and Food Services,L11,High,Other,0.10721261495858858,0.1018688947009824,True
+T08,NYC_0193,158207,1006,18,explore,2,Educational Services,L12,High,Other,0.10432426510206962,0.020616299666980538,True
+T08,NYC_0193,158207,1006,19,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Low,Other,0.177204563423382,0.11018050005821312,False
+T08,NYC_0193,158207,1006,20,return,5,Accommodation and Food Services,L2,Low,Other,0.17214497222501512,0.010080267841564683,False
+T08,NYC_0193,158207,1006,21,explore,5,Accommodation and Food Services,L13,Low,Other,0.6561165614809772,0.563403145717865,False
+T08,NYC_0193,158207,1006,22,explore,1,Others,L14,Low,Other,0.5330906816446489,0.6520914805076926,False
+T08,NYC_0193,158207,1006,23,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Low,Other,0.177204563423382,0.6252898155994544,False
+T08,NYC_0193,158207,1006,24,return,5,Accommodation and Food Services,L2,Low,Other,0.17214497222501512,0.010080267841564683,False
+T08,NYC_0193,158207,1006,25,return,5,Accommodation and Food Services,L13,Low,Other,0.6561165614809772,0.563403145717865,False
+T08,NYC_0193,158207,1006,26,return,5,Accommodation and Food Services,L2,Low,Other,0.17214497222501512,0.563403145717865,False
+T08,NYC_0193,158207,1006,27,return,5,Accommodation and Food Services,L9,Low,Other,0.2269597461453199,0.055340672896203744,False
+T08,NYC_0193,158207,1006,28,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,1.6735170846085818,1.6732329512489235,False
+T08,NYC_0193,158207,1006,29,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L15,High,White,2.6900050616548583,1.1258683407837635,False
+T08,NYC_0193,158207,1006,30,return,5,Accommodation and Food Services,L13,Low,Other,0.6561165614809772,3.0844704423438807,False
+T08,NYC_0193,158207,1006,31,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Low,Other,0.177204563423382,0.553339002838792,False
+T08,NYC_0193,158207,1006,32,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L16,Medium,White,1.3099197958731115,1.382353424106214,False
+T08,NYC_0193,158207,1006,33,return,5,Accommodation and Food Services,L13,Low,Other,0.6561165614809772,1.9356584334674927,False
+T08,NYC_0193,158207,1006,34,explore,5,Accommodation and Food Services,L17,Low,Other,0.6520114577084742,0.005004481483818727,False
+T08,NYC_0193,158207,1006,35,return,5,Accommodation and Food Services,L13,Low,Other,0.6561165614809772,0.005004481483818727,False
+T08,NYC_0193,158207,1006,36,explore,1,Others,L18,Low,Other,1.3215239124267861,0.7124165934399904,False
+T08,NYC_0193,158207,1006,37,return,5,Accommodation and Food Services,L10,Low,Other,0.2643482022556427,1.4515262601112704,False
+T08,NYC_0193,158207,1006,38,return,5,Accommodation and Food Services,L2,Low,Other,0.17214497222501512,0.2878772013339637,False
+T08,NYC_0193,158207,1006,39,return,5,Accommodation and Food Services,L6,Low,Other,0.19871791091317173,0.028885387501274312,False
+T08,NYC_0193,158207,1006,40,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Low,Other,0.177204563423382,0.02995841057419213,False
+T08,NYC_0193,158207,1006,41,explore,5,Accommodation and Food Services,L19,High,Other,0.10723674821808157,0.11222248626004469,True
+T08,NYC_0193,158207,1006,42,return,5,Accommodation and Food Services,L6,Low,Other,0.19871791091317173,0.11982808588938038,False
+T08,NYC_0193,158207,1006,43,return,5,Accommodation and Food Services,L5,Low,Other,0.17850735557158665,0.0309847647861808,False
+T08,NYC_0193,158207,1006,44,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L20,High,White,4.9084908454503395,5.009755906402322,False
+T08,NYC_0193,158207,1006,45,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L21,High,White,4.845025259085734,0.20878146036006345,False
+T08,NYC_0193,158207,1006,46,return,1,Others,L14,Low,Other,0.5330906816446489,5.175580124882022,False
+T08,NYC_0193,158207,1006,47,return,5,Accommodation and Food Services,L5,Low,Other,0.17850735557158665,0.624196813370602,False
+T08,NYC_0193,158207,1006,48,return,5,Accommodation and Food Services,L2,Low,Other,0.17214497222501512,0.01282603724881258,False
+T08,NYC_0193,158207,1006,49,return,5,Accommodation and Food Services,L6,Low,Other,0.19871791091317173,0.028885387501274312,False
+T08,NYC_0193,158207,1006,50,return,5,Accommodation and Food Services,L4,High,White,1.6842545453895672,1.6583589459800978,False
+T09,NYC_1600,179746,1008,1,explore,1,Others,L1,High,White,0.5329364963642358,,False
+T09,NYC_1600,179746,1008,2,explore,3,Health Care and Social Assistance,L2,High,White,1.7862776255727908,2.1564163536486536,False
+T09,NYC_1600,179746,1008,3,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Low,Black,1.8012804244677865,0.015370845567414814,False
+T09,NYC_1600,179746,1008,4,return,3,Health Care and Social Assistance,L2,High,White,1.7862776255727908,0.015370845567414814,False
+T09,NYC_1600,179746,1008,5,return,3,Health Care and Social Assistance,L2,High,White,1.7862776255727908,0.0,False
+T09,NYC_1600,179746,1008,6,return,3,Health Care and Social Assistance,L2,High,White,1.7862776255727908,0.0,False
+T09,NYC_1600,179746,1008,7,explore,2,Educational Services,L4,High,White,2.103278849278152,0.49990484131018004,False
+T09,NYC_1600,179746,1008,8,explore,1,Others,L5,High,White,2.06804085862805,0.05065295434195575,False
+T09,NYC_1600,179746,1008,9,explore,1,Others,L6,High,White,2.0898192598066316,0.022699816469842145,False
+T09,NYC_1600,179746,1008,10,explore,1,Others,L7,High,White,2.089802115654196,0.0008283375352012874,False
+T09,NYC_1600,179746,1008,11,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.0934785558717355,0.0042663595362202635,False
+T09,NYC_1600,179746,1008,12,return,3,Health Care and Social Assistance,L2,High,White,1.7862776255727908,0.46371114653306117,False
+T09,NYC_1600,179746,1008,13,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,High,White,1.8832171937588615,0.10729871206717928,False
+T09,NYC_1600,179746,1008,14,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.0934785558717355,0.45741264260809994,False
+T09,NYC_1600,179746,1008,15,return,1,Others,L1,High,White,0.5329364963642358,2.5171325001589233,False
+T09,NYC_1600,179746,1008,16,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.0934785558717355,2.5171325001589233,False
+T09,NYC_1600,179746,1008,17,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.0934785558717355,0.0,False
+T09,NYC_1600,179746,1008,18,return,1,Others,L6,High,White,2.0898192598066316,0.0038954679085232186,False
+T09,NYC_1600,179746,1008,19,return,3,Health Care and Social Assistance,L2,High,White,1.7862776255727908,0.4601421247186319,False
+T09,NYC_1600,179746,1008,20,return,1,Others,L6,High,White,2.0898192598066316,0.4601421247186319,False
+T09,NYC_1600,179746,1008,21,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.0934785558717355,0.0038954679085232186,False
+T09,NYC_1600,179746,1008,22,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.0934785558717355,0.0,False
+T09,NYC_1600,179746,1008,23,explore,5,Accommodation and Food Services,L10,Low,White,2.2670810237913166,0.17675373221329957,False
+T09,NYC_1600,179746,1008,24,explore,4,"Arts, Entertainment, and Recreation",L11,High,White,2.343974459866685,0.17060721059713896,False
+T09,NYC_1600,179746,1008,25,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,High,White,2.522486376869406,0.23714022686307867,False
+T09,NYC_1600,179746,1008,26,explore,3,Health Care and Social Assistance,L13,High,White,1.8225294909379706,1.1977318458356112,False
+T09,NYC_1600,179746,1008,27,return,3,Health Care and Social Assistance,L2,High,White,1.7862776255727908,0.5240701746978369,False
+T09,NYC_1600,179746,1008,28,explore,3,Health Care and Social Assistance,L14,High,White,2.0895681096580803,0.3948551492031605,False
+T09,NYC_1600,179746,1008,29,return,1,Others,L5,High,White,2.06804085862805,0.10887386946717095,False
+T09,NYC_1600,179746,1008,30,return,3,Health Care and Social Assistance,L14,High,White,2.0895681096580803,0.10887386946717095,False
+T09,NYC_1600,179746,1008,31,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L15,High,White,2.593422368098294,0.5258910036094319,False
+T09,NYC_1600,179746,1008,32,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.0934785558717355,0.5013003442834063,False
+T09,NYC_1600,179746,1008,33,return,3,Health Care and Social Assistance,L2,High,White,1.7862776255727908,0.46371114653306117,False
+T09,NYC_1600,179746,1008,34,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.0934785558717355,0.46371114653306117,False
+T09,NYC_1600,179746,1008,35,explore,5,Accommodation and Food Services,L16,High,White,2.072174012978062,0.02130651793887318,False
+T09,NYC_1600,179746,1008,36,explore,5,Accommodation and Food Services,L17,High,White,2.048688818445963,0.03254914708747571,False
+T09,NYC_1600,179746,1008,37,return,3,Health Care and Social Assistance,L2,High,White,1.7862776255727908,0.44931006501936926,False
+T09,NYC_1600,179746,1008,38,return,2,Educational Services,L4,High,White,2.103278849278152,0.49990484131018004,False
+T09,NYC_1600,179746,1008,39,return,3,Health Care and Social Assistance,L2,High,White,1.7862776255727908,0.49990484131018004,False
+T09,NYC_1600,179746,1008,40,explore,5,Accommodation and Food Services,L18,High,White,2.075723817541468,1.2270280041831834,False
+T09,NYC_1600,179746,1008,41,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L19,High,White,1.7948613981506574,0.34117872435233704,False
+T09,NYC_1600,179746,1008,42,return,1,Others,L6,High,White,2.0898192598066316,1.3755179513098328,False
+T09,NYC_1600,179746,1008,43,explore,5,Accommodation and Food Services,L20,High,White,2.0808472327749623,0.01075526992756836,False
+T09,NYC_1600,179746,1008,44,return,1,Others,L6,High,White,2.0898192598066316,0.01075526992756836,False
+T09,NYC_1600,179746,1008,45,return,5,Accommodation and Food Services,L10,Low,White,2.2670810237913166,0.18009305714460724,False
+T09,NYC_1600,179746,1008,46,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.0934785558717355,0.17675373221329957,False
+T09,NYC_1600,179746,1008,47,return,5,Accommodation and Food Services,L10,Low,White,2.2670810237913166,0.17675373221329957,False
+T09,NYC_1600,179746,1008,48,explore,3,Health Care and Social Assistance,L21,Low,White,2.2706072597622255,0.008853608958857642,False
+T09,NYC_1600,179746,1008,49,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.0934785558717355,0.17894763436032468,False
+T09,NYC_1600,179746,1008,50,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.0934785558717355,0.0,False
+T10,NYC_2020,159784,1010,1,explore,5,Accommodation and Food Services,L1,Low,White,0.9011312113969641,,False
+T10,NYC_2020,159784,1010,2,return,5,Accommodation and Food Services,L1,Low,White,0.9011312113969641,0.0,False
+T10,NYC_2020,159784,1010,3,explore,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.014106165996923823,False
+T10,NYC_2020,159784,1010,4,return,5,Accommodation and Food Services,L1,Low,White,0.9011312113969641,0.014106165996923823,False
+T10,NYC_2020,159784,1010,5,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,1.9048362661958047,1.6274313463990835,False
+T10,NYC_2020,159784,1010,6,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,1.6173885287720218,False
+T10,NYC_2020,159784,1010,7,return,5,Accommodation and Food Services,L1,Low,White,0.9011312113969641,0.014106165996923823,False
+T10,NYC_2020,159784,1010,8,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.014106165996923823,False
+T10,NYC_2020,159784,1010,9,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.0,False
+T10,NYC_2020,159784,1010,10,explore,2,Educational Services,L4,Low,Other,1.147392044008168,0.3928150824251914,False
+T10,NYC_2020,159784,1010,11,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,White,1.2632074137772646,0.32642245458292196,False
+T10,NYC_2020,159784,1010,12,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.37394404001697773,False
+T10,NYC_2020,159784,1010,13,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.0,False
+T10,NYC_2020,159784,1010,14,return,5,Accommodation and Food Services,L1,Low,White,0.9011312113969641,0.014106165996923823,False
+T10,NYC_2020,159784,1010,15,explore,2,Educational Services,L6,High,White,0.5859022177109507,0.4866975061012743,False
+T10,NYC_2020,159784,1010,16,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L7,High,White,0.5786619990576192,0.018693210992521428,False
+T10,NYC_2020,159784,1010,17,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.4916221891100963,False
+T10,NYC_2020,159784,1010,18,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.0,False
+T10,NYC_2020,159784,1010,19,explore,5,Accommodation and Food Services,L8,High,White,0.9389885052062767,0.04761128680837956,False
+T10,NYC_2020,159784,1010,20,explore,4,"Arts, Entertainment, and Recreation",L9,High,White,2.280183064273732,1.341204869683538,False
+T10,NYC_2020,159784,1010,21,explore,3,Health Care and Social Assistance,L10,High,White,2.7581707737649626,0.693631765510216,False
+T10,NYC_2020,159784,1010,22,explore,2,Educational Services,L11,High,White,2.822292822187467,0.45909862593112655,False
+T10,NYC_2020,159784,1010,23,explore,3,Health Care and Social Assistance,L12,High,White,2.797091309937594,0.032472794227792874,False
+T10,NYC_2020,159784,1010,24,explore,2,Educational Services,L13,High,White,2.8124117520732237,0.018445779580684926,False
+T10,NYC_2020,159784,1010,25,explore,1,Others,L14,High,White,2.766398141380265,0.07493283234961809,False
+T10,NYC_2020,159784,1010,26,explore,4,"Arts, Entertainment, and Recreation",L15,High,White,1.8898956242052816,0.9474697956780622,False
+T10,NYC_2020,159784,1010,27,explore,5,Accommodation and Food Services,L16,Medium,White,0.9180840179660328,0.9787116912331698,False
+T10,NYC_2020,159784,1010,28,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.27964941350496264,False
+T10,NYC_2020,159784,1010,29,return,5,Accommodation and Food Services,L1,Low,White,0.9011312113969641,0.014106165996923823,False
+T10,NYC_2020,159784,1010,30,return,1,Others,L14,High,White,2.766398141380265,1.9519673963569601,False
+T10,NYC_2020,159784,1010,31,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,1.9653624872103652,False
+T10,NYC_2020,159784,1010,32,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.0,False
+T10,NYC_2020,159784,1010,33,return,5,Accommodation and Food Services,L8,High,White,0.9389885052062767,0.04761128680837956,False
+T10,NYC_2020,159784,1010,34,explore,5,Accommodation and Food Services,L17,High,White,0.9337852012240527,0.4164144104444578,False
+T10,NYC_2020,159784,1010,35,explore,5,Accommodation and Food Services,L18,Medium,White,0.9815878531152199,0.051018251371165516,False
+T10,NYC_2020,159784,1010,36,return,2,Educational Services,L4,Low,Other,1.147392044008168,0.7790559987403048,False
+T10,NYC_2020,159784,1010,37,return,1,Others,L14,High,White,2.766398141380265,2.002688221284959,False
+T10,NYC_2020,159784,1010,38,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L19,High,White,2.8310363649525128,0.19196687493288042,False
+T10,NYC_2020,159784,1010,39,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,2.0016696831938274,False
+T10,NYC_2020,159784,1010,40,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.0,False
+T10,NYC_2020,159784,1010,41,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.0,False
+T10,NYC_2020,159784,1010,42,return,1,Others,L14,High,White,2.766398141380265,1.9653624872103652,False
+T10,NYC_2020,159784,1010,43,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L20,High,White,2.7072981627943924,0.15589913743899028,False
+T10,NYC_2020,159784,1010,44,return,4,"Arts, Entertainment, and Recreation",L15,High,White,1.8898956242052816,0.8510465739613259,False
+T10,NYC_2020,159784,1010,45,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L21,Medium,Other,1.7089863475806533,0.18189954887607404,False
+T10,NYC_2020,159784,1010,46,return,5,Accommodation and Food Services,L1,Low,White,0.9011312113969641,0.8523462204021662,False
+T10,NYC_2020,159784,1010,47,return,1,Others,L14,High,White,2.766398141380265,1.9519673963569601,False
+T10,NYC_2020,159784,1010,48,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L22,High,White,2.829561043338872,0.3057883325470793,False
+T10,NYC_2020,159784,1010,49,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,2.0826197261521577,False
+T10,NYC_2020,159784,1010,50,return,5,Accommodation and Food Services,L2,Low,White,0.891911831814415,0.0,False
+T11,NYC_1360,194320,1008,1,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.09700345835907762,,True
+T11,NYC_1360,194320,1008,2,explore,5,Accommodation and Food Services,L2,Medium,White,3.130052394676028,3.1325301088580435,False
+T11,NYC_1360,194320,1008,3,explore,5,Accommodation and Food Services,L3,Medium,White,2.8749214482192698,0.3947829551428728,False
+T11,NYC_1360,194320,1008,4,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Medium,White,3.1084524937347218,0.23506420302406403,False
+T11,NYC_1360,194320,1008,5,explore,5,Accommodation and Food Services,L5,Medium,White,3.0905829236585096,0.018937068794140054,False
+T11,NYC_1360,194320,1008,6,explore,5,Accommodation and Food Services,L6,Medium,White,3.0902882555388986,0.001339240676885127,False
+T11,NYC_1360,194320,1008,7,explore,1,Others,L7,High,White,5.149713087247114,2.3150373262935684,False
+T11,NYC_1360,194320,1008,8,return,5,Accommodation and Food Services,L5,Medium,White,3.0905829236585096,2.3155623331931605,False
+T11,NYC_1360,194320,1008,9,explore,5,Accommodation and Food Services,L8,High,White,3.104152261188352,0.05286999867315163,False
+T11,NYC_1360,194320,1008,10,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Medium,White,3.1084524937347218,0.05768879185852482,False
+T11,NYC_1360,194320,1008,11,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,Medium,White,3.079400684261481,0.03228532650435904,False
+T11,NYC_1360,194320,1008,12,explore,5,Accommodation and Food Services,L10,Medium,White,3.914688115456041,0.8380714181285831,False
+T11,NYC_1360,194320,1008,13,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,Medium,White,3.079400684261481,0.8380714181285831,False
+T11,NYC_1360,194320,1008,14,explore,5,Accommodation and Food Services,L11,Low,White,3.313991349097163,0.4117009793440111,False
+T11,NYC_1360,194320,1008,15,return,5,Accommodation and Food Services,L5,Medium,White,3.0905829236585096,0.41271921041063264,False
+T11,NYC_1360,194320,1008,16,return,5,Accommodation and Food Services,L3,Medium,White,2.8749214482192698,0.21813466188751618,False
+T11,NYC_1360,194320,1008,17,explore,1,Others,L12,High,White,3.4351395182699362,0.6026534343756408,False
+T11,NYC_1360,194320,1008,18,return,5,Accommodation and Food Services,L6,Medium,White,3.0902882555388986,0.39525944924697903,False
+T11,NYC_1360,194320,1008,19,return,5,Accommodation and Food Services,L3,Medium,White,2.8749214482192698,0.21803610464239906,False
+T11,NYC_1360,194320,1008,20,return,1,Others,L12,High,White,3.4351395182699362,0.6026534343756408,False
+T11,NYC_1360,194320,1008,21,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L13,High,White,3.363267311621318,0.11170051538250973,False
+T11,NYC_1360,194320,1008,22,return,1,Others,L12,High,White,3.4351395182699362,0.11170051538250973,False
+T11,NYC_1360,194320,1008,23,return,5,Accommodation and Food Services,L3,Medium,White,2.8749214482192698,0.6026534343756408,False
+T11,NYC_1360,194320,1008,24,return,1,Others,L12,High,White,3.4351395182699362,0.6026534343756408,False
+T11,NYC_1360,194320,1008,25,return,5,Accommodation and Food Services,L8,High,White,3.104152261188352,0.3598117459329709,False
+T11,NYC_1360,194320,1008,26,return,5,Accommodation and Food Services,L5,Medium,White,3.0905829236585096,0.05286999867315163,False
+T11,NYC_1360,194320,1008,27,return,5,Accommodation and Food Services,L3,Medium,White,2.8749214482192698,0.21813466188751618,False
+T11,NYC_1360,194320,1008,28,explore,4,"Arts, Entertainment, and Recreation",L14,Medium,White,3.6374919629802953,0.7843221760933388,False
+T11,NYC_1360,194320,1008,29,return,5,Accommodation and Food Services,L5,Medium,White,3.0905829236585096,0.5680033397781178,False
+T11,NYC_1360,194320,1008,30,return,5,Accommodation and Food Services,L11,Low,White,3.313991349097163,0.41271921041063264,False
+T11,NYC_1360,194320,1008,31,return,5,Accommodation and Food Services,L3,Medium,White,2.8749214482192698,0.5732531211972337,False
+T11,NYC_1360,194320,1008,32,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.09700345835907762,2.8677905129246057,True
+T11,NYC_1360,194320,1008,33,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.09700345835907762,0.0,True
+T11,NYC_1360,194320,1008,34,explore,5,Accommodation and Food Services,L15,High,Black,0.2614391774880859,0.25864822022068235,False
+T11,NYC_1360,194320,1008,35,return,5,Accommodation and Food Services,L3,Medium,White,2.8749214482192698,3.1251921973922854,False
+T11,NYC_1360,194320,1008,36,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L16,High,White,3.8824574191595778,1.524838280474476,False
+T11,NYC_1360,194320,1008,37,explore,3,Health Care and Social Assistance,L17,High,White,3.9132632742878006,0.2887778278683111,False
+T11,NYC_1360,194320,1008,38,explore,5,Accommodation and Food Services,L18,High,White,3.9020786326424886,0.025806353507179056,False
+T11,NYC_1360,194320,1008,39,return,5,Accommodation and Food Services,L5,Medium,White,3.0905829236585096,1.6037836052293826,False
+T11,NYC_1360,194320,1008,40,return,5,Accommodation and Food Services,L10,Medium,White,3.914688115456041,0.8277110014435953,False
+T11,NYC_1360,194320,1008,41,explore,5,Accommodation and Food Services,L19,High,White,3.8328229987641773,0.09698304310702438,False
+T11,NYC_1360,194320,1008,42,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Medium,White,3.1084524937347218,0.7253266923024105,False
+T11,NYC_1360,194320,1008,43,return,5,Accommodation and Food Services,L3,Medium,White,2.8749214482192698,0.23506420302406403,False
+T11,NYC_1360,194320,1008,44,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L20,High,White,4.896752613216741,2.0232654478240866,False
+T11,NYC_1360,194320,1008,45,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L21,High,White,4.920067295204566,0.0315397578231092,False
+T11,NYC_1360,194320,1008,46,return,5,Accommodation and Food Services,L3,Medium,White,2.8749214482192698,2.046028017403432,False
+T11,NYC_1360,194320,1008,47,return,5,Accommodation and Food Services,L10,Medium,White,3.914688115456041,1.0457061249924695,False
+T11,NYC_1360,194320,1008,48,explore,5,Accommodation and Food Services,L22,Medium,White,3.9070651382012467,0.007861960965448597,False
+T11,NYC_1360,194320,1008,49,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L20,High,White,4.896752613216741,0.991413079591415,False
+T11,NYC_1360,194320,1008,50,return,1,Others,L7,High,White,5.149713087247114,1.3114576672946783,False
+T12,NYC_0663,213413,1002,1,explore,5,Accommodation and Food Services,L1,Low,Other,0.4074446275579957,,False
+T12,NYC_0663,213413,1002,2,return,5,Accommodation and Food Services,L1,Low,Other,0.4074446275579957,0.0,False
+T12,NYC_0663,213413,1002,3,explore,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.057431628402756285,False
+T12,NYC_0663,213413,1002,4,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.0,False
+T12,NYC_0663,213413,1002,5,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Low,Other,0.41881277709997067,0.005654849130522661,False
+T12,NYC_0663,213413,1002,6,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.3911414362476256,0.06458566787564644,False
+T12,NYC_0663,213413,1002,7,explore,5,Accommodation and Food Services,L5,Low,Other,0.39662390008588955,0.007491951755816171,False
+T12,NYC_0663,213413,1002,8,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.06050904207480388,False
+T12,NYC_0663,213413,1002,9,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.0,False
+T12,NYC_0663,213413,1002,10,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,Low,Other,0.4726487960254116,0.05967961421288596,False
+T12,NYC_0663,213413,1002,11,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.05967961421288596,False
+T12,NYC_0663,213413,1002,12,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.0,False
+T12,NYC_0663,213413,1002,13,return,5,Accommodation and Food Services,L1,Low,Other,0.4074446275579957,0.057431628402756285,False
+T12,NYC_0663,213413,1002,14,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.057431628402756285,False
+T12,NYC_0663,213413,1002,15,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.0,False
+T12,NYC_0663,213413,1002,16,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.3911414362476256,0.06688077817751702,False
+T12,NYC_0663,213413,1002,17,return,5,Accommodation and Food Services,L1,Low,Other,0.4074446275579957,0.017581524212713286,False
+T12,NYC_0663,213413,1002,18,return,5,Accommodation and Food Services,L5,Low,Other,0.39662390008588955,0.010912995048730103,False
+T12,NYC_0663,213413,1002,19,return,5,Accommodation and Food Services,L1,Low,Other,0.4074446275579957,0.010912995048730103,False
+T12,NYC_0663,213413,1002,20,return,5,Accommodation and Food Services,L1,Low,Other,0.4074446275579957,0.0,False
+T12,NYC_0663,213413,1002,21,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.057431628402756285,False
+T12,NYC_0663,213413,1002,22,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.0,False
+T12,NYC_0663,213413,1002,23,explore,3,Health Care and Social Assistance,L7,High,Other,0.549492308496716,0.14714223277454555,False
+T12,NYC_0663,213413,1002,24,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.3911414362476256,0.15890255820671073,False
+T12,NYC_0663,213413,1002,25,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,Low,Other,0.4642904257160552,0.08553798160566595,False
+T12,NYC_0663,213413,1002,26,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.3911414362476256,0.08553798160566595,False
+T12,NYC_0663,213413,1002,27,return,5,Accommodation and Food Services,L5,Low,Other,0.39662390008588955,0.007491951755816171,False
+T12,NYC_0663,213413,1002,28,explore,3,Health Care and Social Assistance,L9,Medium,White,0.41614169965690256,0.20606166552130614,False
+T12,NYC_0663,213413,1002,29,explore,1,Others,L10,Medium,White,0.39235174325848016,0.024292111277198516,False
+T12,NYC_0663,213413,1002,30,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Low,Other,0.41881277709997067,0.2617357337355761,False
+T12,NYC_0663,213413,1002,31,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Medium,White,0.34819309678342136,0.43739613695122537,False
+T12,NYC_0663,213413,1002,32,return,5,Accommodation and Food Services,L1,Low,Other,0.4074446275579957,0.38972863635156785,False
+T12,NYC_0663,213413,1002,33,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.057431628402756285,False
+T12,NYC_0663,213413,1002,34,explore,1,Others,L12,Low,Other,0.220092863995751,0.38418271616790695,False
+T12,NYC_0663,213413,1002,35,return,5,Accommodation and Food Services,L5,Low,Other,0.39662390008588955,0.3373683223907676,False
+T12,NYC_0663,213413,1002,36,explore,1,Others,L13,Low,Other,0.3624764508652389,0.10151867832066543,False
+T12,NYC_0663,213413,1002,37,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,Low,Other,0.4038644853123343,0.6898468146436908,False
+T12,NYC_0663,213413,1002,38,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Medium,White,0.34819309678342136,0.33631564747300297,False
+T12,NYC_0663,213413,1002,39,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.43831979218002304,False
+T12,NYC_0663,213413,1002,40,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.3911414362476256,0.06688077817751702,False
+T12,NYC_0663,213413,1002,41,explore,5,Accommodation and Food Services,L15,Low,Other,0.18940961338179488,0.2714963288052285,False
+T12,NYC_0663,213413,1002,42,return,3,Health Care and Social Assistance,L2,Low,Other,0.41528542995048134,0.32064045638364086,False
+T12,NYC_0663,213413,1002,43,explore,1,Others,L16,Low,Other,0.2682171896747203,0.24433258013729128,False
+T12,NYC_0663,213413,1002,44,return,5,Accommodation and Food Services,L1,Low,Other,0.4074446275579957,0.20397889725161647,False
+T12,NYC_0663,213413,1002,45,return,5,Accommodation and Food Services,L1,Low,Other,0.4074446275579957,0.0,False
+T12,NYC_0663,213413,1002,46,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Low,Other,0.41881277709997067,0.0539774347499322,False
+T12,NYC_0663,213413,1002,47,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.3911414362476256,0.06458566787564644,False
+T12,NYC_0663,213413,1002,48,explore,5,Accommodation and Food Services,L17,Low,Other,0.3082299317715693,0.08460277774816415,False
+T12,NYC_0663,213413,1002,49,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,Low,Other,0.4038644853123343,0.5868522136631578,False
+T12,NYC_0663,213413,1002,50,return,5,Accommodation and Food Services,L5,Low,Other,0.39662390008588955,0.6705879903498708,False
+T13,NYC_1781,194815,1010,1,explore,1,Others,L1,Low,Other,0.28469644622697965,,False
+T13,NYC_1781,194815,1010,2,return,1,Others,L1,Low,Other,0.28469644622697965,0.0,False
+T13,NYC_1781,194815,1010,3,return,1,Others,L1,Low,Other,0.28469644622697965,0.0,False
+T13,NYC_1781,194815,1010,4,return,1,Others,L1,Low,Other,0.28469644622697965,0.0,False
+T13,NYC_1781,194815,1010,5,return,1,Others,L1,Low,Other,0.28469644622697965,0.0,False
+T13,NYC_1781,194815,1010,6,explore,5,Accommodation and Food Services,L2,Low,Other,0.25683288574289176,0.035020245393949545,False
+T13,NYC_1781,194815,1010,7,explore,3,Health Care and Social Assistance,L3,High,White,2.2006736708088654,2.1308725827355723,False
+T13,NYC_1781,194815,1010,8,return,1,Others,L1,Low,Other,0.28469644622697965,2.103363100061041,False
+T13,NYC_1781,194815,1010,9,explore,5,Accommodation and Food Services,L4,Low,White,0.24813187171142928,0.11029135059750786,False
+T13,NYC_1781,194815,1010,10,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Low,White,0.24794327106212877,0.01151111166578665,False
+T13,NYC_1781,194815,1010,11,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,Medium,White,0.23498008409935256,0.3074443120450443,True
+T13,NYC_1781,194815,1010,12,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L7,Medium,White,0.2487191526078098,0.039653350418135204,True
+T13,NYC_1781,194815,1010,13,return,1,Others,L1,Low,Other,0.28469644622697965,0.44548659959478526,False
+T13,NYC_1781,194815,1010,14,explore,2,Educational Services,L8,Low,Other,0.4262423502616868,0.201064371551327,False
+T13,NYC_1781,194815,1010,15,return,1,Others,L1,Low,Other,0.28469644622697965,0.201064371551327,False
+T13,NYC_1781,194815,1010,16,explore,2,Educational Services,L9,Medium,White,0.6898865672062767,0.5399608850303749,False
+T13,NYC_1781,194815,1010,17,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,Medium,White,0.23498008409935256,0.9037585924695759,True
+T13,NYC_1781,194815,1010,18,return,1,Others,L1,Low,Other,0.28469644622697965,0.41139086020872717,False
+T13,NYC_1781,194815,1010,19,return,3,Health Care and Social Assistance,L3,High,White,2.2006736708088654,2.103363100061041,False
+T13,NYC_1781,194815,1010,20,return,1,Others,L1,Low,Other,0.28469644622697965,2.103363100061041,False
+T13,NYC_1781,194815,1010,21,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Low,White,0.24794327106212877,0.12175591908607428,False
+T13,NYC_1781,194815,1010,22,return,5,Accommodation and Food Services,L4,Low,White,0.24813187171142928,0.01151111166578665,False
+T13,NYC_1781,194815,1010,23,return,5,Accommodation and Food Services,L4,Low,White,0.24813187171142928,0.0,False
+T13,NYC_1781,194815,1010,24,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L7,Medium,White,0.2487191526078098,0.3529041839445789,True
+T13,NYC_1781,194815,1010,25,return,5,Accommodation and Food Services,L4,Low,White,0.24813187171142928,0.3529041839445789,False
+T13,NYC_1781,194815,1010,26,return,2,Educational Services,L8,Low,Other,0.4262423502616868,0.17821553843386695,False
+T13,NYC_1781,194815,1010,27,explore,5,Accommodation and Food Services,L10,Low,White,0.26442650665862594,0.16569602327322946,False
+T13,NYC_1781,194815,1010,28,return,1,Others,L1,Low,Other,0.28469644622697965,0.1422817539981441,False
+T13,NYC_1781,194815,1010,29,return,5,Accommodation and Food Services,L4,Low,White,0.24813187171142928,0.11029135059750786,False
+T13,NYC_1781,194815,1010,30,return,1,Others,L1,Low,Other,0.28469644622697965,0.11029135059750786,False
+T13,NYC_1781,194815,1010,31,explore,3,Health Care and Social Assistance,L11,Medium,Black,1.1561784045978627,0.9659531749502926,False
+T13,NYC_1781,194815,1010,32,return,1,Others,L1,Low,Other,0.28469644622697965,0.9659531749502926,False
+T13,NYC_1781,194815,1010,33,return,2,Educational Services,L8,Low,Other,0.4262423502616868,0.201064371551327,False
+T13,NYC_1781,194815,1010,34,return,2,Educational Services,L8,Low,Other,0.4262423502616868,0.0,False
+T13,NYC_1781,194815,1010,35,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,Medium,White,0.20939982938964494,0.28627944524820503,True
+T13,NYC_1781,194815,1010,36,explore,5,Accommodation and Food Services,L13,Medium,White,0.20887843135433432,0.01997952197584715,True
+T13,NYC_1781,194815,1010,37,explore,5,Accommodation and Food Services,L14,Low,White,5.777017512740346,5.699314174297412,False
+T13,NYC_1781,194815,1010,38,return,3,Health Care and Social Assistance,L11,Medium,Black,1.1561784045978627,4.834782463124226,False
+T13,NYC_1781,194815,1010,39,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L15,Medium,White,4.988128809657993,4.187764293712698,False
+T13,NYC_1781,194815,1010,40,return,5,Accommodation and Food Services,L4,Low,White,0.24813187171142928,5.063543728153496,False
+T13,NYC_1781,194815,1010,41,return,5,Accommodation and Food Services,L13,Medium,White,0.20887843135433432,0.1238689950978266,True
+T13,NYC_1781,194815,1010,42,return,5,Accommodation and Food Services,L4,Low,White,0.24813187171142928,0.1238689950978266,False
+T13,NYC_1781,194815,1010,43,explore,2,Educational Services,L16,Low,Other,0.42362464207075917,0.1756827782286498,False
+T13,NYC_1781,194815,1010,44,return,5,Accommodation and Food Services,L4,Low,White,0.24813187171142928,0.1756827782286498,False
+T13,NYC_1781,194815,1010,45,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,Medium,White,0.23498008409935256,0.3161224665878612,True
+T13,NYC_1781,194815,1010,46,explore,4,"Arts, Entertainment, and Recreation",L17,Medium,Black,1.145375128396624,0.9863416198624464,False
+T13,NYC_1781,194815,1010,47,return,1,Others,L1,Low,Other,0.28469644622697965,1.0393732009864058,False
+T13,NYC_1781,194815,1010,48,explore,2,Educational Services,L18,Low,Black,0.8816187181515373,0.6249848059387,False
+T13,NYC_1781,194815,1010,49,return,1,Others,L1,Low,Other,0.28469644622697965,0.6249848059387,False
+T13,NYC_1781,194815,1010,50,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Low,White,0.24794327106212877,0.12175591908607428,False
+T14,NYC_0048,202946,1010,1,explore,3,Health Care and Social Assistance,L1,Low,Black,0.5597241305329167,,False
+T14,NYC_0048,202946,1010,2,explore,5,Accommodation and Food Services,L2,High,White,1.0497571859890644,0.49006685649604753,False
+T14,NYC_0048,202946,1010,3,return,5,Accommodation and Food Services,L2,High,White,1.0497571859890644,0.0,False
+T14,NYC_0048,202946,1010,4,explore,5,Accommodation and Food Services,L3,High,White,1.05121160606446,0.0015346870075452828,False
+T14,NYC_0048,202946,1010,5,explore,3,Health Care and Social Assistance,L4,Low,Black,0.8798996250168711,1.161997802062924,False
+T14,NYC_0048,202946,1010,6,return,3,Health Care and Social Assistance,L4,Low,Black,0.8798996250168711,0.0,False
+T14,NYC_0048,202946,1010,7,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Low,Black,0.8662937803465599,0.014129608389651625,False
+T14,NYC_0048,202946,1010,8,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Low,Black,0.8662937803465599,0.0,False
+T14,NYC_0048,202946,1010,9,explore,1,Others,L6,Medium,Black,2.1183667761724196,1.3254815004949363,False
+T14,NYC_0048,202946,1010,10,explore,4,"Arts, Entertainment, and Recreation",L7,Low,Other,4.87950347917377,6.992550272599841,False
+T14,NYC_0048,202946,1010,11,return,5,Accommodation and Food Services,L3,High,White,1.05121160606446,4.874209054163516,False
+T14,NYC_0048,202946,1010,12,explore,5,Accommodation and Food Services,L8,High,White,1.0550849466351633,0.003902868727246118,False
+T14,NYC_0048,202946,1010,13,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,High,White,1.0451029462766372,0.010172984055071775,False
+T14,NYC_0048,202946,1010,14,return,5,Accommodation and Food Services,L2,High,White,1.0497571859890644,0.004758786231377324,False
+T14,NYC_0048,202946,1010,15,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Low,Black,1.0330223459117776,0.17485616144390945,False
+T14,NYC_0048,202946,1010,16,return,5,Accommodation and Food Services,L2,High,White,1.0497571859890644,0.17485616144390945,False
+T14,NYC_0048,202946,1010,17,return,5,Accommodation and Food Services,L8,High,White,1.0550849466351633,0.005415266601933328,False
+T14,NYC_0048,202946,1010,18,return,4,"Arts, Entertainment, and Recreation",L7,Low,Other,4.87950347917377,4.875086208582523,False
+T14,NYC_0048,202946,1010,19,return,3,Health Care and Social Assistance,L4,Low,Black,0.8798996250168711,5.699365192012221,False
+T14,NYC_0048,202946,1010,20,explore,3,Health Care and Social Assistance,L11,Low,Black,0.9774445543309094,0.09925195862957753,False
+T14,NYC_0048,202946,1010,21,return,5,Accommodation and Food Services,L3,High,White,1.05121160606446,1.1974823843772409,False
+T14,NYC_0048,202946,1010,22,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,Low,Black,0.8666542049868834,0.18666743508485317,False
+T14,NYC_0048,202946,1010,23,explore,1,Others,L13,High,Black,1.3266708428203733,0.509280018017283,False
+T14,NYC_0048,202946,1010,24,explore,1,Others,L14,Medium,White,1.3601196939844573,0.4270540700997317,False
+T14,NYC_0048,202946,1010,25,return,3,Health Care and Social Assistance,L4,Low,Black,0.8798996250168711,1.5081763570288202,False
+T14,NYC_0048,202946,1010,26,return,1,Others,L13,High,Black,1.3266708428203733,1.2197046492815895,False
+T14,NYC_0048,202946,1010,27,explore,5,Accommodation and Food Services,L15,High,Black,1.3307259635547986,0.008117229645318802,False
+T14,NYC_0048,202946,1010,28,return,5,Accommodation and Food Services,L2,High,White,1.0497571859890644,0.34527710710691684,False
+T14,NYC_0048,202946,1010,29,explore,1,Others,L16,High,White,1.0941802474570839,0.28977850688597545,False
+T14,NYC_0048,202946,1010,30,return,5,Accommodation and Food Services,L3,High,White,1.05121160606446,0.2892651013340738,False
+T14,NYC_0048,202946,1010,31,return,1,Others,L13,High,Black,1.3266708428203733,0.34408251554536895,False
+T14,NYC_0048,202946,1010,32,return,3,Health Care and Social Assistance,L4,Low,Black,0.8798996250168711,1.2197046492815895,False
+T14,NYC_0048,202946,1010,33,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L17,Low,Black,1.6806362570895823,1.0776368552799669,False
+T14,NYC_0048,202946,1010,34,return,1,Others,L6,Medium,Black,2.1183667761724196,1.7319742297008855,False
+T14,NYC_0048,202946,1010,35,explore,1,Others,L18,Medium,White,1.847233207163226,0.5792019320450235,False
+T14,NYC_0048,202946,1010,36,explore,5,Accommodation and Food Services,L19,High,White,11.052978933453945,9.207172353411964,False
+T14,NYC_0048,202946,1010,37,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,Low,Black,0.8666542049868834,11.38149881061627,False
+T14,NYC_0048,202946,1010,38,return,5,Accommodation and Food Services,L15,High,Black,1.3307259635547986,0.5107018005132465,False
+T14,NYC_0048,202946,1010,39,return,3,Health Care and Social Assistance,L4,Low,Black,0.8798996250168711,1.2273342706918329,False
+T14,NYC_0048,202946,1010,40,return,5,Accommodation and Food Services,L2,High,White,1.0497571859890644,1.1613529289306257,False
+T14,NYC_0048,202946,1010,41,return,5,Accommodation and Food Services,L2,High,White,1.0497571859890644,0.0,False
+T14,NYC_0048,202946,1010,42,return,5,Accommodation and Food Services,L15,High,Black,1.3307259635547986,0.34527710710691684,False
+T14,NYC_0048,202946,1010,43,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Low,Black,0.8662937803465599,1.2205086248347776,False
+T14,NYC_0048,202946,1010,44,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Low,Black,1.0330223459117776,1.261602415045273,False
+T14,NYC_0048,202946,1010,45,explore,5,Accommodation and Food Services,L20,Low,Black,1.0779776710336286,0.049234225979643644,False
+T14,NYC_0048,202946,1010,46,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Low,Black,1.0330223459117776,0.049234225979643644,False
+T14,NYC_0048,202946,1010,47,return,5,Accommodation and Food Services,L2,High,White,1.0497571859890644,0.17485616144390945,False
+T14,NYC_0048,202946,1010,48,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L21,Low,Black,1.0482233451024412,0.23935037127822706,False
+T14,NYC_0048,202946,1010,49,return,1,Others,L6,Medium,Black,2.1183667761724196,2.5915462529542026,False
+T14,NYC_0048,202946,1010,50,return,5,Accommodation and Food Services,L3,High,White,1.05121160606446,2.3911711289937676,False
+T15,NYC_0417,201933,1008,1,explore,3,Health Care and Social Assistance,L1,High,White,3.252672393644892,,False
+T15,NYC_0417,201933,1008,2,return,3,Health Care and Social Assistance,L1,High,White,3.252672393644892,0.0,False
+T15,NYC_0417,201933,1008,3,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,Medium,White,7.053644283592665,3.809552598894262,False
+T15,NYC_0417,201933,1008,4,explore,4,"Arts, Entertainment, and Recreation",L3,High,White,8.232950116529189,1.5852775622608002,False
+T15,NYC_0417,201933,1008,5,explore,1,Others,L4,High,White,8.32844996369119,0.13895009342715814,False
+T15,NYC_0417,201933,1008,6,return,1,Others,L4,High,White,8.32844996369119,0.0,False
+T15,NYC_0417,201933,1008,7,explore,1,Others,L5,High,White,8.173090756141912,0.15733010137816983,False
+T15,NYC_0417,201933,1008,8,explore,4,"Arts, Entertainment, and Recreation",L6,High,White,8.175574144434608,0.0028115959286364174,False
+T15,NYC_0417,201933,1008,9,return,3,Health Care and Social Assistance,L1,High,White,3.252672393644892,4.950251776108348,False
+T15,NYC_0417,201933,1008,10,return,1,Others,L5,High,White,8.173090756141912,4.947861101231144,False
+T15,NYC_0417,201933,1008,11,return,1,Others,L4,High,White,8.32844996369119,0.15733010137816983,False
+T15,NYC_0417,201933,1008,12,return,4,"Arts, Entertainment, and Recreation",L6,High,White,8.175574144434608,0.15467116823391336,False
+T15,NYC_0417,201933,1008,13,return,4,"Arts, Entertainment, and Recreation",L3,High,White,8.232950116529189,0.13605205732121797,False
+T15,NYC_0417,201933,1008,14,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L7,High,Black,7.87764364015068,0.39863199644393466,False
+T15,NYC_0417,201933,1008,15,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,Black,7.8782798335902395,0.0070491883353742055,False
+T15,NYC_0417,201933,1008,16,return,4,"Arts, Entertainment, and Recreation",L3,High,White,8.232950116529189,0.3948616525368018,False
+T15,NYC_0417,201933,1008,17,return,3,Health Care and Social Assistance,L1,High,White,3.252672393644892,5.000006977738543,False
+T15,NYC_0417,201933,1008,18,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,High,White,3.996344054293121,0.8691056671414809,False
+T15,NYC_0417,201933,1008,19,explore,1,Others,L10,High,White,3.998050818272942,0.035555030079785825,False
+T15,NYC_0417,201933,1008,20,explore,3,Health Care and Social Assistance,L11,High,White,3.9956987919710953,0.03605480722076656,False
+T15,NYC_0417,201933,1008,21,explore,3,Health Care and Social Assistance,L12,High,White,3.9930151716021722,0.004465286271300158,False
+T15,NYC_0417,201933,1008,22,explore,5,Accommodation and Food Services,L13,High,White,3.888571061828371,0.1460731511471765,False
+T15,NYC_0417,201933,1008,23,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,Medium,White,7.053644283592665,3.205040530036832,False
+T15,NYC_0417,201933,1008,24,return,1,Others,L10,High,White,3.998050818272942,3.0852331637769295,False
+T15,NYC_0417,201933,1008,25,return,1,Others,L10,High,White,3.998050818272942,0.0,False
+T15,NYC_0417,201933,1008,26,return,3,Health Care and Social Assistance,L1,High,White,3.252672393644892,0.8875596399120241,False
+T15,NYC_0417,201933,1008,27,explore,3,Health Care and Social Assistance,L14,High,White,3.295809340655876,0.0431449158815658,False
+T15,NYC_0417,201933,1008,28,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,Black,7.8782798335902395,4.594229401446132,False
+T15,NYC_0417,201933,1008,29,return,3,Health Care and Social Assistance,L1,High,White,3.252672393644892,4.637014681513828,False
+T15,NYC_0417,201933,1008,30,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L15,High,White,6.393118687260695,3.1718179589456765,False
+T15,NYC_0417,201933,1008,31,return,3,Health Care and Social Assistance,L1,High,White,3.252672393644892,3.1718179589456765,False
+T15,NYC_0417,201933,1008,32,return,1,Others,L5,High,White,8.173090756141912,4.947861101231144,False
+T15,NYC_0417,201933,1008,33,return,3,Health Care and Social Assistance,L11,High,White,3.9956987919710953,4.371150162018137,False
+T15,NYC_0417,201933,1008,34,explore,5,Accommodation and Food Services,L16,High,White,4.001686819856247,0.02765418440193518,False
+T15,NYC_0417,201933,1008,35,return,3,Health Care and Social Assistance,L1,High,White,3.252672393644892,0.8613576988605364,False
+T15,NYC_0417,201933,1008,36,explore,2,Educational Services,L17,High,White,3.244914957717154,0.03461788661111076,False
+T15,NYC_0417,201933,1008,37,return,1,Others,L4,High,White,8.32844996369119,5.114614197038371,False
+T15,NYC_0417,201933,1008,38,return,1,Others,L4,High,White,8.32844996369119,0.0,False
+T15,NYC_0417,201933,1008,39,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L18,High,White,8.278883858371785,0.1418727243703353,False
+T15,NYC_0417,201933,1008,40,return,1,Others,L5,High,White,8.173090756141912,0.18885095107236058,False
+T15,NYC_0417,201933,1008,41,return,3,Health Care and Social Assistance,L1,High,White,3.252672393644892,4.947861101231144,False
+T15,NYC_0417,201933,1008,42,return,3,Health Care and Social Assistance,L1,High,White,3.252672393644892,0.0,False
+T15,NYC_0417,201933,1008,43,return,2,Educational Services,L17,High,White,3.244914957717154,0.03461788661111076,False
+T15,NYC_0417,201933,1008,44,return,5,Accommodation and Food Services,L16,High,White,4.001686819856247,0.850198614440086,False
+T15,NYC_0417,201933,1008,45,return,3,Health Care and Social Assistance,L1,High,White,3.252672393644892,0.8613576988605364,False
+T15,NYC_0417,201933,1008,46,return,5,Accommodation and Food Services,L13,High,White,3.888571061828371,0.8291150003736178,False
+T15,NYC_0417,201933,1008,47,return,3,Health Care and Social Assistance,L11,High,White,3.9956987919710953,0.14561952979816284,False
+T15,NYC_0417,201933,1008,48,return,5,Accommodation and Food Services,L13,High,White,3.888571061828371,0.14561952979816284,False
+T15,NYC_0417,201933,1008,49,return,4,"Arts, Entertainment, and Recreation",L6,High,White,8.175574144434608,4.512614534957941,False
+T15,NYC_0417,201933,1008,50,return,2,Educational Services,L17,High,White,3.244914957717154,4.9637772715015425,False
+T16,NYC_1949,202335,1003,1,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.14482128554182183,,False
+T16,NYC_1949,202335,1003,2,explore,1,Others,L2,High,Black,0.9741935141425536,0.8617408361829975,False
+T16,NYC_1949,202335,1003,3,return,1,Others,L2,High,Black,0.9741935141425536,0.0,False
+T16,NYC_1949,202335,1003,4,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.14482128554182183,0.8617408361829975,False
+T16,NYC_1949,202335,1003,5,explore,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,0.016394292895905053,False
+T16,NYC_1949,202335,1003,6,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,0.0,False
+T16,NYC_1949,202335,1003,7,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,0.0,False
+T16,NYC_1949,202335,1003,8,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.14482128554182183,0.016394292895905053,False
+T16,NYC_1949,202335,1003,9,explore,5,Accommodation and Food Services,L4,Low,White,1.6587368382939343,1.6758698777993872,False
+T16,NYC_1949,202335,1003,10,explore,5,Accommodation and Food Services,L5,Low,White,1.6494533830638805,0.009735650033247743,False
+T16,NYC_1949,202335,1003,11,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.14482128554182183,1.66687450574464,False
+T16,NYC_1949,202335,1003,12,explore,2,Educational Services,L6,High,Other,0.36761868850819235,0.2229272277213752,False
+T16,NYC_1949,202335,1003,13,return,1,Others,L2,High,Black,0.9741935141425536,0.7219232918216417,False
+T16,NYC_1949,202335,1003,14,explore,1,Others,L7,Low,Black,0.9119630270941184,0.10282191896491506,False
+T16,NYC_1949,202335,1003,15,explore,2,Educational Services,L8,Medium,Black,0.8265838483679739,0.5592957826859363,False
+T16,NYC_1949,202335,1003,16,return,1,Others,L2,High,Black,0.9741935141425536,0.6613066885339185,False
+T16,NYC_1949,202335,1003,17,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,0.8481536889153498,False
+T16,NYC_1949,202335,1003,18,return,1,Others,L2,High,Black,0.9741935141425536,0.8481536889153498,False
+T16,NYC_1949,202335,1003,19,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,0.8481536889153498,False
+T16,NYC_1949,202335,1003,20,explore,5,Accommodation and Food Services,L9,Low,Black,1.5456358235635432,1.4088536859831204,False
+T16,NYC_1949,202335,1003,21,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,1.4088536859831204,False
+T16,NYC_1949,202335,1003,22,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,0.0,False
+T16,NYC_1949,202335,1003,23,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.14482128554182183,0.016394292895905053,False
+T16,NYC_1949,202335,1003,24,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,0.016394292895905053,False
+T16,NYC_1949,202335,1003,25,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,Other,0.8042259241101792,0.8546237663349253,False
+T16,NYC_1949,202335,1003,26,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.14482128554182183,0.8463244387970751,False
+T16,NYC_1949,202335,1003,27,return,2,Educational Services,L6,High,Other,0.36761868850819235,0.2229272277213752,False
+T16,NYC_1949,202335,1003,28,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.14482128554182183,0.2229272277213752,False
+T16,NYC_1949,202335,1003,29,explore,5,Accommodation and Food Services,L11,Medium,Other,0.14885493582644974,0.04195517690465511,False
+T16,NYC_1949,202335,1003,30,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,High,Other,0.1988695919195038,0.07441403189186853,False
+T16,NYC_1949,202335,1003,31,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L13,High,Other,0.21086591577498265,0.04796792421559169,False
+T16,NYC_1949,202335,1003,32,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,High,White,1.0426009758683807,1.1924966062115447,False
+T16,NYC_1949,202335,1003,33,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,1.109178516470218,False
+T16,NYC_1949,202335,1003,34,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L13,High,Other,0.21086591577498265,0.08340853227185106,False
+T16,NYC_1949,202335,1003,35,return,2,Educational Services,L6,High,Other,0.36761868850819235,0.19387790649281494,False
+T16,NYC_1949,202335,1003,36,explore,1,Others,L15,Low,Black,0.7267223930445892,0.4108741418146154,False
+T16,NYC_1949,202335,1003,37,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.14482128554182183,0.5975348763513008,False
+T16,NYC_1949,202335,1003,38,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,High,White,1.0426009758683807,1.0996908564987216,False
+T16,NYC_1949,202335,1003,39,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,1.109178516470218,False
+T16,NYC_1949,202335,1003,40,return,2,Educational Services,L6,High,Other,0.36761868850819235,0.20688154595045435,False
+T16,NYC_1949,202335,1003,41,return,1,Others,L2,High,Black,0.9741935141425536,0.7219232918216417,False
+T16,NYC_1949,202335,1003,42,return,5,Accommodation and Food Services,L5,Low,White,1.6494533830638805,2.4012259379008936,False
+T16,NYC_1949,202335,1003,43,return,1,Others,L2,High,Black,0.9741935141425536,2.4012259379008936,False
+T16,NYC_1949,202335,1003,44,return,2,Educational Services,L6,High,Other,0.36761868850819235,0.7219232918216417,False
+T16,NYC_1949,202335,1003,45,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,Medium,Other,0.14482128554182183,0.2229272277213752,False
+T16,NYC_1949,202335,1003,46,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,0.016394292895905053,False
+T16,NYC_1949,202335,1003,47,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,0.0,False
+T16,NYC_1949,202335,1003,48,return,5,Accommodation and Food Services,L3,Medium,Other,0.161061973260273,0.0,False
+T16,NYC_1949,202335,1003,49,return,1,Others,L2,High,Black,0.9741935141425536,0.8481536889153498,False
+T16,NYC_1949,202335,1003,50,return,1,Others,L2,High,Black,0.9741935141425536,0.0,False
+T17,NYC_0201,161999,1003,1,explore,1,Others,L1,High,White,1.0327314187651793,,False
+T17,NYC_0201,161999,1003,2,explore,5,Accommodation and Food Services,L2,High,White,1.648690603455039,1.0286802354988414,False
+T17,NYC_0201,161999,1003,3,explore,3,Health Care and Social Assistance,L3,High,White,1.5844594471686486,0.06541852815559292,False
+T17,NYC_0201,161999,1003,4,explore,3,Health Care and Social Assistance,L4,High,White,1.6863222417862318,0.4726138495869613,False
+T17,NYC_0201,161999,1003,5,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,White,1.5730215363596727,0.3979621678794192,False
+T17,NYC_0201,161999,1003,6,return,5,Accommodation and Food Services,L2,High,White,1.648690603455039,0.8403409252385303,False
+T17,NYC_0201,161999,1003,7,return,3,Health Care and Social Assistance,L3,High,White,1.5844594471686486,0.06541852815559292,False
+T17,NYC_0201,161999,1003,8,return,1,Others,L1,High,White,1.0327314187651793,0.9858321234218012,False
+T17,NYC_0201,161999,1003,9,explore,5,Accommodation and Food Services,L6,High,White,0.9852921365750639,0.11454111999889115,False
+T17,NYC_0201,161999,1003,10,explore,5,Accommodation and Food Services,L7,High,White,0.9863110678958792,0.001085821479309645,False
+T17,NYC_0201,161999,1003,11,explore,1,Others,L8,High,White,0.9826599276152191,0.04929377951695463,False
+T17,NYC_0201,161999,1003,12,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,High,White,0.9770855697846057,0.044459073091403914,False
+T17,NYC_0201,161999,1003,13,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,High,White,0.9770855697846057,0.0,False
+T17,NYC_0201,161999,1003,14,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,High,White,0.9770855697846057,0.0,False
+T17,NYC_0201,161999,1003,15,explore,5,Accommodation and Food Services,L10,High,White,0.9904300168766625,0.08920523578731791,False
+T17,NYC_0201,161999,1003,16,return,3,Health Care and Social Assistance,L3,High,White,1.5844594471686486,0.8950423158401204,False
+T17,NYC_0201,161999,1003,17,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,White,1.5730215363596727,0.8088341806002048,False
+T17,NYC_0201,161999,1003,18,return,3,Health Care and Social Assistance,L4,High,White,1.6863222417862318,0.3979621678794192,False
+T17,NYC_0201,161999,1003,19,explore,2,Educational Services,L11,High,White,1.70842581133373,0.022779091720582244,False
+T17,NYC_0201,161999,1003,20,explore,5,Accommodation and Food Services,L12,High,White,3.677140673154169,2.137861440827914,False
+T17,NYC_0201,161999,1003,21,return,3,Health Care and Social Assistance,L3,High,White,1.5844594471686486,2.096740575904018,False
+T17,NYC_0201,161999,1003,22,explore,5,Accommodation and Food Services,L13,High,White,1.7317063717814056,0.4414045892590562,False
+T17,NYC_0201,161999,1003,23,explore,5,Accommodation and Food Services,L14,High,White,1.733250056078526,0.0015868980914920503,False
+T17,NYC_0201,161999,1003,24,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,White,1.5730215363596727,1.250768731672173,False
+T17,NYC_0201,161999,1003,25,explore,4,"Arts, Entertainment, and Recreation",L15,High,White,1.663354927020125,0.3720176753855218,False
+T17,NYC_0201,161999,1003,26,return,5,Accommodation and Food Services,L6,High,White,0.9852921365750639,1.246013585818659,False
+T17,NYC_0201,161999,1003,27,explore,5,Accommodation and Food Services,L16,High,White,1.0853547755447133,0.9399999902510053,False
+T17,NYC_0201,161999,1003,28,return,5,Accommodation and Food Services,L10,High,White,0.9904300168766625,0.9366881116914535,False
+T17,NYC_0201,161999,1003,29,explore,5,Accommodation and Food Services,L17,Medium,White,0.9812541856360422,0.5145374444698242,False
+T17,NYC_0201,161999,1003,30,explore,5,Accommodation and Food Services,L18,Medium,White,0.9816225341248443,0.005484984179120059,False
+T17,NYC_0201,161999,1003,31,explore,5,Accommodation and Food Services,L19,Medium,White,0.967690774744149,0.02511205538832259,False
+T17,NYC_0201,161999,1003,32,return,3,Health Care and Social Assistance,L4,High,White,1.6863222417862318,1.7672423107035782,False
+T17,NYC_0201,161999,1003,33,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,White,1.5730215363596727,0.3979621678794192,False
+T17,NYC_0201,161999,1003,34,return,5,Accommodation and Food Services,L12,High,White,3.677140673154169,2.5038636813005146,False
+T17,NYC_0201,161999,1003,35,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L20,High,White,3.724702484673003,0.05000858743148176,False
+T17,NYC_0201,161999,1003,36,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,High,White,0.9770855697846057,2.850987592380234,False
+T17,NYC_0201,161999,1003,37,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L21,Low,White,0.9667348254132963,0.6435221995982832,False
+T17,NYC_0201,161999,1003,38,explore,5,Accommodation and Food Services,L22,High,White,0.6001672440359039,0.36680938551177716,False
+T17,NYC_0201,161999,1003,39,return,1,Others,L8,High,White,0.9826599276152191,0.6203677881700876,False
+T17,NYC_0201,161999,1003,40,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,White,1.5730215363596727,1.3443579981003715,False
+T17,NYC_0201,161999,1003,41,return,5,Accommodation and Food Services,L13,High,White,1.7317063717814056,1.2497017478331882,False
+T17,NYC_0201,161999,1003,42,explore,5,Accommodation and Food Services,L23,High,White,1.7283484412656613,0.006451284079571801,False
+T17,NYC_0201,161999,1003,43,explore,3,Health Care and Social Assistance,L24,High,White,1.725629760028681,0.05310918738109744,False
+T17,NYC_0201,161999,1003,44,return,1,Others,L8,High,White,0.9826599276152191,0.791777008259917,False
+T17,NYC_0201,161999,1003,45,return,3,Health Care and Social Assistance,L3,High,White,1.5844594471686486,0.8590241642669357,False
+T17,NYC_0201,161999,1003,46,return,4,"Arts, Entertainment, and Recreation",L15,High,White,1.663354927020125,0.48283939360733896,False
+T17,NYC_0201,161999,1003,47,return,5,Accommodation and Food Services,L12,High,White,3.677140673154169,2.188783337620351,False
+T17,NYC_0201,161999,1003,48,explore,3,Health Care and Social Assistance,L25,High,White,3.5986256052546373,0.18628807160965313,False
+T17,NYC_0201,161999,1003,49,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,White,1.5730215363596727,2.4900983026529153,False
+T17,NYC_0201,161999,1003,50,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,High,White,0.9770855697846057,1.2999270215861543,False
+T18,NYC_0534,215295,1006,1,explore,3,Health Care and Social Assistance,L1,Low,Other,0.2855524390351518,,False
+T18,NYC_0534,215295,1006,2,return,3,Health Care and Social Assistance,L1,Low,Other,0.2855524390351518,0.0,False
+T18,NYC_0534,215295,1006,3,return,3,Health Care and Social Assistance,L1,Low,Other,0.2855524390351518,0.0,False
+T18,NYC_0534,215295,1006,4,explore,5,Accommodation and Food Services,L2,Low,Other,0.5288739604169969,0.3812968102664877,False
+T18,NYC_0534,215295,1006,5,explore,3,Health Care and Social Assistance,L3,Medium,White,0.5932818752197261,0.25759337540936167,False
+T18,NYC_0534,215295,1006,6,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.7075762671018665,0.23946737719364528,False
+T18,NYC_0534,215295,1006,7,return,3,Health Care and Social Assistance,L1,Low,Other,0.2855524390351518,0.510843175551341,False
+T18,NYC_0534,215295,1006,8,explore,5,Accommodation and Food Services,L5,Medium,White,0.15958942315593416,0.14663173782144373,False
+T18,NYC_0534,215295,1006,9,return,3,Health Care and Social Assistance,L3,Medium,White,0.5932818752197261,0.47968665456667503,False
+T18,NYC_0534,215295,1006,10,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,Medium,White,0.2039733566456081,0.48616103633275914,False
+T18,NYC_0534,215295,1006,11,explore,5,Accommodation and Food Services,L7,Medium,White,0.1602857151364182,0.05616956712961195,False
+T18,NYC_0534,215295,1006,12,explore,1,Others,L8,Low,Other,0.4645953137959917,0.6181581607651022,False
+T18,NYC_0534,215295,1006,13,return,3,Health Care and Social Assistance,L3,Medium,White,0.5932818752197261,1.0435936652950715,False
+T18,NYC_0534,215295,1006,14,explore,2,Educational Services,L9,Medium,White,0.6185409515534612,0.025318079563674812,False
+T18,NYC_0534,215295,1006,15,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,White,0.8145849558824043,0.2920430532843739,False
+T18,NYC_0534,215295,1006,16,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.7075762671018665,0.4821040641892283,False
+T18,NYC_0534,215295,1006,17,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.7075762671018665,0.0,False
+T18,NYC_0534,215295,1006,18,return,1,Others,L8,Low,Other,0.4645953137959917,1.112124375352966,False
+T18,NYC_0534,215295,1006,19,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.7075762671018665,1.112124375352966,False
+T18,NYC_0534,215295,1006,20,return,3,Health Care and Social Assistance,L3,Medium,White,0.5932818752197261,0.23946737719364528,False
+T18,NYC_0534,215295,1006,21,return,2,Educational Services,L9,Medium,White,0.6185409515534612,0.025318079563674812,False
+T18,NYC_0534,215295,1006,22,return,5,Accommodation and Food Services,L2,Low,Other,0.5288739604169969,0.2684903748231857,False
+T18,NYC_0534,215295,1006,23,return,3,Health Care and Social Assistance,L1,Low,Other,0.2855524390351518,0.3812968102664877,False
+T18,NYC_0534,215295,1006,24,return,3,Health Care and Social Assistance,L1,Low,Other,0.2855524390351518,0.0,False
+T18,NYC_0534,215295,1006,25,return,5,Accommodation and Food Services,L7,Medium,White,0.1602857151364182,0.14493979421837766,False
+T18,NYC_0534,215295,1006,26,explore,5,Accommodation and Food Services,L11,Medium,White,0.17605871194029776,0.01597413577832082,False
+T18,NYC_0534,215295,1006,27,return,3,Health Care and Social Assistance,L1,Low,Other,0.2855524390351518,0.13164567551584522,False
+T18,NYC_0534,215295,1006,28,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.7075762671018665,0.510843175551341,False
+T18,NYC_0534,215295,1006,29,explore,5,Accommodation and Food Services,L12,Low,Other,0.706700124583056,0.004625957276632308,False
+T18,NYC_0534,215295,1006,30,return,2,Educational Services,L9,Medium,White,0.6185409515534612,0.23428093859624796,False
+T18,NYC_0534,215295,1006,31,return,5,Accommodation and Food Services,L5,Medium,White,0.15958942315593416,0.504766743969763,False
+T18,NYC_0534,215295,1006,32,return,2,Educational Services,L9,Medium,White,0.6185409515534612,0.504766743969763,False
+T18,NYC_0534,215295,1006,33,explore,5,Accommodation and Food Services,L13,High,White,1.160590760126691,0.5424673709171536,False
+T18,NYC_0534,215295,1006,34,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.7075762671018665,0.5513168799560546,False
+T18,NYC_0534,215295,1006,35,return,3,Health Care and Social Assistance,L1,Low,Other,0.2855524390351518,0.510843175551341,False
+T18,NYC_0534,215295,1006,36,return,5,Accommodation and Food Services,L5,Medium,White,0.15958942315593416,0.14663173782144373,False
+T18,NYC_0534,215295,1006,37,return,1,Others,L8,Low,Other,0.4645953137959917,0.6170409459779002,False
+T18,NYC_0534,215295,1006,38,return,1,Others,L8,Low,Other,0.4645953137959917,0.0,False
+T18,NYC_0534,215295,1006,39,return,3,Health Care and Social Assistance,L3,Medium,White,0.5932818752197261,1.0435936652950715,False
+T18,NYC_0534,215295,1006,40,return,5,Accommodation and Food Services,L5,Medium,White,0.15958942315593416,0.47968665456667503,False
+T18,NYC_0534,215295,1006,41,return,3,Health Care and Social Assistance,L3,Medium,White,0.5932818752197261,0.47968665456667503,False
+T18,NYC_0534,215295,1006,42,return,3,Health Care and Social Assistance,L1,Low,Other,0.2855524390351518,0.33541399679161843,False
+T18,NYC_0534,215295,1006,43,explore,1,Others,L14,Low,Other,1.1659588998254462,1.449719722962779,False
+T18,NYC_0534,215295,1006,44,return,5,Accommodation and Food Services,L2,Low,Other,0.5288739604169969,1.6190298177303104,False
+T18,NYC_0534,215295,1006,45,return,3,Health Care and Social Assistance,L1,Low,Other,0.2855524390351518,0.3812968102664877,False
+T18,NYC_0534,215295,1006,46,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L15,High,Other,0.26960576707028727,0.2620008775787652,False
+T18,NYC_0534,215295,1006,47,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L4,Low,Other,0.7075762671018665,0.46081766547795255,False
+T18,NYC_0534,215295,1006,48,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L15,High,Other,0.26960576707028727,0.46081766547795255,False
+T18,NYC_0534,215295,1006,49,return,1,Others,L8,Low,Other,0.4645953137959917,0.6531091464285633,False
+T18,NYC_0534,215295,1006,50,return,3,Health Care and Social Assistance,L3,Medium,White,0.5932818752197261,1.0435936652950715,False
+T19,NYC_0969,159357,1006,1,explore,5,Accommodation and Food Services,L1,Medium,White,0.5719215376549052,,False
+T19,NYC_0969,159357,1006,2,explore,5,Accommodation and Food Services,L2,Medium,White,0.34841837800703035,0.4765244757098778,False
+T19,NYC_0969,159357,1006,3,explore,3,Health Care and Social Assistance,L3,Low,Other,0.3301831118388829,0.08518686474825049,False
+T19,NYC_0969,159357,1006,4,explore,1,Others,L4,Low,White,0.3668263029618554,0.35590324943441076,False
+T19,NYC_0969,159357,1006,5,return,5,Accommodation and Food Services,L2,Medium,White,0.34841837800703035,0.28598602670075074,False
+T19,NYC_0969,159357,1006,6,return,5,Accommodation and Food Services,L2,Medium,White,0.34841837800703035,0.0,False
+T19,NYC_0969,159357,1006,7,return,5,Accommodation and Food Services,L1,Medium,White,0.5719215376549052,0.4765244757098778,False
+T19,NYC_0969,159357,1006,8,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,Other,1.731711635075226,1.2980683123547303,False
+T19,NYC_0969,159357,1006,9,return,5,Accommodation and Food Services,L2,Medium,White,0.34841837800703035,1.415220403922418,False
+T19,NYC_0969,159357,1006,10,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,Other,1.731711635075226,1.415220403922418,False
+T19,NYC_0969,159357,1006,11,explore,5,Accommodation and Food Services,L6,High,Other,1.730516876086327,0.002482313787351539,False
+T19,NYC_0969,159357,1006,12,return,3,Health Care and Social Assistance,L3,Low,Other,0.3301831118388829,1.4776052225468037,False
+T19,NYC_0969,159357,1006,13,return,5,Accommodation and Food Services,L2,Medium,White,0.34841837800703035,0.08518686474825049,False
+T19,NYC_0969,159357,1006,14,explore,1,Others,L7,Medium,White,0.4086564793351646,0.0702023044125794,False
+T19,NYC_0969,159357,1006,15,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,Other,1.731711635075226,1.3454537095682184,False
+T19,NYC_0969,159357,1006,16,return,5,Accommodation and Food Services,L6,High,Other,1.730516876086327,0.002482313787351539,False
+T19,NYC_0969,159357,1006,17,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,Other,1.731711635075226,0.002482313787351539,False
+T19,NYC_0969,159357,1006,18,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,Other,1.731711635075226,0.0,False
+T19,NYC_0969,159357,1006,19,explore,5,Accommodation and Food Services,L8,High,White,2.376825180884184,1.878536920168026,False
+T19,NYC_0969,159357,1006,20,return,3,Health Care and Social Assistance,L3,Low,Other,0.3301831118388829,2.387211197340265,False
+T19,NYC_0969,159357,1006,21,return,1,Others,L7,Medium,White,0.4086564793351646,0.14746106452505953,False
+T19,NYC_0969,159357,1006,22,return,1,Others,L7,Medium,White,0.4086564793351646,0.0,False
+T19,NYC_0969,159357,1006,23,explore,4,"Arts, Entertainment, and Recreation",L9,Medium,White,0.3852134717861098,0.044713782977642155,False
+T19,NYC_0969,159357,1006,24,explore,2,Educational Services,L10,High,White,1.9370239964352163,1.8484266304753285,False
+T19,NYC_0969,159357,1006,25,return,3,Health Care and Social Assistance,L3,Low,Other,0.3301831118388829,1.999550312539221,False
+T19,NYC_0969,159357,1006,26,return,5,Accommodation and Food Services,L2,Medium,White,0.34841837800703035,0.08518686474825049,False
+T19,NYC_0969,159357,1006,27,return,5,Accommodation and Food Services,L6,High,Other,1.730516876086327,1.4142335116633684,False
+T19,NYC_0969,159357,1006,28,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,High,White,3.576119634514847,1.849506498550474,False
+T19,NYC_0969,159357,1006,29,return,5,Accommodation and Food Services,L2,Medium,White,0.34841837800703035,3.263740010212013,False
+T19,NYC_0969,159357,1006,30,explore,5,Accommodation and Food Services,L12,Low,Other,0.5252138790625535,0.1870106650592209,False
+T19,NYC_0969,159357,1006,31,explore,5,Accommodation and Food Services,L13,High,White,0.961231470135603,0.9842577745965396,False
+T19,NYC_0969,159357,1006,32,return,5,Accommodation and Food Services,L2,Medium,White,0.34841837800703035,0.8949611969982594,False
+T19,NYC_0969,159357,1006,33,explore,5,Accommodation and Food Services,L14,High,Other,1.612508731294932,1.2719046678139607,False
+T19,NYC_0969,159357,1006,34,return,5,Accommodation and Food Services,L2,Medium,White,0.34841837800703035,1.2719046678139607,False
+T19,NYC_0969,159357,1006,35,return,3,Health Care and Social Assistance,L3,Low,Other,0.3301831118388829,0.08518686474825049,False
+T19,NYC_0969,159357,1006,36,explore,5,Accommodation and Food Services,L15,High,White,0.7006166893734928,0.5281395335890645,False
+T19,NYC_0969,159357,1006,37,explore,2,Educational Services,L16,Medium,White,0.8912757949704071,0.21582261437347733,False
+T19,NYC_0969,159357,1006,38,explore,5,Accommodation and Food Services,L17,High,White,0.9052699197342751,0.1360710066641459,False
+T19,NYC_0969,159357,1006,39,return,3,Health Care and Social Assistance,L3,Low,Other,0.3301831118388829,0.6413406180215517,False
+T19,NYC_0969,159357,1006,40,explore,2,Educational Services,L18,Low,White,0.6114380726359453,0.38662069570228236,False
+T19,NYC_0969,159357,1006,41,explore,5,Accommodation and Food Services,L19,Low,Other,1.3624120964892108,0.8455549629273531,False
+T19,NYC_0969,159357,1006,42,explore,5,Accommodation and Food Services,L20,Medium,White,1.5605745138801608,0.2913188551511229,False
+T19,NYC_0969,159357,1006,43,return,5,Accommodation and Food Services,L2,Medium,White,0.34841837800703035,1.2968568259762725,False
+T19,NYC_0969,159357,1006,44,return,3,Health Care and Social Assistance,L3,Low,Other,0.3301831118388829,0.08518686474825049,False
+T19,NYC_0969,159357,1006,45,return,1,Others,L7,Medium,White,0.4086564793351646,0.14746106452505953,False
+T19,NYC_0969,159357,1006,46,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L21,Medium,White,0.5145335687231931,0.118181043076379,False
+T19,NYC_0969,159357,1006,47,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,Other,1.731711635075226,1.2285732453821923,False
+T19,NYC_0969,159357,1006,48,return,3,Health Care and Social Assistance,L3,Low,Other,0.3301831118388829,1.4785016176136603,False
+T19,NYC_0969,159357,1006,49,return,1,Others,L7,Medium,White,0.4086564793351646,0.14746106452505953,False
+T19,NYC_0969,159357,1006,50,return,1,Others,L7,Medium,White,0.4086564793351646,0.0,False
+T20,NYC_1305,206217,1002,1,explore,1,Others,L1,Low,Black,1.1807564357522433,,False
+T20,NYC_1305,206217,1002,2,return,1,Others,L1,Low,Black,1.1807564357522433,0.0,False
+T20,NYC_1305,206217,1002,3,explore,5,Accommodation and Food Services,L2,Low,Black,1.3869699883856912,0.5816014747766124,False
+T20,NYC_1305,206217,1002,4,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Low,Black,1.484208494789524,0.1048449251724901,False
+T20,NYC_1305,206217,1002,5,explore,5,Accommodation and Food Services,L4,Low,Other,1.4725989997619222,0.01666763523376232,False
+T20,NYC_1305,206217,1002,6,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Black,1.6540704100725006,0.18412927895658232,False
+T20,NYC_1305,206217,1002,7,explore,5,Accommodation and Food Services,L6,High,Black,0.9906560687631685,0.8860679084479238,False
+T20,NYC_1305,206217,1002,8,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Black,1.6540704100725006,0.8860679084479238,False
+T20,NYC_1305,206217,1002,9,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L7,Low,Black,1.2594497265686837,0.45196710257832823,False
+T20,NYC_1305,206217,1002,10,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,Low,Black,1.8791921872307467,0.6918757764689573,False
+T20,NYC_1305,206217,1002,11,explore,5,Accommodation and Food Services,L9,Low,Black,3.4402693929306833,2.1397060791906792,False
+T20,NYC_1305,206217,1002,12,return,5,Accommodation and Food Services,L4,Low,Other,1.4725989997619222,2.2787408228008617,False
+T20,NYC_1305,206217,1002,13,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Black,1.6540704100725006,0.18412927895658232,False
+T20,NYC_1305,206217,1002,14,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Black,1.6540704100725006,0.0,False
+T20,NYC_1305,206217,1002,15,explore,5,Accommodation and Food Services,L10,Low,Black,1.6391413900691436,0.21502894134195816,False
+T20,NYC_1305,206217,1002,16,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,Low,Black,1.8791921872307467,0.28068189788482756,False
+T20,NYC_1305,206217,1002,17,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Medium,Black,1.7393854543812441,0.15539945717669815,False
+T20,NYC_1305,206217,1002,18,explore,5,Accommodation and Food Services,L12,Medium,Black,2.0294762940100046,0.7823201206358396,False
+T20,NYC_1305,206217,1002,19,return,5,Accommodation and Food Services,L12,Medium,Black,2.0294762940100046,0.0,False
+T20,NYC_1305,206217,1002,20,explore,3,Health Care and Social Assistance,L13,Low,Black,1.368802475115053,2.913408475744959,False
+T20,NYC_1305,206217,1002,21,explore,3,Health Care and Social Assistance,L14,Low,Black,1.371409058149774,0.002669742106403363,False
+T20,NYC_1305,206217,1002,22,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,Low,Black,1.8791921872307467,2.3698261020915306,False
+T20,NYC_1305,206217,1002,23,return,5,Accommodation and Food Services,L2,Low,Black,1.3869699883856912,0.49833444630645174,False
+T20,NYC_1305,206217,1002,24,explore,4,"Arts, Entertainment, and Recreation",L15,Medium,Black,1.0535602531992945,0.3349713702130709,False
+T20,NYC_1305,206217,1002,25,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Black,1.6540704100725006,0.6014894595993089,False
+T20,NYC_1305,206217,1002,26,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L7,Low,Black,1.2594497265686837,0.45196710257832823,False
+T20,NYC_1305,206217,1002,27,return,5,Accommodation and Food Services,L2,Low,Black,1.3869699883856912,0.2378650716842741,False
+T20,NYC_1305,206217,1002,28,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Black,1.6540704100725006,0.26710275110901066,False
+T20,NYC_1305,206217,1002,29,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L16,Medium,Black,1.6404075604571773,0.02752306486677594,False
+T20,NYC_1305,206217,1002,30,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,Low,Black,1.8791921872307467,0.26239765902224865,False
+T20,NYC_1305,206217,1002,31,return,1,Others,L1,Low,Black,1.1807564357522433,0.8968844615231222,False
+T20,NYC_1305,206217,1002,32,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,Low,Black,1.8791921872307467,0.8968844615231222,False
+T20,NYC_1305,206217,1002,33,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,Low,Black,1.8791921872307467,0.0,False
+T20,NYC_1305,206217,1002,34,explore,5,Accommodation and Food Services,L17,Low,Black,1.2190255308314386,0.8192721410025863,False
+T20,NYC_1305,206217,1002,35,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,Low,Black,1.8791921872307467,0.8192721410025863,False
+T20,NYC_1305,206217,1002,36,return,3,Health Care and Social Assistance,L14,Low,Black,1.371409058149774,2.3698261020915306,False
+T20,NYC_1305,206217,1002,37,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L18,Medium,Other,1.3059056378974851,0.37101809302681765,False
+T20,NYC_1305,206217,1002,38,return,3,Health Care and Social Assistance,L13,Low,Black,1.368802475115053,0.37077455269589776,False
+T20,NYC_1305,206217,1002,39,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Black,1.6540704100725006,2.2363643414507535,False
+T20,NYC_1305,206217,1002,40,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Black,1.6540704100725006,0.0,False
+T20,NYC_1305,206217,1002,41,explore,5,Accommodation and Food Services,L19,Low,White,2.1533061829133615,0.5813801646070393,False
+T20,NYC_1305,206217,1002,42,return,5,Accommodation and Food Services,L2,Low,Black,1.3869699883856912,0.8130269984104054,False
+T20,NYC_1305,206217,1002,43,return,5,Accommodation and Food Services,L17,Low,Black,1.2190255308314386,0.5071639195744896,False
+T20,NYC_1305,206217,1002,44,return,5,Accommodation and Food Services,L9,Low,Black,3.4402693929306833,2.854008987204616,False
+T20,NYC_1305,206217,1002,45,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Black,1.6540704100725006,2.1882448041965614,False
+T20,NYC_1305,206217,1002,46,return,5,Accommodation and Food Services,L4,Low,Other,1.4725989997619222,0.18412927895658232,False
+T20,NYC_1305,206217,1002,47,explore,1,Others,L20,Low,Black,1.5203928053921694,0.3034888043534491,False
+T20,NYC_1305,206217,1002,48,explore,5,Accommodation and Food Services,L21,Low,Black,1.3657104685088446,0.27666239006666576,False
+T20,NYC_1305,206217,1002,49,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,Low,Black,1.8791921872307467,0.5151890718055784,False
+T20,NYC_1305,206217,1002,50,explore,1,Others,L22,High,Black,2.6812018318153537,1.7622641802644003,False
+T21,NYC_1742,186553,1008,1,explore,1,Others,L1,Low,White,0.23754467295435455,,False
+T21,NYC_1742,186553,1008,2,return,1,Others,L1,Low,White,0.23754467295435455,0.0,False
+T21,NYC_1742,186553,1008,3,explore,3,Health Care and Social Assistance,L2,High,White,0.7772074454780493,0.6002033926494298,False
+T21,NYC_1742,186553,1008,4,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,0.777084430899427,0.0007963725758688092,False
+T21,NYC_1742,186553,1008,5,return,1,Others,L1,Low,White,0.23754467295435455,0.6002650801554945,False
+T21,NYC_1742,186553,1008,6,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,0.777084430899427,0.6002650801554945,False
+T21,NYC_1742,186553,1008,7,explore,3,Health Care and Social Assistance,L4,Medium,White,2.1710599377485633,1.7929478777984287,False
+T21,NYC_1742,186553,1008,8,explore,5,Accommodation and Food Services,L5,High,White,2.7961304834394434,0.7337070926120837,False
+T21,NYC_1742,186553,1008,9,return,5,Accommodation and Food Services,L5,High,White,2.7961304834394434,0.0,False
+T21,NYC_1742,186553,1008,10,return,3,Health Care and Social Assistance,L2,High,White,0.7772074454780493,2.2837230385603844,False
+T21,NYC_1742,186553,1008,11,explore,3,Health Care and Social Assistance,L6,High,White,0.7791797956346485,0.004465286271300158,False
+T21,NYC_1742,186553,1008,12,return,3,Health Care and Social Assistance,L6,High,White,0.7791797956346485,0.0,False
+T21,NYC_1742,186553,1008,13,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,0.777084430899427,0.005231520975556892,False
+T21,NYC_1742,186553,1008,14,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,0.777084430899427,0.0,False
+T21,NYC_1742,186553,1008,15,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L7,High,White,0.8166677660963135,0.0423001365365516,False
+T21,NYC_1742,186553,1008,16,return,3,Health Care and Social Assistance,L6,High,White,0.7791797956346485,0.04241855418449799,False
+T21,NYC_1742,186553,1008,17,return,3,Health Care and Social Assistance,L2,High,White,0.7772074454780493,0.004465286271300158,False
+T21,NYC_1742,186553,1008,18,explore,5,Accommodation and Food Services,L8,High,White,0.7793109759918078,0.05015093463853934,False
+T21,NYC_1742,186553,1008,19,explore,3,Health Care and Social Assistance,L9,Medium,White,2.7213383358563354,2.9256291193647863,False
+T21,NYC_1742,186553,1008,20,return,5,Accommodation and Food Services,L8,High,White,0.7793109759918078,2.9256291193647863,False
+T21,NYC_1742,186553,1008,21,return,1,Others,L1,Low,White,0.23754467295435455,0.5911521137455203,False
+T21,NYC_1742,186553,1008,22,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,White,0.36746999748834125,0.13857041976031761,False
+T21,NYC_1742,186553,1008,23,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Medium,White,0.35782328502695054,0.08186604105601578,False
+T21,NYC_1742,186553,1008,24,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,0.777084430899427,0.5108776886533881,False
+T21,NYC_1742,186553,1008,25,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,High,White,0.7627559534532551,0.016487687471011266,False
+T21,NYC_1742,186553,1008,26,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,0.777084430899427,0.016487687471011266,False
+T21,NYC_1742,186553,1008,27,return,3,Health Care and Social Assistance,L9,Medium,White,2.7213383358563354,2.9710684789221653,False
+T21,NYC_1742,186553,1008,28,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L7,High,White,0.8166677660963135,3.002246184460168,False
+T21,NYC_1742,186553,1008,29,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L13,High,White,0.1594735260806574,0.6594833295042293,False
+T21,NYC_1742,186553,1008,30,explore,5,Accommodation and Food Services,L14,High,White,0.44426152514112727,0.31824519848128097,False
+T21,NYC_1742,186553,1008,31,return,3,Health Care and Social Assistance,L6,High,White,0.7791797956346485,0.5317796889847294,False
+T21,NYC_1742,186553,1008,32,return,3,Health Care and Social Assistance,L6,High,White,0.7791797956346485,0.0,False
+T21,NYC_1742,186553,1008,33,return,5,Accommodation and Food Services,L14,High,White,0.44426152514112727,0.5317796889847294,False
+T21,NYC_1742,186553,1008,34,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,White,0.36746999748834125,0.5552066895407891,False
+T21,NYC_1742,186553,1008,35,explore,1,Others,L15,High,White,0.3534055809090241,0.26358032893286454,False
+T21,NYC_1742,186553,1008,36,return,3,Health Care and Social Assistance,L6,High,White,0.7791797956346485,0.42610016303189474,False
+T21,NYC_1742,186553,1008,37,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,0.777084430899427,0.005231520975556892,False
+T21,NYC_1742,186553,1008,38,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Medium,White,0.35782328502695054,0.5108776886533881,False
+T21,NYC_1742,186553,1008,39,return,5,Accommodation and Food Services,L8,High,White,0.7793109759918078,0.4947026201916347,False
+T21,NYC_1742,186553,1008,40,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L16,High,White,0.7853547537072064,0.008454753237209713,False
+T21,NYC_1742,186553,1008,41,return,1,Others,L1,Low,White,0.23754467295435455,0.5983137907009153,False
+T21,NYC_1742,186553,1008,42,return,3,Health Care and Social Assistance,L4,Medium,White,2.1710599377485633,1.943560041862362,False
+T21,NYC_1742,186553,1008,43,return,1,Others,L1,Low,White,0.23754467295435455,1.943560041862362,False
+T21,NYC_1742,186553,1008,44,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Medium,White,0.35782328502695054,0.12160365880970299,False
+T21,NYC_1742,186553,1008,45,explore,1,Others,L17,High,White,3.760449581705775,3.677548497068034,False
+T21,NYC_1742,186553,1008,46,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,High,White,0.7627559534532551,3.2258129065202032,False
+T21,NYC_1742,186553,1008,47,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,High,White,0.777084430899427,0.016487687471011266,False
+T21,NYC_1742,186553,1008,48,explore,5,Accommodation and Food Services,L18,High,White,0.6044014324393683,0.7682626701615507,False
+T21,NYC_1742,186553,1008,49,return,5,Accommodation and Food Services,L14,High,White,0.44426152514112727,0.2789295404258461,False
+T21,NYC_1742,186553,1008,50,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L19,High,White,0.4688239092569895,0.024621466511471315,False
+T22,NYC_0784,198698,1010,1,explore,1,Others,L1,Low,White,0.05835779484620652,,True
+T22,NYC_0784,198698,1010,2,explore,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,0.05773487323561913,False
+T22,NYC_0784,198698,1010,3,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,0.0,False
+T22,NYC_0784,198698,1010,4,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,0.0,False
+T22,NYC_0784,198698,1010,5,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,0.0,False
+T22,NYC_0784,198698,1010,6,explore,3,Health Care and Social Assistance,L3,Low,White,0.16464758243601837,0.24358584352103388,False
+T22,NYC_0784,198698,1010,7,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,0.24358584352103388,False
+T22,NYC_0784,198698,1010,8,return,1,Others,L1,Low,White,0.05835779484620652,0.05773487323561913,True
+T22,NYC_0784,198698,1010,9,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,0.05773487323561913,False
+T22,NYC_0784,198698,1010,10,explore,4,"Arts, Entertainment, and Recreation",L4,Medium,Other,0.26532178084523583,0.1597811456597962,False
+T22,NYC_0784,198698,1010,11,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,High,White,0.5436222508448335,0.40156926370378593,False
+T22,NYC_0784,198698,1010,12,explore,5,Accommodation and Food Services,L6,High,White,0.45336843829605017,0.1314077420458736,False
+T22,NYC_0784,198698,1010,13,explore,5,Accommodation and Food Services,L7,High,White,0.43854218439856774,0.01482655586333944,False
+T22,NYC_0784,198698,1010,14,explore,3,Health Care and Social Assistance,L8,Low,White,2.5765035474147977,3.014561920430063,False
+T22,NYC_0784,198698,1010,15,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,2.682105006347715,False
+T22,NYC_0784,198698,1010,16,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,High,White,0.13814025313408165,0.025508419562088068,False
+T22,NYC_0784,198698,1010,17,explore,5,Accommodation and Food Services,L10,High,White,0.1460159572335052,0.018969064397356808,False
+T22,NYC_0784,198698,1010,18,return,5,Accommodation and Food Services,L6,High,White,0.45336843829605017,0.3106267252169723,False
+T22,NYC_0784,198698,1010,19,explore,2,Educational Services,L11,High,White,0.44898409561472824,0.09247947270463046,False
+T22,NYC_0784,198698,1010,20,explore,5,Accommodation and Food Services,L12,Low,White,0.8517209120599484,0.4339490915087916,False
+T22,NYC_0784,198698,1010,21,return,5,Accommodation and Food Services,L7,High,White,0.43854218439856774,0.4146535620047511,False
+T22,NYC_0784,198698,1010,22,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,0.33316172635984004,False
+T22,NYC_0784,198698,1010,23,explore,2,Educational Services,L13,Low,White,0.044794664020293466,0.15450823770051628,True
+T22,NYC_0784,198698,1010,24,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,0.15450823770051628,False
+T22,NYC_0784,198698,1010,25,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,0.0,False
+T22,NYC_0784,198698,1010,26,explore,2,Educational Services,L14,Low,White,2.5437393907461106,2.5976328074881456,False
+T22,NYC_0784,198698,1010,27,explore,2,Educational Services,L15,Low,Black,4.770442923065967,6.720738919178214,False
+T22,NYC_0784,198698,1010,28,return,1,Others,L1,Low,White,0.05835779484620652,4.712085312678327,True
+T22,NYC_0784,198698,1010,29,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,0.05773487323561913,False
+T22,NYC_0784,198698,1010,30,return,3,Health Care and Social Assistance,L8,Low,White,2.5765035474147977,2.682105006347715,False
+T22,NYC_0784,198698,1010,31,explore,1,Others,L16,Low,White,2.668935697388996,0.09292600417742997,False
+T22,NYC_0784,198698,1010,32,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,2.7746676762062488,False
+T22,NYC_0784,198698,1010,33,explore,5,Accommodation and Food Services,L17,High,White,0.10841838508740012,0.0059086508944189865,False
+T22,NYC_0784,198698,1010,34,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L18,High,White,0.2581670268131888,0.17182458377498072,False
+T22,NYC_0784,198698,1010,35,return,2,Educational Services,L14,Low,White,2.5437393907461106,2.7676142896890648,False
+T22,NYC_0784,198698,1010,36,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,2.5976328074881456,False
+T22,NYC_0784,198698,1010,37,return,5,Accommodation and Food Services,L6,High,White,0.45336843829605017,0.34791975072749026,False
+T22,NYC_0784,198698,1010,38,return,3,Health Care and Social Assistance,L8,Low,White,2.5765035474147977,3.0293784120212317,False
+T22,NYC_0784,198698,1010,39,return,2,Educational Services,L11,High,White,0.44898409561472824,3.0130293236160295,False
+T22,NYC_0784,198698,1010,40,return,2,Educational Services,L11,High,White,0.44898409561472824,0.0,False
+T22,NYC_0784,198698,1010,41,return,3,Health Care and Social Assistance,L8,Low,White,2.5765035474147977,3.0130293236160295,False
+T22,NYC_0784,198698,1010,42,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L19,Medium,Black,1.9756401733788838,1.3582896034060097,False
+T22,NYC_0784,198698,1010,43,explore,2,Educational Services,L20,Medium,Black,1.9405725051575866,1.7965041578341279,False
+T22,NYC_0784,198698,1010,44,explore,2,Educational Services,L21,Medium,Black,1.8892662956514807,0.05132739803241521,False
+T22,NYC_0784,198698,1010,45,explore,5,Accommodation and Food Services,L22,Medium,Other,2.0091563032321385,0.20184946940605428,False
+T22,NYC_0784,198698,1010,46,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,1.988732165487589,False
+T22,NYC_0784,198698,1010,47,return,3,Health Care and Social Assistance,L8,Low,White,2.5765035474147977,2.682105006347715,False
+T22,NYC_0784,198698,1010,48,return,2,Educational Services,L11,High,White,0.44898409561472824,3.0130293236160295,False
+T22,NYC_0784,198698,1010,49,return,5,Accommodation and Food Services,L2,High,White,0.11272927614881277,0.3371531470798986,False
+T22,NYC_0784,198698,1010,50,return,5,Accommodation and Food Services,L10,High,White,0.1460159572335052,0.0377821911237796,False
+T23,NYC_0020,214553,1003,1,explore,3,Health Care and Social Assistance,L1,Low,Other,0.05798464035223468,,True
+T23,NYC_0020,214553,1003,2,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,Other,0.10623384826425782,0.09054161734501227,False
+T23,NYC_0020,214553,1003,3,explore,5,Accommodation and Food Services,L3,High,Other,0.09822991165063916,0.03458162218597294,False
+T23,NYC_0020,214553,1003,4,return,5,Accommodation and Food Services,L3,High,Other,0.09822991165063916,0.0,False
+T23,NYC_0020,214553,1003,5,explore,5,Accommodation and Food Services,L4,High,Other,0.09897710835865046,0.003914475458413863,False
+T23,NYC_0020,214553,1003,6,return,5,Accommodation and Food Services,L3,High,Other,0.09822991165063916,0.003914475458413863,False
+T23,NYC_0020,214553,1003,7,explore,2,Educational Services,L5,High,White,0.5007415608292036,0.40291363116287376,False
+T23,NYC_0020,214553,1003,8,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,Medium,Other,1.2809691013280673,1.4018732031314096,False
+T23,NYC_0020,214553,1003,9,explore,1,Others,L7,Medium,Other,1.3712995950681455,0.1560119317065661,False
+T23,NYC_0020,214553,1003,10,explore,5,Accommodation and Food Services,L8,Medium,Other,1.3459688916387003,0.031388834003997806,False
+T23,NYC_0020,214553,1003,11,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,Low,Other,0.8430586688149705,0.5030040868429619,False
+T23,NYC_0020,214553,1003,12,return,5,Accommodation and Food Services,L4,High,Other,0.09897710835865046,0.8673185472147494,False
+T23,NYC_0020,214553,1003,13,explore,5,Accommodation and Food Services,L10,High,Other,0.1106011868584487,0.022744163512633885,False
+T23,NYC_0020,214553,1003,14,return,2,Educational Services,L5,High,White,0.5007415608292036,0.3938384606814983,False
+T23,NYC_0020,214553,1003,15,explore,1,Others,L11,Low,White,0.47194207902173146,0.15417696933788583,False
+T23,NYC_0020,214553,1003,16,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,Medium,White,0.43083870071421676,0.37443088126155255,False
+T23,NYC_0020,214553,1003,17,explore,2,Educational Services,L13,Medium,White,0.7347176206405848,0.42273372836016726,False
+T23,NYC_0020,214553,1003,18,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,High,Other,0.10623384826425782,0.6320394899164734,False
+T23,NYC_0020,214553,1003,19,explore,5,Accommodation and Food Services,L14,Low,Other,0.12906951597617905,0.08386657535139484,False
+T23,NYC_0020,214553,1003,20,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L9,Low,Other,0.8430586688149705,0.922383316421509,False
+T23,NYC_0020,214553,1003,21,return,5,Accommodation and Food Services,L14,Low,Other,0.12906951597617905,0.922383316421509,False
+T23,NYC_0020,214553,1003,22,return,5,Accommodation and Food Services,L4,High,Other,0.09897710835865046,0.05514132190913425,False
+T23,NYC_0020,214553,1003,23,return,5,Accommodation and Food Services,L4,High,Other,0.09897710835865046,0.0,False
+T23,NYC_0020,214553,1003,24,return,5,Accommodation and Food Services,L4,High,Other,0.09897710835865046,0.0,False
+T23,NYC_0020,214553,1003,25,explore,5,Accommodation and Food Services,L15,Low,Other,0.06145737817326376,0.04394753551699922,True
+T23,NYC_0020,214553,1003,26,return,5,Accommodation and Food Services,L3,High,Other,0.09822991165063916,0.04176317849256308,False
+T23,NYC_0020,214553,1003,27,explore,1,Others,L16,Low,Other,0.04905848217531874,0.05164096829571476,True
+T23,NYC_0020,214553,1003,28,return,1,Others,L16,Low,Other,0.04905848217531874,0.0,True
+T23,NYC_0020,214553,1003,29,return,5,Accommodation and Food Services,L4,High,Other,0.09897710835865046,0.051618427145016375,False
+T23,NYC_0020,214553,1003,30,explore,5,Accommodation and Food Services,L17,Low,Other,0.39667694697182115,0.30347284617381054,False
+T23,NYC_0020,214553,1003,31,return,5,Accommodation and Food Services,L4,High,Other,0.09897710835865046,0.30347284617381054,False
+T23,NYC_0020,214553,1003,32,return,5,Accommodation and Food Services,L15,Low,Other,0.06145737817326376,0.04394753551699922,True
+T23,NYC_0020,214553,1003,33,explore,5,Accommodation and Food Services,L18,Low,Other,0.7977731021188467,0.8304911168997848,False
+T23,NYC_0020,214553,1003,34,return,5,Accommodation and Food Services,L15,Low,Other,0.06145737817326376,0.8304911168997848,True
+T23,NYC_0020,214553,1003,35,return,1,Others,L16,Low,Other,0.04905848217531874,0.029057201599784956,True
+T23,NYC_0020,214553,1003,36,explore,5,Accommodation and Food Services,L19,Low,Other,0.1365750493451522,0.1041996491754388,False
+T23,NYC_0020,214553,1003,37,return,5,Accommodation and Food Services,L17,Low,Other,0.39667694697182115,0.26499555435521005,False
+T23,NYC_0020,214553,1003,38,return,5,Accommodation and Food Services,L17,Low,Other,0.39667694697182115,0.0,False
+T23,NYC_0020,214553,1003,39,return,1,Others,L16,Low,Other,0.04905848217531874,0.35407306342702116,True
+T23,NYC_0020,214553,1003,40,return,1,Others,L16,Low,Other,0.04905848217531874,0.0,True
+T23,NYC_0020,214553,1003,41,return,5,Accommodation and Food Services,L17,Low,Other,0.39667694697182115,0.35407306342702116,False
+T23,NYC_0020,214553,1003,42,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L20,Low,Other,0.43414289398569533,0.04718779602928373,False
+T23,NYC_0020,214553,1003,43,explore,5,Accommodation and Food Services,L21,Low,Other,0.42692729302621574,0.013646939158051544,False
+T23,NYC_0020,214553,1003,44,return,2,Educational Services,L5,High,White,0.5007415608292036,0.1907888886441756,False
+T23,NYC_0020,214553,1003,45,explore,1,Others,L22,Low,Other,0.2764148370165622,0.30706948675982704,False
+T23,NYC_0020,214553,1003,46,explore,5,Accommodation and Food Services,L23,Medium,White,0.37659552819601805,0.10018328409415184,False
+T23,NYC_0020,214553,1003,47,return,5,Accommodation and Food Services,L15,Low,Other,0.06145737817326376,0.34234539037562844,True
+T23,NYC_0020,214553,1003,48,return,5,Accommodation and Food Services,L8,Medium,Other,1.3459688916387003,1.375239136005827,False
+T23,NYC_0020,214553,1003,49,return,1,Others,L16,Low,Other,0.04905848217531874,1.3465271334942162,True
+T23,NYC_0020,214553,1003,50,return,5,Accommodation and Food Services,L4,High,Other,0.09897710835865046,0.051618427145016375,False
+T24,NYC_0383,205009,1009,1,explore,5,Accommodation and Food Services,L1,Low,Black,0.1993583221926814,,False
+T24,NYC_0383,205009,1009,2,explore,5,Accommodation and Food Services,L2,Low,Black,0.21377888119848826,0.03664900534721593,False
+T24,NYC_0383,205009,1009,3,explore,3,Health Care and Social Assistance,L3,Low,Black,1.2630351882246926,1.423404092205781,False
+T24,NYC_0383,205009,1009,4,explore,2,Educational Services,L4,Low,Black,1.2630728072612567,8.417075597483293e-05,False
+T24,NYC_0383,205009,1009,5,explore,1,Others,L5,High,Black,1.2947863716029637,0.13966533725549526,False
+T24,NYC_0383,205009,1009,6,return,3,Health Care and Social Assistance,L3,Low,Black,1.2630351882246926,0.13959777798633458,False
+T24,NYC_0383,205009,1009,7,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L6,High,White,4.101920857505636,2.891906548108854,False
+T24,NYC_0383,205009,1009,8,return,5,Accommodation and Food Services,L2,Low,Black,0.21377888119848826,4.217816459556688,False
+T24,NYC_0383,205009,1009,9,explore,2,Educational Services,L7,Medium,White,2.1905993178266705,2.4029282762362714,False
+T24,NYC_0383,205009,1009,10,return,2,Educational Services,L4,Low,Black,1.2630728072612567,1.4159147618681471,False
+T24,NYC_0383,205009,1009,11,explore,3,Health Care and Social Assistance,L8,Low,Black,1.2821398337464138,0.043535544367079106,False
+T24,NYC_0383,205009,1009,12,return,5,Accommodation and Food Services,L1,Low,Black,0.1993583221926814,1.4133589763707461,False
+T24,NYC_0383,205009,1009,13,explore,2,Educational Services,L9,Low,Black,0.9500234476904063,1.1378224056219437,False
+T24,NYC_0383,205009,1009,14,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,Black,0.5730280023356045,0.8363094421659982,False
+T24,NYC_0383,205009,1009,15,explore,1,Others,L11,Low,Black,0.5140866861167733,0.2657245710360535,False
+T24,NYC_0383,205009,1009,16,explore,1,Others,L12,Low,Black,0.5658955002255096,0.054104009821905975,False
+T24,NYC_0383,205009,1009,17,explore,3,Health Care and Social Assistance,L13,High,White,3.907581505785941,3.4498830556682596,False
+T24,NYC_0383,205009,1009,18,explore,3,Health Care and Social Assistance,L14,High,White,3.9666440758776056,0.1700302334762805,False
+T24,NYC_0383,205009,1009,19,return,3,Health Care and Social Assistance,L13,High,White,3.907581505785941,0.1700302334762805,False
+T24,NYC_0383,205009,1009,20,return,5,Accommodation and Food Services,L1,Low,Black,0.1993583221926814,4.07245732398585,False
+T24,NYC_0383,205009,1009,21,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,Black,0.5730280023356045,0.7382697115133564,False
+T24,NYC_0383,205009,1009,22,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L15,Medium,Black,1.0325398032845718,0.5579301202912169,False
+T24,NYC_0383,205009,1009,23,return,3,Health Care and Social Assistance,L8,Low,Black,1.2821398337464138,0.33146485564378075,False
+T24,NYC_0383,205009,1009,24,return,1,Others,L12,Low,Black,0.5658955002255096,0.7563941008383748,False
+T24,NYC_0383,205009,1009,25,return,1,Others,L12,Low,Black,0.5658955002255096,0.0,False
+T24,NYC_0383,205009,1009,26,return,1,Others,L11,Low,Black,0.5140866861167733,0.054104009821905975,False
+T24,NYC_0383,205009,1009,27,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L16,Medium,Other,0.5240526955848961,0.22222572916056252,False
+T24,NYC_0383,205009,1009,28,return,3,Health Care and Social Assistance,L13,High,White,3.907581505785941,3.64499665575731,False
+T24,NYC_0383,205009,1009,29,return,3,Health Care and Social Assistance,L13,High,White,3.907581505785941,0.0,False
+T24,NYC_0383,205009,1009,30,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,Black,0.5730280023356045,3.3363813302172307,False
+T24,NYC_0383,205009,1009,31,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,Black,0.5730280023356045,0.0,False
+T24,NYC_0383,205009,1009,32,return,2,Educational Services,L4,Low,Black,1.2630728072612567,0.7232329085329653,False
+T24,NYC_0383,205009,1009,33,explore,1,Others,L17,Low,Black,1.199260955502716,0.0691783830874711,False
+T24,NYC_0383,205009,1009,34,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L18,Low,Black,1.1981061787302663,0.024606515105031587,False
+T24,NYC_0383,205009,1009,35,return,5,Accommodation and Food Services,L2,Low,Black,0.21377888119848826,1.364290922967923,False
+T24,NYC_0383,205009,1009,36,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L19,Low,Black,0.23586481497492115,0.076950357058925,False
+T24,NYC_0383,205009,1009,37,return,5,Accommodation and Food Services,L1,Low,Black,0.1993583221926814,0.11197433090537563,False
+T24,NYC_0383,205009,1009,38,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L19,Low,Black,0.23586481497492115,0.11197433090537563,False
+T24,NYC_0383,205009,1009,39,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L19,Low,Black,0.23586481497492115,0.0,False
+T24,NYC_0383,205009,1009,40,return,1,Others,L5,High,Black,1.2947863716029637,1.5191402441129012,False
+T24,NYC_0383,205009,1009,41,return,2,Educational Services,L4,Low,Black,1.2630728072612567,0.13966533725549526,False
+T24,NYC_0383,205009,1009,42,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,Black,0.5730280023356045,0.7232329085329653,False
+T24,NYC_0383,205009,1009,43,return,2,Educational Services,L4,Low,Black,1.2630728072612567,0.7232329085329653,False
+T24,NYC_0383,205009,1009,44,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L15,Medium,Black,1.0325398032845718,0.293397718462863,False
+T24,NYC_0383,205009,1009,45,return,3,Health Care and Social Assistance,L8,Low,Black,1.2821398337464138,0.33146485564378075,False
+T24,NYC_0383,205009,1009,46,return,1,Others,L12,Low,Black,0.5658955002255096,0.7563941008383748,False
+T24,NYC_0383,205009,1009,47,return,2,Educational Services,L4,Low,Black,1.2630728072612567,0.729747121748183,False
+T24,NYC_0383,205009,1009,48,explore,5,Accommodation and Food Services,L20,Medium,Black,1.3144844338394213,0.18205077363722405,False
+T24,NYC_0383,205009,1009,49,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L19,Low,Black,0.23586481497492115,1.5169846588641775,False
+T24,NYC_0383,205009,1009,50,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,Black,0.5730280023356045,0.8058216523585084,False
+T25,NYC_1963,159203,1001,1,explore,1,Others,L1,Low,Black,2.3321585092740738,,False
+T25,NYC_1963,159203,1001,2,return,1,Others,L1,Low,Black,2.3321585092740738,0.0,False
+T25,NYC_1963,159203,1001,3,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,Medium,Other,1.982132306793801,0.41146073709501474,False
+T25,NYC_1963,159203,1001,4,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Medium,Other,2.004492650827847,0.039500898099437916,False
+T25,NYC_1963,159203,1001,5,explore,4,"Arts, Entertainment, and Recreation",L4,Medium,White,2.0162011842973597,0.030050608127845605,False
+T25,NYC_1963,159203,1001,6,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Other,1.9625637558998659,0.05366095706101678,False
+T25,NYC_1963,159203,1001,7,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,Medium,Other,1.982132306793801,0.06401091873694022,False
+T25,NYC_1963,159203,1001,8,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L2,Medium,Other,1.982132306793801,0.0,False
+T25,NYC_1963,159203,1001,9,explore,5,Accommodation and Food Services,L6,Low,White,1.4575838141886115,0.5274897252931572,False
+T25,NYC_1963,159203,1001,10,return,1,Others,L1,Low,Black,2.3321585092740738,0.9084359514221624,False
+T25,NYC_1963,159203,1001,11,explore,5,Accommodation and Food Services,L7,High,White,2.7509437089216506,0.41897038236589773,False
+T25,NYC_1963,159203,1001,12,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L8,High,White,2.964631281898603,0.21812094034432902,False
+T25,NYC_1963,159203,1001,13,return,5,Accommodation and Food Services,L6,Low,White,1.4575838141886115,1.5363462828178942,False
+T25,NYC_1963,159203,1001,14,return,5,Accommodation and Food Services,L6,Low,White,1.4575838141886115,0.0,False
+T25,NYC_1963,159203,1001,15,explore,5,Accommodation and Food Services,L9,Medium,White,1.5283934182623347,0.2387891742338686,False
+T25,NYC_1963,159203,1001,16,return,5,Accommodation and Food Services,L6,Low,White,1.4575838141886115,0.2387891742338686,False
+T25,NYC_1963,159203,1001,17,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Medium,Other,2.004492650827847,0.5533003847343971,False
+T25,NYC_1963,159203,1001,18,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Medium,Other,2.004492650827847,0.0,False
+T25,NYC_1963,159203,1001,19,return,4,"Arts, Entertainment, and Recreation",L4,Medium,White,2.0162011842973597,0.030050608127845605,False
+T25,NYC_1963,159203,1001,20,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,Other,1.9337559908520527,0.10362515515730529,False
+T25,NYC_1963,159203,1001,21,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,Other,1.9337559908520527,0.0,False
+T25,NYC_1963,159203,1001,22,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Medium,Other,1.905052061978741,0.15262083150793493,False
+T25,NYC_1963,159203,1001,23,return,5,Accommodation and Food Services,L6,Low,White,1.4575838141886115,0.48299004083521085,False
+T25,NYC_1963,159203,1001,24,explore,5,Accommodation and Food Services,L12,Low,White,1.4564037208263365,0.0022745828677812356,False
+T25,NYC_1963,159203,1001,25,return,1,Others,L1,Low,Black,2.3321585092740738,0.9102110209629384,False
+T25,NYC_1963,159203,1001,26,explore,5,Accommodation and Food Services,L13,Medium,Other,1.8327186023548845,0.5257221306654665,False
+T25,NYC_1963,159203,1001,27,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,Medium,Other,1.9505788872011358,0.24096669263401652,False
+T25,NYC_1963,159203,1001,28,return,5,Accommodation and Food Services,L13,Medium,Other,1.8327186023548845,0.24096669263401652,False
+T25,NYC_1963,159203,1001,29,explore,5,Accommodation and Food Services,L15,Low,White,0.9032715759112528,1.1062779836466765,False
+T25,NYC_1963,159203,1001,30,return,5,Accommodation and Food Services,L13,Medium,Other,1.8327186023548845,1.1062779836466765,False
+T25,NYC_1963,159203,1001,31,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Medium,Other,2.004492650827847,0.17202929330715144,False
+T25,NYC_1963,159203,1001,32,explore,4,"Arts, Entertainment, and Recreation",L16,Low,Other,1.603356697128473,0.5097348661360835,False
+T25,NYC_1963,159203,1001,33,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,Medium,Other,1.9505788872011358,0.36284094576617637,False
+T25,NYC_1963,159203,1001,34,explore,5,Accommodation and Food Services,L17,High,White,0.8062567282727398,1.1565577025662035,False
+T25,NYC_1963,159203,1001,35,explore,5,Accommodation and Food Services,L18,Low,Other,1.5190112991693672,0.7222545751696539,False
+T25,NYC_1963,159203,1001,36,explore,5,Accommodation and Food Services,L19,Low,Other,1.1287355482070194,0.5061631255043194,False
+T25,NYC_1963,159203,1001,37,return,1,Others,L1,Low,Black,2.3321585092740738,1.2697262256045658,False
+T25,NYC_1963,159203,1001,38,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Medium,Other,2.004492650827847,0.37492705081519445,False
+T25,NYC_1963,159203,1001,39,return,5,Accommodation and Food Services,L6,Low,White,1.4575838141886115,0.5533003847343971,False
+T25,NYC_1963,159203,1001,40,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Other,1.9625637558998659,0.5163164907197275,False
+T25,NYC_1963,159203,1001,41,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Medium,Other,1.905052061978741,0.10514198822641088,False
+T25,NYC_1963,159203,1001,42,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,Medium,Other,1.9505788872011358,0.11717277555144931,False
+T25,NYC_1963,159203,1001,43,explore,5,Accommodation and Food Services,L20,Medium,White,1.2429789768719404,0.7081692465390573,False
+T25,NYC_1963,159203,1001,44,explore,5,Accommodation and Food Services,L21,High,Other,1.4016771591031465,0.18265202255941565,False
+T25,NYC_1963,159203,1001,45,explore,5,Accommodation and Food Services,L22,High,Other,1.451781270926618,0.05012396594031128,False
+T25,NYC_1963,159203,1001,46,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Medium,Other,1.9625637558998659,0.5706148673453664,False
+T25,NYC_1963,159203,1001,47,explore,1,Others,L23,Medium,Other,1.9905985325450881,0.05592443918497803,False
+T25,NYC_1963,159203,1001,48,return,5,Accommodation and Food Services,L6,Low,White,1.4575838141886115,0.5537297879181359,False
+T25,NYC_1963,159203,1001,49,explore,2,Educational Services,L24,Low,Other,1.3246756196304246,0.1872486162708433,False
+T25,NYC_1963,159203,1001,50,explore,5,Accommodation and Food Services,L25,High,Other,1.6608024023471906,0.3810483723812011,False
+T26,NYC_0218,207738,1008,1,explore,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,,False
+T26,NYC_0218,207738,1008,2,explore,1,Others,L2,Medium,Black,3.1716723039293426,0.07556503418769467,False
+T26,NYC_0218,207738,1008,3,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,0.07556503418769467,False
+T26,NYC_0218,207738,1008,4,return,1,Others,L2,Medium,Black,3.1716723039293426,0.07556503418769467,False
+T26,NYC_0218,207738,1008,5,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,0.07556503418769467,False
+T26,NYC_0218,207738,1008,6,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Medium,Black,2.3517607063388297,1.0617432151961448,False
+T26,NYC_0218,207738,1008,7,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Medium,Black,2.3517607063388297,0.0,False
+T26,NYC_0218,207738,1008,8,explore,4,"Arts, Entertainment, and Recreation",L4,Medium,Black,2.2915839066810832,0.0896211421290071,False
+T26,NYC_0218,207738,1008,9,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Low,White,2.536110683640247,1.1427067754647884,False
+T26,NYC_0218,207738,1008,10,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Low,White,2.536110683640247,0.0,False
+T26,NYC_0218,207738,1008,11,explore,5,Accommodation and Food Services,L6,Medium,Other,2.2516079548526764,0.3121335507338285,False
+T26,NYC_0218,207738,1008,12,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Medium,Black,2.3517607063388297,1.2528814387930751,False
+T26,NYC_0218,207738,1008,13,explore,3,Health Care and Social Assistance,L7,Medium,Black,2.338503468609532,0.015530549177666816,False
+T26,NYC_0218,207738,1008,14,return,5,Accommodation and Food Services,L6,Medium,Other,2.2516079548526764,1.2407731007801266,False
+T26,NYC_0218,207738,1008,15,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,1.3567790151426802,False
+T26,NYC_0218,207738,1008,16,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,0.0,False
+T26,NYC_0218,207738,1008,17,return,3,Health Care and Social Assistance,L7,Medium,Black,2.338503468609532,1.067098113204224,False
+T26,NYC_0218,207738,1008,18,explore,5,Accommodation and Food Services,L8,Medium,Black,2.4571221256651725,0.20369219081945178,False
+T26,NYC_0218,207738,1008,19,explore,5,Accommodation and Food Services,L9,Medium,Black,2.445910970898827,0.011211169445965766,False
+T26,NYC_0218,207738,1008,20,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L3,Medium,Black,2.3517607063388297,0.18343407675777246,False
+T26,NYC_0218,207738,1008,21,return,4,"Arts, Entertainment, and Recreation",L4,Medium,Black,2.2915839066810832,0.0896211421290071,False
+T26,NYC_0218,207738,1008,22,explore,5,Accommodation and Food Services,L10,Medium,Black,2.610778524297674,0.3384357176891818,False
+T26,NYC_0218,207738,1008,23,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Low,Black,0.5738859589230878,2.0516484199355878,False
+T26,NYC_0218,207738,1008,24,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Low,White,2.536110683640247,1.9977704801940233,False
+T26,NYC_0218,207738,1008,25,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,Low,White,2.56282215745909,0.02705318486178722,False
+T26,NYC_0218,207738,1008,26,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,1.079777028988571,False
+T26,NYC_0218,207738,1008,27,return,5,Accommodation and Food Services,L8,Medium,Black,2.4571221256651725,1.1013884609144893,False
+T26,NYC_0218,207738,1008,28,explore,5,Accommodation and Food Services,L13,Medium,Black,2.370646420152107,0.09752072936265918,False
+T26,NYC_0218,207738,1008,29,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,Medium,Black,2.361810813752391,0.15347260464906767,False
+T26,NYC_0218,207738,1008,30,return,3,Health Care and Social Assistance,L7,Medium,Black,2.338503468609532,0.0588822768862858,False
+T26,NYC_0218,207738,1008,31,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,1.067098113204224,False
+T26,NYC_0218,207738,1008,32,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,0.0,False
+T26,NYC_0218,207738,1008,33,return,1,Others,L2,Medium,Black,3.1716723039293426,0.07556503418769467,False
+T26,NYC_0218,207738,1008,34,explore,1,Others,L15,Medium,Black,3.190203909307094,0.02141909686080535,False
+T26,NYC_0218,207738,1008,35,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,0.059282125775866036,False
+T26,NYC_0218,207738,1008,36,return,1,Others,L2,Medium,Black,3.1716723039293426,0.07556503418769467,False
+T26,NYC_0218,207738,1008,37,return,5,Accommodation and Food Services,L8,Medium,Black,2.4571221256651725,1.0383050091500945,False
+T26,NYC_0218,207738,1008,38,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Low,White,2.536110683640247,1.3856290562380376,False
+T26,NYC_0218,207738,1008,39,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L5,Low,White,2.536110683640247,0.0,False
+T26,NYC_0218,207738,1008,40,explore,5,Accommodation and Food Services,L16,Medium,Other,3.0736650395179934,0.5469840765687836,False
+T26,NYC_0218,207738,1008,41,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,0.8148485228645926,False
+T26,NYC_0218,207738,1008,42,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L17,Medium,Black,3.1924778745831266,0.05711942948989136,False
+T26,NYC_0218,207738,1008,43,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,0.05711942948989136,False
+T26,NYC_0218,207738,1008,44,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,0.0,False
+T26,NYC_0218,207738,1008,45,explore,1,Others,L18,Medium,Black,2.708841026225247,0.8773528604180701,False
+T26,NYC_0218,207738,1008,46,explore,1,Others,L19,Medium,Black,3.1233497831819284,0.419963595961465,False
+T26,NYC_0218,207738,1008,47,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L20,Medium,Black,3.1185480367008998,0.009358568174542873,False
+T26,NYC_0218,207738,1008,48,return,5,Accommodation and Food Services,L1,Medium,Black,3.2469870069719224,0.6743294395109232,False
+T26,NYC_0218,207738,1008,49,explore,5,Accommodation and Food Services,L21,Low,White,3.854275316938487,0.6996114329659463,False
+T26,NYC_0218,207738,1008,50,return,5,Accommodation and Food Services,L8,Medium,Black,2.4571221256651725,1.799844173726275,False
+T27,NYC_0551,157823,1003,1,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,,False
+T27,NYC_0551,157823,1003,2,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.0,False
+T27,NYC_0551,157823,1003,3,explore,5,Accommodation and Food Services,L2,High,White,0.5070784460489315,0.1756554687063815,False
+T27,NYC_0551,157823,1003,4,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.1756554687063815,False
+T27,NYC_0551,157823,1003,5,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.0,False
+T27,NYC_0551,157823,1003,6,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.0,False
+T27,NYC_0551,157823,1003,7,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.0,False
+T27,NYC_0551,157823,1003,8,explore,1,Others,L3,High,White,0.5895358001144972,0.8717250875678211,False
+T27,NYC_0551,157823,1003,9,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.8717250875678211,False
+T27,NYC_0551,157823,1003,10,return,5,Accommodation and Food Services,L2,High,White,0.5070784460489315,0.1756554687063815,False
+T27,NYC_0551,157823,1003,11,explore,3,Health Care and Social Assistance,L4,Low,Other,0.5397425342524327,0.8488506660615516,False
+T27,NYC_0551,157823,1003,12,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.7718358063267741,False
+T27,NYC_0551,157823,1003,13,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.0,False
+T27,NYC_0551,157823,1003,14,explore,3,Health Care and Social Assistance,L5,High,Other,0.3945966279663105,0.04557087927051323,False
+T27,NYC_0551,157823,1003,15,explore,5,Accommodation and Food Services,L6,Medium,Other,0.5332972654102605,0.8744808361338242,False
+T27,NYC_0551,157823,1003,16,explore,2,Educational Services,L7,Low,Other,0.25168874196568647,0.37163694169409256,False
+T27,NYC_0551,157823,1003,17,return,3,Health Care and Social Assistance,L5,High,Other,0.3945966279663105,0.5096232192980964,False
+T27,NYC_0551,157823,1003,18,explore,4,"Arts, Entertainment, and Recreation",L8,Low,Other,0.3228576768901467,0.7093580307663423,False
+T27,NYC_0551,157823,1003,19,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.6655089488501261,False
+T27,NYC_0551,157823,1003,20,return,4,"Arts, Entertainment, and Recreation",L8,Low,Other,0.3228576768901467,0.6655089488501261,False
+T27,NYC_0551,157823,1003,21,explore,4,"Arts, Entertainment, and Recreation",L9,Low,Other,0.28456180637950146,0.03968547778691261,False
+T27,NYC_0551,157823,1003,22,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,Other,0.2536573721910078,0.11145029763766202,False
+T27,NYC_0551,157823,1003,23,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L10,Medium,Other,0.2536573721910078,0.0,False
+T27,NYC_0551,157823,1003,24,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Medium,Other,0.2518412133388491,0.002342472752589273,False
+T27,NYC_0551,157823,1003,25,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L12,High,White,1.851656526117825,1.7709959168940517,False
+T27,NYC_0551,157823,1003,26,return,4,"Arts, Entertainment, and Recreation",L8,Low,Other,0.3228576768901467,1.6273972240425982,False
+T27,NYC_0551,157823,1003,27,explore,5,Accommodation and Food Services,L13,High,White,0.4953806066832644,0.25283354359159843,False
+T27,NYC_0551,157823,1003,28,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.7877097868114673,False
+T27,NYC_0551,157823,1003,29,return,5,Accommodation and Food Services,L6,Medium,Other,0.5332972654102605,0.8306203591197993,False
+T27,NYC_0551,157823,1003,30,return,5,Accommodation and Food Services,L2,High,White,0.5070784460489315,0.9387904308681359,False
+T27,NYC_0551,157823,1003,31,return,5,Accommodation and Food Services,L2,High,White,0.5070784460489315,0.0,False
+T27,NYC_0551,157823,1003,32,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L14,Medium,Other,0.12415966721816485,0.5930257998171196,False
+T27,NYC_0551,157823,1003,33,explore,1,Others,L15,Medium,Other,0.16708248167630063,0.06100662392897467,False
+T27,NYC_0551,157823,1003,34,return,5,Accommodation and Food Services,L2,High,White,0.5070784460489315,0.5894864619340248,False
+T27,NYC_0551,157823,1003,35,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.1756554687063815,False
+T27,NYC_0551,157823,1003,36,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.0,False
+T27,NYC_0551,157823,1003,37,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Medium,Other,0.2518412133388491,0.5631205565859753,False
+T27,NYC_0551,157823,1003,38,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L16,High,White,1.10391525439833,1.0378506020850782,False
+T27,NYC_0551,157823,1003,39,explore,0,"Wholesale & Retail Trade, Transportation and Warehousing",L17,High,White,1.108591061828797,0.016826755356787463,False
+T27,NYC_0551,157823,1003,40,return,2,Educational Services,L7,Low,Other,0.25168874196568647,1.3581108156262185,False
+T27,NYC_0551,157823,1003,41,explore,4,"Arts, Entertainment, and Recreation",L18,Low,White,3.228723120252154,3.4802961142271283,False
+T27,NYC_0551,157823,1003,42,explore,1,Others,L19,High,White,3.417634091815712,0.8082413060059416,False
+T27,NYC_0551,157823,1003,43,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L11,Medium,Other,0.2518412133388491,3.359503471816061,False
+T27,NYC_0551,157823,1003,44,return,3,Health Care and Social Assistance,L4,Low,Other,0.5397425342524327,0.6439781106888046,False
+T27,NYC_0551,157823,1003,45,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.7718358063267741,False
+T27,NYC_0551,157823,1003,46,return,1,Others,L19,High,White,3.417634091815712,3.278216048036329,False
+T27,NYC_0551,157823,1003,47,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,3.278216048036329,False
+T27,NYC_0551,157823,1003,48,explore,1,Others,L20,Medium,Other,0.31497650945439465,0.1706369221676177,False
+T27,NYC_0551,157823,1003,49,return,0,"Wholesale & Retail Trade, Transportation and Warehousing",L1,High,Other,0.3494667142535042,0.1706369221676177,False
+T27,NYC_0551,157823,1003,50,return,4,"Arts, Entertainment, and Recreation",L9,Low,Other,0.28456180637950146,0.6260362853206299,False

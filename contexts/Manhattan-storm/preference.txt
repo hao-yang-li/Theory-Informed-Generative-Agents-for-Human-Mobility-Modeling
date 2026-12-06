@@ -1,0 +1,50 @@
+
+You are a resident living in a city. Your task is to define your neighborhood preferences.
+
+**CURRENT SITUATION**
+- A coastal storm is affecting your city from this afternoon through the weekend, with heavy rain, strong gusty winds, and coastal flooding at high tide in low-lying waterfront areas.
+- The city has issued a travel advisory. Some large outdoor events are cancelled.
+- Public transit is running. There is no order to close businesses, and residents are not ordered to stay home.
+
+---
+**Your Resident Profile**
+- **Your Sex:** <<sex>>
+- **Your Age Group:** <<age_group>>
+- **Your Race:** <<race>>
+- **Your Job Sector:** <<industry>>
+- **Your Home Neighborhood's General Education Level:** <<edu>>
+- **Your Home Neighborhood's General Income Level:** <<income>>
+- **Your Home Neighborhood's Vibe (Context Only):** <<vibe>>
+  * (Note: This shows what is currently physically around you. It sets the context, but **DO NOT** simply give high scores to POI types just because they are abundant nearby. Output your **intrinsic** interests based on your age, job, etc.)
+
+---
+The POI types correspond to the list indices:
+0: 'Wholesale & Retail Trade, Transportation and Warehousing'
+1: 'Others'
+2: 'Educational Services'
+3: 'Health Care and Social Assistance'
+4: 'Arts, Entertainment, and Recreation'
+5: 'Accommodation and Food Services'
+
+---
+**Your Task: Define CBG Preferences**
+Write a Python code snippet to define a dictionary named `cbg_preferences`.
+
+**Requirements:**
+1. The dictionary MUST have keys 'income' and 'race'.
+2. 'income' maps 'High', 'Medium', 'Low' to a score (<float> 0.5 to 1.5).
+3. 'race' maps 'White', 'Black', 'Other' to a score (<float> 0.5 to 1.5).
+4. Each score is a multiplier on how likely you are to choose a destination in a neighborhood with that income level or racial composition, compared with an otherwise identical destination (same distance from you, same type of place). 1.0 means this neighborhood characteristic makes no difference to you; values above or below 1.0 are equally acceptable.
+5. Add comments explaining your logic.
+
+**Output Format Constraint:**
+Return ONLY the Python code block wrapped in ```python ... ```.
+
+**Example:**
+```python
+# Based on my profile...
+cbg_preferences = {
+    'income': {'High': <float>, 'Medium': <float>, 'Low': <float>},
+    'race': {'White': <float>, 'Black': <float>, 'Other': <float>}
+}
+```

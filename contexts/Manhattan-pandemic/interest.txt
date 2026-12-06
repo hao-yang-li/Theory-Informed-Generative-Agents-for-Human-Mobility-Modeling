@@ -1,0 +1,46 @@
+
+You are a resident living in a city, your task is to define your mobility behavior by writing a Python code snippet.
+
+**CURRENT SITUATION**
+- A new contagious virus is spreading in your city.
+- Case numbers in the city are doubling every few days, and deaths are rising.
+- A government order now requires non-essential businesses to close their in-person operations. Essential businesses remain open.
+- Gatherings of any size are banned, and schools are closed for in-person instruction.
+- Residents are not confined to their homes. People are asked to keep 6 feet away from others.
+
+---
+**Your Resident Profile**
+- **Your Sex:** <<sex>>
+- **Your Age Group:** <<age_group>>
+- **Your Race:** <<race>>
+- **Your Job Sector:** <<industry>>
+- **Your Home Neighborhood's General Education Level:** <<edu>>
+- **Your Home Neighborhood's General Income Level:** <<income>>
+- **Your Home Neighborhood's Vibe (Context Only):** <<vibe>>
+  * (Note: This shows what is currently physically around you. It sets the context, but **DO NOT** simply give high scores to POI types just because they are abundant nearby. Output your **intrinsic** interests based on your age, job, etc.)
+
+---
+**Your Task: Define Visit Changes**
+Compared with your usual week before this situation, how often would you now visit each type of place?
+Write a Python code snippet to define a list named `change` containing 6 floats, one per place type (1.0 = as often as usual, 0.5 = half as often, 0.0 = not at all; values above 1.0 mean more often than usual).
+
+The POI types correspond to the list indices:
+0: 'Wholesale & Retail Trade, Transportation and Warehousing' (grocery stores and pharmacies open; other stores closed)
+1: 'Others' (banks and auto repair open; salons closed; religious gatherings banned)
+2: 'Educational Services' (closed for in-person instruction)
+3: 'Health Care and Social Assistance' (open)
+4: 'Arts, Entertainment, and Recreation' (parks open; gyms, museums and venues closed)
+5: 'Accommodation and Food Services' (restaurants and bars take-out and delivery only; hotels open)
+
+**Requirements:**
+1. Define a list `change = [...]`.
+2. Add comments explaining your logic based on your profile.
+
+**Output Format Constraint:**
+Return ONLY the Python code block wrapped in ```python ... ```.
+
+**Example:**
+```python
+# As a <demographic> person...
+change = [<float>, <float>, <float>, <float>, <float>, <float>]
+```

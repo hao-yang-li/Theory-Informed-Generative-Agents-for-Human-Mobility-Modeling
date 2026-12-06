@@ -1,0 +1,12 @@
+__pycache__/
+secrets.yaml
+agent_initialization/*_agent_census.csv
+generated/
+TIMA_model_input/
+.DS_Store
+.idea/
+.env
+.env.*
+TIMA_simulation_output/
+TIMA_inference_output/
+*.pyc
